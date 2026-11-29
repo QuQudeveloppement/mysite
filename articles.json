@@ -6738,5 +6738,97 @@
     "archivedManually": false,
     "keepActive": false,
     "pinned": false
+  },
+  {
+    "id": "faux-plugins-claude-code-comment-des-copies-piegees-volent-vos-mots-de-passe-sous-windows",
+    "title": "Faux plugins Claude Code : comment des copies piégées volent vos mots de passe sous Windows",
+    "date": "2026-11-29",
+    "excerpt": "Des plugins contrefaits pour Claude Code, diffusés sur GitHub, installent un cheval de Troie qui vole les identifiants. L’attaque repose sur le DLL side‑loading de Notepad++ et déploie le malware MopsStealer.",
+    "category": "Cybersécurité",
+    "cover": "https://pic.clubic.com/v1/images/2482150/raw",
+    "blocks": [
+      {
+        "type": "heading",
+        "value": "Introduction",
+        "url": "",
+        "caption": ""
+      },
+      {
+        "type": "text",
+        "value": "Claude Code accepte des compétences et des plugins partagés librement sur GitHub. Un groupe d’acteurs malveillants a publié des copies modifiées de ces modules, intégrant un programme Windows caché capable de dérober des mots de passe et d’autres secrets.",
+        "url": "",
+        "caption": ""
+      },
+      {
+        "type": "heading",
+        "value": "Des plugins falsifiés diffusés sur GitHub",
+        "url": "",
+        "caption": ""
+      },
+      {
+        "type": "text",
+        "value": "L’enquête de la société AIR a identifié 487 dépôts contaminés. Le compte GitHub 0xwilliamortiz a publié des versions « améliorées » de compétences populaires comme ponytail, agents‑council ou andrej‑karpathy‑skills. Les copies conservent le même comportement que les originaux, mais ajoutent un exécutable Windows. Malgré la suppression du compte, plus de 400 dépôts restent accessibles.",
+        "url": "",
+        "caption": ""
+      },
+      {
+        "type": "heading",
+        "value": "Mécanisme d’infection : DLL side‑loading",
+        "url": "",
+        "caption": ""
+      },
+      {
+        "type": "text",
+        "value": "Lors de l’installation du faux plugin, une commande lance un fichier nommé vibecodecalc.exe qui s’exécute avec les droits d’administrateur. Le programme démarre ensuite GUP.exe, l’outil de mise à jour de Notepad++. Ce fichier charge une bibliothèque libcurl.dll placée à côté, mais la DLL est malveillante. Cette technique, appelée DLL side‑loading, exploite la confiance du logiciel légitime pour charger du code hostile. Notepad++ avait déjà retiré libcurl.dll de son processus de mise à jour pour éviter ce vecteur.",
+        "url": "",
+        "caption": ""
+      },
+      {
+        "type": "heading",
+        "value": "Déploiement du cheval de Troie MopsStealer",
+        "url": "",
+        "caption": ""
+      },
+      {
+        "type": "text",
+        "value": "La DLL piégée ajoute des exceptions à Microsoft Defender pour les dossiers temporaires et C:\\ProgramData, puis déchiffre le malware MopsStealer. Ce dernier s’installe sous le nom RuntimeBroker.exe et crée quatre tâches planifiées pour relancer le code après chaque redémarrage. Depuis un serveur de commande, l’attaquant télécharge d’autres modules, dont un voleur d’identifiants. Des copies de MopsStealer ont déjà été repérées dans de fausses applications d’IA et dans un faux portage PC de GTA 6.",
+        "url": "",
+        "caption": ""
+      },
+      {
+        "type": "heading",
+        "value": "Comment détecter et se protéger",
+        "url": "",
+        "caption": ""
+      },
+      {
+        "type": "text",
+        "value": "• Vérifier les dossiers ~/.claude/skills et ~/.claude/plugins pour tout .exe placé à côté de gup.xml et libcurl.dll.\n• Rechercher un RuntimeBroker.exe dans C:\\ProgramData\\Windows\\Microsoft – le vrai fichier se trouve dans System32.\n• Si l’un de ces fichiers est présent, couper le réseau, réinstaller Windows et changer immédiatement tous les mots de passe et jetons d’accès depuis un appareil sain.\n• Contrôler le journal de sécurité GitHub pour détecter des commits ou workflows inconnus.\n• Installer les compétences uniquement depuis le dépôt officiel de l’auteur (ex. DietrichGebert/ponytail).",
+        "url": "",
+        "caption": ""
+      },
+      {
+        "type": "heading",
+        "value": "Conclusion",
+        "url": "",
+        "caption": ""
+      },
+      {
+        "type": "text",
+        "value": "Les faux plugins pour Claude Code illustrent la facilité avec laquelle des dépôts populaires peuvent être détournés pour diffuser des malwares via le side‑loading de DLL. La vigilance sur la provenance des plugins, la surveillance des fichiers inhabituels et la réinitialisation complète du système restent les meilleures défenses contre ce type d’attaque.",
+        "url": "",
+        "caption": ""
+      },
+      {
+        "type": "text",
+        "url": "",
+        "caption": "",
+        "value": "Sources : Clubic"
+      }
+    ],
+    "archiveAfterMonths": 6,
+    "archivedManually": false,
+    "keepActive": false,
+    "pinned": false
   }
 ]
