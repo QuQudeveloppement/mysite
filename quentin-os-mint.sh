@@ -63,7 +63,7 @@ uninstall() {
   rm -f "$HOME"/.local/share/applications/quentin-*.desktop
   rm -f "$HOME/.config/autostart/quentin-splash.desktop"
   grep -l "QUENTIN-OS-OVERRIDE" "$HOME"/.local/share/applications/*.desktop 2>/dev/null | xargs -r rm -f
-  rm -rf "$HOME/.local/share/icons/Quentin-Icons"
+  rm -rf "$HOME"/.local/share/icons/Quentin-Icons* "$HOME"/.themes/Quentin-Perso* "$HOME/.config/quentin-os"
   for f in $RENAME_FILES; do
     d="$BACKUP/rename/$(echo "$f" | tr / _)"
     [ -f "$d" ] && sudo cp "$d" "$f" || true
@@ -106,7 +106,7 @@ banner() {
   \__\_\\___/|_____|_| \_| |_| |___|_| \_|   \___/|____/
 
 ART
-  printf '\033[0m   Bureau QUENTIN OS pour Linux Mint - version 0.3\n\n'
+  printf '\033[0m   Bureau QUENTIN OS pour Linux Mint - version 0.4\n\n'
 }
 banner
 cat <<TXT
@@ -263,6 +263,11 @@ gi.require_version("Gtk", "3.0")
 from gi.repository import Gtk, Gio, GLib, Gdk, GdkPixbuf
 
 HOME = os.path.expanduser("~")
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+try:
+    import quentin_theme as qt
+except Exception:
+    qt = None
 SYS_BG = "/usr/share/backgrounds/quentin-os"
 LOGO = SYS_BG + "/logo-full.png"
 SPLASH = os.path.join(HOME, ".local/share/quentin-os/apps/quentin_splash.py")
@@ -362,7 +367,8 @@ class SettingsApp(Gtk.Window):
         side.set_size_request(210, -1)
         box.pack_start(side, False, False, 0)
         box.pack_start(self.stack, True, True, 0)
-        for name, title, fn in (("app", "Apparence", self.p_appearance), ("bar", "Barre des tâches", self.p_taskbar),
+        for name, title, fn in (("app", "Apparence", self.p_appearance), ("theme", "Thème", self.p_theme), ("icons", "Icônes", self.p_icons),
+                                ("bar", "Barre des tâches", self.p_taskbar),
                                 ("lock", "Écran de verrouillage", self.p_lock), ("sys", "Système", self.p_system),
                                 ("about", "À propos", self.p_about)):
             self.stack.add_titled(fn(), name, title)
@@ -431,15 +437,6 @@ class SettingsApp(Gtk.Window):
                 fb.add(btn)
             box.pack_start(fb, False, False, 0)
         if self.interface:
-            themes = self._list_themes(["/usr/share/themes", os.path.join(HOME, ".themes")], "gtk-3.0")
-            def set_theme(n):
-                self.interface.set_string("gtk-theme", n)
-                if self.wm: self.wm.set_string("theme", n)
-                if self.theme and os.path.isdir("/usr/share/themes/%s/cinnamon" % n):
-                    self.theme.set_string("name", n)
-            box.pack_start(row("Thème des fenêtres", self._combo(themes, self.interface.get_string("gtk-theme"), set_theme)), False, False, 0)
-            icons = self._list_themes(["/usr/share/icons", os.path.join(HOME, ".local/share/icons")], "index.theme")
-            box.pack_start(row("Thème d'icônes", self._combo(icons, self.interface.get_string("icon-theme"), lambda n: self.interface.set_string("icon-theme", n))), False, False, 0)
             fb = Gtk.FontButton()
             fb.set_font(self.interface.get_string("font-name"))
             fb.connect("font-set", lambda w: self.interface.set_string("font-name", w.get_font()))
@@ -456,6 +453,171 @@ class SettingsApp(Gtk.Window):
         pb.set_sensitive(os.path.exists(SPLASH))
         pb.connect("clicked", lambda _: run_detached(["python3", SPLASH]))
         box.pack_start(row("", pb), False, False, 0)
+        return sc
+
+    # -- thème et icônes personnalisables
+    def _cfg(self):
+        if not hasattr(self, "cfg"):
+            self.cfg = qt.load_cfg()
+        return self.cfg
+
+    @staticmethod
+    def _rgba(h):
+        r = Gdk.RGBA()
+        r.parse(h)
+        return r
+
+    @staticmethod
+    def _hex(r):
+        return "#%02x%02x%02x" % (int(r.red * 255 + .5), int(r.green * 255 + .5), int(r.blue * 255 + .5))
+
+    def _svg_pixbuf(self, svg, size=64):
+        try:
+            stream = Gio.MemoryInputStream.new_from_bytes(GLib.Bytes.new(svg.encode("utf-8")))
+            return GdkPixbuf.Pixbuf.new_from_stream_at_scale(stream, size, size, True, None)
+        except Exception:
+            return None
+
+    def p_theme(self):
+        sc, box = page("Thème")
+        if not qt:
+            box.pack_start(Gtk.Label(label="Moteur de thème indisponible."), False, False, 0)
+            return sc
+        c = self._cfg()
+        pc = Gtk.ComboBoxText()
+        for n in qt.PRESETS:
+            pc.append_text(n)
+        b1 = Gtk.ColorButton.new_with_rgba(self._rgba(c["accent1"]))
+        b2 = Gtk.ColorButton.new_with_rgba(self._rgba(c["accent2"]))
+        b1.connect("color-set", lambda w: c.__setitem__("accent1", self._hex(w.get_rgba())))
+        b2.connect("color-set", lambda w: c.__setitem__("accent2", self._hex(w.get_rgba())))
+
+        def on_preset(w):
+            n = w.get_active_text()
+            if n in qt.PRESETS:
+                c["accent1"], c["accent2"] = qt.PRESETS[n]
+                b1.set_rgba(self._rgba(c["accent1"]))
+                b2.set_rgba(self._rgba(c["accent2"]))
+        pc.connect("changed", on_preset)
+        box.pack_start(row("Palette prédéfinie", pc), False, False, 0)
+        box.pack_start(row("Couleur principale", b1), False, False, 0)
+        box.pack_start(row("Couleur secondaire", b2), False, False, 0)
+        scales = {}
+
+        def scale(key, lo, hi, step, label):
+            s = Gtk.Scale.new_with_range(Gtk.Orientation.HORIZONTAL, lo, hi, step)
+            s.set_value(float(c[key]))
+            s.set_size_request(280, -1)
+            s.connect("value-changed", lambda w: c.__setitem__(key, w.get_value()))
+            scales[key] = s
+            box.pack_start(row(label, s), False, False, 0)
+        scale("glass", 0.45, 1.0, 0.01, "Opacité des fenêtres (verre)")
+        scale("radius", 0, 26, 1, "Arrondi des coins")
+        scale("glow", 0.0, 1.0, 0.05, "Intensité de la lueur")
+        styles = list(qt.PANEL_STYLES.values())
+        sc_combo = Gtk.ComboBoxText()
+        for s in styles:
+            sc_combo.append_text(s)
+        sc_combo.set_active(list(qt.PANEL_STYLES).index(c["panel_style"]) if c["panel_style"] in qt.PANEL_STYLES else 0)
+        sc_combo.connect("changed", lambda w: c.__setitem__("panel_style", list(qt.PANEL_STYLES)[w.get_active()]))
+        box.pack_start(row("Style des boutons de la barre", sc_combo), False, False, 0)
+        status = Gtk.Label(xalign=0)
+        btn = Gtk.Button(label="Appliquer le thème et les icônes")
+        btn.get_style_context().add_class("suggested-action")
+        rst = Gtk.Button(label="Réinitialiser (cyan et violet)")
+
+        def run(reset=False):
+            try:
+                if reset:
+                    c.update({k: qt.DEFAULTS[k] for k in ("accent1", "accent2", "glass", "radius", "glow", "panel_style", "icon_style")})
+                    b1.set_rgba(self._rgba(c["accent1"]))
+                    b2.set_rgba(self._rgba(c["accent2"]))
+                    for k, s in scales.items():
+                        s.set_value(float(c[k]))
+                    sc_combo.set_active(0)
+                c["radius"] = int(c["radius"])
+                t, i = qt.apply_all(c)
+                status.set_text("Appliqué.")
+            except Exception as e:
+                status.set_text("Erreur : %s" % e)
+            btn.set_sensitive(True)
+            rst.set_sensitive(True)
+            return False
+
+        def go(_, reset=False):
+            status.set_text("Application en cours...")
+            btn.set_sensitive(False)
+            rst.set_sensitive(False)
+            GLib.timeout_add(80, run, reset)
+        btn.connect("clicked", go)
+        rst.connect("clicked", lambda _: go(_, True))
+        bb = Gtk.Box(spacing=10)
+        bb.pack_start(btn, False, False, 0)
+        bb.pack_start(rst, False, False, 0)
+        box.pack_start(bb, False, False, 8)
+        box.pack_start(status, False, False, 0)
+        box.pack_start(Gtk.Separator(), False, False, 8)
+        if self.interface:
+            themes = self._list_themes(["/usr/share/themes", os.path.join(HOME, ".themes")], "gtk-3.0")
+            def set_theme(n):
+                self.interface.set_string("gtk-theme", n)
+                if self.wm:
+                    self.wm.set_string("theme", n)
+                if self.theme and os.path.isdir("/usr/share/themes/%s/cinnamon" % n):
+                    self.theme.set_string("name", n)
+            box.pack_start(row("Autre thème installé", self._combo(themes, self.interface.get_string("gtk-theme"), set_theme)), False, False, 0)
+            box.pack_start(Gtk.Label(xalign=0, wrap=True, label="Choisir un autre thème remplace temporairement le thème QUENTIN OS. Cliquez sur « Appliquer » pour le retrouver."), False, False, 0)
+        return sc
+
+    def p_icons(self):
+        sc, box = page("Icônes")
+        if not qt:
+            box.pack_start(Gtk.Label(label="Moteur de thème indisponible."), False, False, 0)
+            return sc
+        c = self._cfg()
+        prev = Gtk.Box(spacing=10)
+        box.pack_start(prev, False, False, 4)
+
+        def refresh():
+            for ch in prev.get_children():
+                prev.remove(ch)
+            for g in ("folder", "globe", "terminal", "gear", "play", "bag", "music", "notes"):
+                pb = self._svg_pixbuf(qt.icon_svg(g, c["icon_style"], c["accent1"], c["accent2"]), 64)
+                if pb:
+                    prev.pack_start(Gtk.Image.new_from_pixbuf(pb), False, False, 0)
+            prev.show_all()
+        names = list(qt.ICON_STYLES)
+        cb = Gtk.ComboBoxText()
+        for n in names:
+            cb.append_text(qt.ICON_STYLES[n])
+        cb.set_active(names.index(c["icon_style"]) if c["icon_style"] in names else 0)
+
+        def on_style(w):
+            c["icon_style"] = names[w.get_active()]
+            refresh()
+        cb.connect("changed", on_style)
+        box.pack_start(row("Style des icônes QUENTIN OS", cb), False, False, 0)
+        status = Gtk.Label(xalign=0)
+        ab = Gtk.Button(label="Appliquer ce style")
+        ab.get_style_context().add_class("suggested-action")
+
+        def apply(_):
+            try:
+                qt.apply_icons(c)
+                qt.save_cfg(c)
+                status.set_text("Appliqué.")
+            except Exception as e:
+                status.set_text("Erreur : %s" % e)
+        ab.connect("clicked", apply)
+        box.pack_start(row("", ab), False, False, 0)
+        box.pack_start(status, False, False, 0)
+        box.pack_start(Gtk.Label(xalign=0, wrap=True, label="Les couleurs des icônes suivent la palette choisie dans l'onglet Thème."), False, False, 0)
+        box.pack_start(Gtk.Separator(), False, False, 8)
+        if self.interface:
+            packs = [p for p in self._list_themes(["/usr/share/icons", os.path.join(HOME, ".local/share/icons")], "index.theme") if not p.startswith("Quentin-")]
+            packs = [p for p in packs if os.path.isdir(os.path.join("/usr/share/icons", p, "scalable")) or os.path.isdir(os.path.join("/usr/share/icons", p, "48x48")) or os.path.isdir(os.path.join("/usr/share/icons", p, "32x32")) or os.path.isdir(os.path.join(HOME, ".local/share/icons", p))]
+            box.pack_start(row("Autre pack d'icônes installé", self._combo(packs, self.interface.get_string("icon-theme"), lambda n: self.interface.set_string("icon-theme", n))), False, False, 0)
+        refresh()
         return sc
 
     def _desklets(self):
@@ -489,6 +651,57 @@ class SettingsApp(Gtk.Window):
         ah.set_active(any(p == "1:true" for p in self.cin.get_strv("panels-autohide")))
         ah.connect("notify::active", lambda w, _: self.cin.set_strv("panels-autohide", ["1:true" if w.get_active() else "1:false"]))
         box.pack_start(row("Masquer automatiquement", ah), False, False, 0)
+        def current_zone():
+            for e in self.cin.get_strv("enabled-applets"):
+                p = e.split(":")
+                if len(p) > 3 and p[3].startswith("menu@"):
+                    return p[1]
+            return "center"
+
+        def set_zone(zone):
+            out = []
+            for e in self.cin.get_strv("enabled-applets"):
+                p = e.split(":")
+                if len(p) > 3 and (p[3].startswith("menu@") or p[3].startswith("grouped-window-list@")):
+                    p[1] = zone
+                out.append(":".join(p))
+            self.cin.set_strv("enabled-applets", out)
+        zones = {"center": "Centré", "left": "À gauche"}
+        zc = Gtk.ComboBoxText()
+        for z in zones.values():
+            zc.append_text(z)
+        zc.set_active(list(zones).index(current_zone()) if current_zone() in zones else 0)
+        zc.connect("changed", lambda w: set_zone(list(zones)[w.get_active()]))
+        box.pack_start(row("Alignement du menu et des applications", zc), False, False, 0)
+        import json as _json
+        try:
+            sizes = _json.loads(self.cin.get_string("panel-zone-icon-sizes"))
+        except Exception:
+            sizes = []
+        cur = 32
+        for s in sizes:
+            if s.get("panelId") == 1:
+                cur = int(s.get("center", 32))
+        isp = Gtk.SpinButton.new_with_range(16, 56, 2)
+        isp.set_value(cur)
+
+        def set_size(w):
+            v = int(w.get_value())
+            try:
+                data = _json.loads(self.cin.get_string("panel-zone-icon-sizes"))
+            except Exception:
+                data = []
+            found = False
+            for s in data:
+                if s.get("panelId") == 1:
+                    s["center"] = v
+                    s["left"] = min(v, 28)
+                    found = True
+            if not found:
+                data.append({"panelId": 1, "left": min(v, 28), "center": v, "right": 22})
+            self.cin.set_string("panel-zone-icon-sizes", _json.dumps(data))
+        isp.connect("value-changed", set_size)
+        box.pack_start(row("Taille des icônes (px)", isp), False, False, 0)
         for uuid, label, y in (("quentin-clock@quentin-os", "Widget horloge", 70), ("quentin-system@quentin-os", "Widget système", 230)):
             sw = Gtk.Switch()
             sw.set_active(any(d.startswith(uuid + ":") for d in self._desklets()))
@@ -1039,33 +1252,158 @@ if __name__ == "__main__":
     Gtk.main()
 
 QAPPSEOF
-cat > "$DATA/gen_icons.py" <<'QICONEOF'
+cat > "$DATA/apps/quentin_theme.py" <<'QTHEMEEOF'
 #!/usr/bin/env python3
-"""Génère le thème d'icônes QUENTIN OS (tuiles en verre, traits cyan/violet)."""
-import os, sys
+"""Moteur de thème QUENTIN OS : couleurs, verre, arrondis, style de barre, packs d'icônes."""
+import json, os, shutil, subprocess, sys
 
-OUT = sys.argv[1]
-APPS = os.path.join(OUT, "scalable", "apps")
-os.makedirs(APPS, exist_ok=True)
+HOME = os.path.expanduser("~")
+CFG_PATH = os.path.join(HOME, ".config/quentin-os/theme.json")
+DATA = os.path.join(HOME, ".local/share/quentin-os")
+DEFAULTS = {"accent1": "#22d3ee", "accent2": "#a855f7", "glass": 0.82, "radius": 14, "glow": 0.5,
+            "panel_style": "minimal", "icon_style": "tile", "tslot": 0, "islot": 0}
+PRESETS = {"Cyan et violet": ("#22d3ee", "#a855f7"), "Océan": ("#38bdf8", "#2563eb"), "Aurore": ("#34d399", "#22d3ee"),
+           "Soleil": ("#fb923c", "#f43f5e"), "Rubis": ("#f43f5e", "#a855f7"), "Menthe": ("#2dd4bf", "#a3e635"),
+           "Argent": ("#e2e8f0", "#94a3b8")}
+PANEL_STYLES = {"minimal": "Minimal", "contours": "Contours", "pilules": "Pilules lumineuses"}
+ICON_STYLES = {"tile": "Tuiles de verre", "round": "Pastilles rondes", "solid": "Aplat de couleur", "line": "Contour seul"}
+THEME_NAMES = ("Quentin-Perso", "Quentin-Perso-2")
+ICON_NAMES = ("Quentin-Icons", "Quentin-Icons-2")
 
-DEFS = ('<defs>'
-        '<linearGradient id="t" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#171a58"/><stop offset="1" stop-color="#3a0f6b"/></linearGradient>'
-        '<linearGradient id="a" gradientUnits="userSpaceOnUse" x1="40" y1="40" x2="216" y2="216"><stop offset="0" stop-color="#22d3ee"/><stop offset="1" stop-color="#c084fc"/></linearGradient>'
-        '</defs>')
-TILE = ('<rect x="12" y="12" width="232" height="232" rx="58" fill="url(#t)" stroke="url(#a)" stroke-width="7"/>'
-        '<path d="M12 76 a58 58 0 0 1 58-58 h116 a58 58 0 0 1 58 58 v14 q-116 44 -232 0z" fill="#ffffff" opacity="0.07"/>')
+
+# ---------------------------------------------------------------- couleurs
+def hex_rgb(h):
+    h = h.lstrip("#")
+    return int(h[0:2], 16), int(h[2:4], 16), int(h[4:6], 16)
+
+
+def rgba(h, a):
+    r, g, b = hex_rgb(h)
+    return "rgba(%d,%d,%d,%.2f)" % (r, g, b, max(0.0, min(1.0, a)))
+
+
+def mix(a, b, t):
+    ra, rb = hex_rgb(a), hex_rgb(b)
+    return "#%02x%02x%02x" % tuple(int(ra[i] * (1 - t) + rb[i] * t) for i in range(3))
+
+
+def load_cfg():
+    c = dict(DEFAULTS)
+    try:
+        c.update(json.load(open(CFG_PATH)))
+    except Exception:
+        pass
+    return c
+
+
+def save_cfg(c):
+    os.makedirs(os.path.dirname(CFG_PATH), exist_ok=True)
+    json.dump(c, open(CFG_PATH, "w"), indent=2)
+
+
+# ---------------------------------------------------------------- CSS
+def css_gtk(c):
+    a1, a2, g, r, gl = c["accent1"], c["accent2"], c["glass"], int(c["radius"]), c["glow"]
+    L = ["/* ===== QUENTIN OS : thème personnalisé ===== */",
+         "window, .background { background-color: rgba(11,16,48,%.2f); color: #e8f1ff; }" % g,
+         "headerbar, .titlebar { background: linear-gradient(90deg, %s, %s); border-bottom: 1px solid %s; }" % (rgba(a1, .20), rgba(a2, .20), rgba(a1, .45)),
+         "decoration { border-radius: %dpx; border: 1px solid %s; box-shadow: 0 8px 32px %s, 0 0 0 1px %s; }" % (r, rgba(a2, .55), rgba(a2, .8 * gl), rgba(a1, .25)),
+         "button { border-radius: %dpx; border: 1px solid %s; background-image: none; background-color: rgba(255,255,255,.06); transition: all 150ms ease; }" % (max(2, r - 4), rgba(a1, .40)),
+         "button:hover { background-color: %s; box-shadow: 0 0 10px %s; }" % (rgba(a1, .22), rgba(a1, 1.1 * gl)),
+         "button.suggested-action, button:checked { background-image: linear-gradient(90deg, %s, %s); color: #050816; }" % (a1, a2),
+         "entry, spinbutton, textview text { border-radius: %dpx; border: 1px solid %s; background-color: rgba(5,8,22,.65); color: #e8f1ff; }" % (max(2, r - 4), rgba(a1, .35)),
+         "entry:focus { border-color: %s; box-shadow: 0 0 8px %s; }" % (a1, rgba(a1, 1.2 * gl)),
+         "*:selected, row:selected, selection { background-color: %s; color: #fff; }" % rgba(a2, .60),
+         "scrollbar slider { border-radius: 8px; background-color: %s; }" % rgba(a1, .50),
+         "menu, .popup, tooltip { border-radius: %dpx; border: 1px solid %s; background-color: rgba(10,12,40,.94); }" % (max(4, r - 2), rgba(a2, .55)),
+         "switch:checked { background-image: linear-gradient(90deg, %s, %s); }" % (a1, a2),
+         "progressbar progress, levelbar block.filled { background-image: linear-gradient(90deg, %s, %s); border-radius: 6px; }" % (a1, a2),
+         ".nemo-window .sidebar, .nemo-window .view { background-color: rgba(8,12,40,.78); }"]
+    return "\n".join(L) + "\n"
+
+
+def css_shell(c):
+    a1, a2, g, r, gl = c["accent1"], c["accent2"], c["glass"], int(c["radius"]), c["glow"]
+    style = c["panel_style"]
+    L = ["/* ===== QUENTIN OS : bureau (barre, menu, notifications) ===== */",
+         "#panel { background-color: rgba(8,10,38,%.2f); border-top: 2px solid %s; box-shadow: 0 -6px 30px %s; font-weight: bold; }" % (min(.95, g - .04), rgba(a1, .70), rgba(a2, .8 * gl)),
+         ".panel-top, .panel-bottom { background-color: rgba(8,10,38,%.2f); }" % min(.95, g - .04),
+         ".applet-box { padding: 0 6px; border-radius: %dpx; margin: 6px 2px; transition-duration: 150; }" % r,
+         ".applet-box:hover { background-color: %s; box-shadow: 0 0 12px %s; }" % (rgba(a1, .20), rgba(a1, 1.0 * gl)),
+         ".applet-label { color: #e8f1ff; font-weight: bold; padding: 0 6px; }",
+         ".menu { background-color: rgba(10,12,40,%.2f); border: 1px solid %s; border-radius: %dpx; box-shadow: 0 10px 40px %s; }" % (min(.97, g + .1), rgba(a2, .65), r + 4, rgba(a2, 1.1 * gl)),
+         ".menu-applications-inner-box, .menu-favorites-box, .menu-categories-box { background-color: transparent; }",
+         ".menu-application-button-selected, .menu-category-button-selected { background-color: %s; border-radius: %dpx; box-shadow: 0 0 8px %s; }" % (rgba(a1, .28), max(4, r - 2), rgba(a1, gl)),
+         ".menu-search-entry { background-color: rgba(5,8,22,.7); border: 1px solid %s; border-radius: %dpx; color: #e8f1ff; }" % (rgba(a1, .5), r),
+         ".popup-menu, .calendar { background-color: rgba(10,12,40,.92); border: 1px solid %s; border-radius: %dpx; }" % (rgba(a2, .55), r),
+         ".notification { background-color: rgba(10,12,40,.92); border: 1px solid %s; border-radius: %dpx; }" % (rgba(a1, .6), r),
+         ".calendar-today { background-color: %s; border-radius: %dpx; }" % (rgba(a1, .35), max(4, r - 2)),
+         ".grouped-window-list-thumbnail-menu, .grouped-window-list-thumbnail-alert { background-color: rgba(10,12,40,.94); border: 1px solid %s; border-radius: %dpx; padding: 8px; }" % (rgba(a2, .6), r + 2)]
+    item = ".grouped-window-list-item-box"
+    if style == "contours":
+        L += ["%s { border-radius: %dpx; margin: 8px 3px; padding: 0 5px; background-color: transparent; border: 1px solid %s; transition-duration: 150; }" % (item, max(4, r - 2), rgba(a1, .45)),
+              "%s:hover { background-color: %s; box-shadow: 0 0 12px %s; }" % (item, rgba(a1, .20), rgba(a1, 1.0 * gl)),
+              "%s:focus, %s:active { background-color: %s; border: 1px solid %s; }" % (item, item, rgba(a2, .30), a1)]
+    elif style == "pilules":
+        L += ["%s { border-radius: 40px; margin: 8px 4px; padding: 0 10px; background-color: %s; border: none; box-shadow: 0 0 %dpx %s; transition-duration: 150; }" % (item, rgba(a1, .12), int(16 * gl), rgba(a1, .7 * gl)),
+              "%s:hover { background-color: %s; box-shadow: 0 0 %dpx %s; }" % (item, rgba(a1, .26), int(22 * gl) + 4, rgba(a1, 1.2 * gl)),
+              "%s:focus, %s:active { background-color: %s; box-shadow: 0 0 %dpx %s; }" % (item, item, rgba(a2, .40), int(22 * gl) + 4, rgba(a2, 1.2 * gl))]
+    else:  # minimal : aucun contour, seulement un repère sous l'application
+        L += ["%s { border-radius: %dpx; margin: 7px 3px; padding: 0 8px; background-color: transparent; border: none; border-bottom: 2px solid transparent; transition-duration: 150; }" % (item, r),
+              "%s:hover { background-color: %s; box-shadow: 0 0 %dpx %s; }" % (item, rgba(a1, .16), int(14 * gl * 2), rgba(a1, gl)),
+              "%s:focus, %s:active { background-color: %s; border-bottom: 3px solid %s; }" % (item, item, rgba(a2, .26), a1),
+              "%s:running { border-bottom: 2px solid %s; }" % (item, rgba(a2, .9))]
+    return "\n".join(L) + "\n"
+
+
+# ---------------------------------------------------------------- thème
+def find_base():
+    for t in ("Mint-Y-Dark-Aqua", "Mint-Y-Dark", "Mint-Y-Dark-Purple", "Mint-Y-Dark-Blue"):
+        for d in ("/usr/share/themes", os.path.join(HOME, ".themes")):
+            p = os.path.join(d, t)
+            if os.path.isdir(p):
+                return t, p
+    return None, None
+
+
+def build_theme(name, c):
+    base_name, base = find_base()
+    if not base:
+        raise RuntimeError("Thème de base introuvable")
+    dst = os.path.join(HOME, ".themes", name)
+    shutil.rmtree(dst, ignore_errors=True)
+    os.makedirs(os.path.dirname(dst), exist_ok=True)
+    shutil.copytree(base, dst, symlinks=True)
+    idx = os.path.join(dst, "index.theme")
+    if os.path.exists(idx):
+        txt = open(idx, encoding="utf-8").read().replace(base_name, name)
+        lines = []
+        for l in txt.splitlines():
+            if l.startswith("Name=") or l.startswith("Name["):
+                if l.startswith("Name="):
+                    l = "Name=" + name
+                else:
+                    continue
+            lines.append(l)
+        open(idx, "w", encoding="utf-8").write("\n".join(lines) + "\n")
+    for f, css in (("gtk-3.0/gtk.css", css_gtk(c)), ("gtk-3.0/gtk-dark.css", css_gtk(c)), ("cinnamon/cinnamon.css", css_shell(c))):
+        p = os.path.join(dst, f)
+        if os.path.exists(p):
+            with open(p, "a", encoding="utf-8") as fh:
+                fh.write("\n" + css)
+    return dst
+
+
+# ---------------------------------------------------------------- icônes
 G = '<g fill="none" stroke="url(#a)" stroke-width="13" stroke-linecap="round" stroke-linejoin="round">%s</g>'
 FILL = 'fill="url(#a)" stroke="none"'
-
 GLYPHS = {
  "folder": '<path d="M56 100 v-14 a10 10 0 0 1 10-10 h36 l16 18 h72 a10 10 0 0 1 10 10 v68 a10 10 0 0 1 -10 10 h-124 a10 10 0 0 1 -10-10z"/>',
  "terminal": '<path d="M70 92 l46 36 -46 36"/><path d="M132 172 h58"/>',
  "globe": '<circle cx="128" cy="128" r="62"/><ellipse cx="128" cy="128" rx="26" ry="62"/><path d="M66 128 h124"/><path d="M78 98 q50 18 100 0"/><path d="M78 158 q50 -18 100 0"/>',
  "gear": '<circle cx="128" cy="128" r="46"/><circle cx="128" cy="128" r="20"/><circle cx="128" cy="128" r="64" stroke-width="20" stroke-dasharray="15 18.4"/>',
  "calc": '<rect x="84" y="62" width="88" height="132" rx="14"/><path d="M100 88 h56" stroke-width="10"/>'
-         '<circle cx="104" cy="124" r="3" ' + FILL + '/><circle cx="128" cy="124" r="3" ' + FILL + '/><circle cx="152" cy="124" r="3" ' + FILL + '/>'
-         '<circle cx="104" cy="150" r="3" ' + FILL + '/><circle cx="128" cy="150" r="3" ' + FILL + '/><circle cx="152" cy="150" r="3" ' + FILL + '/>'
-         '<circle cx="104" cy="176" r="3" ' + FILL + '/><circle cx="128" cy="176" r="3" ' + FILL + '/><circle cx="152" cy="176" r="3" ' + FILL + '/>',
+         + "".join('<circle cx="%d" cy="%d" r="3" %s/>' % (x, y, FILL) for y in (124, 150, 176) for x in (104, 128, 152)),
  "monitor": '<path d="M58 170 l32-44 28 22 30-56 50 54"/><path d="M58 196 h140"/>',
  "notes": '<rect x="80" y="60" width="96" height="136" rx="14"/><path d="M100 98 h56"/><path d="M100 126 h56"/><path d="M100 154 h34"/>',
  "bag": '<rect x="72" y="98" width="112" height="94" rx="16"/><path d="M104 98 v-10 a24 24 0 0 1 48 0 v10"/><path d="M110 140 q18 18 36 0"/>',
@@ -1081,8 +1419,16 @@ GLYPHS = {
  "qlogo": '<circle cx="124" cy="124" r="58"/><path d="M146 146 l40 40" stroke-width="16"/>',
  "generic": '<circle cx="128" cy="128" r="56"/><circle cx="128" cy="128" r="14" ' + FILL + '/>',
 }
+import re
 
-# nom d'icône système (ou de l'appli) -> glyphe
+
+def _fix(g):
+    g = re.sub(r'M(-?\d+) (-?\d+) h(-?\d+)', lambda m: 'M%s %s L%d %s' % (m.group(1), m.group(2), int(m.group(1)) + int(m.group(3)), m.group(2)), g)
+    return re.sub(r'M(-?\d+) (-?\d+) v(-?\d+)', lambda m: 'M%s %s L%s %d' % (m.group(1), m.group(2), m.group(1), int(m.group(2)) + int(m.group(3))), g)
+
+
+GLYPHS = {k: _fix(v) for k, v in GLYPHS.items()}
+
 MAP = {
  "quentin-files": "folder", "quentin-settings": "gear", "quentin-monitor": "monitor", "quentin-notes": "notes", "quentin-calc": "calc",
  "firefox": "globe", "firefox-esr": "globe", "web-browser": "globe",
@@ -1101,43 +1447,95 @@ MAP = {
  "shotwell": "image", "org.gnome.Shotwell": "image", "pix": "image", "eog": "image", "org.gnome.eog": "image",
  "mintupdate": "download", "mintupdate-symbolic": "download", "warpinator": "download", "transmission-gtk": "download",
  "thunderbird": "mail", "org.mozilla.Thunderbird": "mail", "mail-client": "mail",
- "mint-logo": "qlogo", "cinnamon": "qlogo", "cinnamon-session": "qlogo", "cinnamon-menu-editor": "folder", "start-here": "qlogo", "linuxmint-logo": "qlogo",
+ "mint-logo": "qlogo", "cinnamon": "qlogo", "cinnamon-session": "qlogo", "cinnamon-menu-editor": "folder",
+ "start-here": "qlogo", "linuxmint-logo": "qlogo",
 }
 
-import re
-def fixlines(g):
-    # chemins "M x y h n" / "M x y v n" réécrits en lignes absolues (compatibilité maximale)
-    g = re.sub(r'M(-?\d+) (-?\d+) h(-?\d+)', lambda m: 'M%s %s L%d %s' % (m.group(1), m.group(2), int(m.group(1)) + int(m.group(3)), m.group(2)), g)
-    g = re.sub(r'M(-?\d+) (-?\d+) v(-?\d+)', lambda m: 'M%s %s L%s %d' % (m.group(1), m.group(2), m.group(1), int(m.group(2)) + int(m.group(3))), g)
-    return g
-GLYPHS = {k: fixlines(v) for k, v in GLYPHS.items()}
 
-n = 0
-for name, glyph in MAP.items():
-    svg = ('<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256">%s%s%s</svg>'
-           % (DEFS, TILE, G % GLYPHS[glyph]))
-    open(os.path.join(APPS, name + ".svg"), "w").write(svg)
-    n += 1
+def icon_svg(glyph, style, a1, a2):
+    dark1, dark2 = mix(a1, "#06081f", .86), mix(a2, "#06081f", .76)
+    if style == "solid":
+        defs = ('<linearGradient id="t" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="%s"/><stop offset="1" stop-color="%s"/></linearGradient>'
+                '<linearGradient id="a" gradientUnits="userSpaceOnUse" x1="40" y1="40" x2="216" y2="216"><stop offset="0" stop-color="#0a0d2e"/><stop offset="1" stop-color="#0a0d2e"/></linearGradient>') % (a1, a2)
+    else:
+        defs = ('<linearGradient id="t" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="%s"/><stop offset="1" stop-color="%s"/></linearGradient>'
+                '<linearGradient id="a" gradientUnits="userSpaceOnUse" x1="40" y1="40" x2="216" y2="216"><stop offset="0" stop-color="%s"/><stop offset="1" stop-color="%s"/></linearGradient>'
+                '<filter id="gl" x="-30%%" y="-30%%" width="160%%" height="160%%"><feGaussianBlur stdDeviation="5" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>') % (dark1, dark2, a1, a2)
+    gl = G % GLYPHS[glyph]
+    shine = '<path d="M12 76 a58 58 0 0 1 58-58 h116 a58 58 0 0 1 58 58 v14 q-116 44 -232 0z" fill="#ffffff" opacity="0.07"/>'
+    if style == "round":
+        body = '<circle cx="128" cy="128" r="116" fill="url(#t)" stroke="url(#a)" stroke-width="7"/>' + gl
+    elif style == "solid":
+        body = '<rect x="12" y="12" width="232" height="232" rx="58" fill="url(#t)"/>' + shine + gl
+    elif style == "line":
+        body = '<g filter="url(#gl)" transform="translate(128 128) scale(1.3) translate(-128 -128)">' + gl + '</g>'
+    else:
+        body = '<rect x="12" y="12" width="232" height="232" rx="58" fill="url(#t)" stroke="url(#a)" stroke-width="7"/>' + shine + gl
+    return '<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256"><defs>%s</defs>%s</svg>' % (defs, body)
 
-open(os.path.join(OUT, "index.theme"), "w").write(
-"""[Icon Theme]
-Name=Quentin-Icons
-Comment=Icônes QUENTIN OS (tuiles en verre, cyan et violet)
-Inherits=Papirus-Dark,Adwaita,hicolor
-Directories=scalable/apps
 
-[scalable/apps]
-Size=256
-MinSize=8
-MaxSize=512
-Type=Scalable
-Context=Applications
-""")
-print("%d icônes générées dans %s" % (n, OUT))
+def build_icons(name, c):
+    out = os.path.join(HOME, ".local/share/icons", name)
+    shutil.rmtree(out, ignore_errors=True)
+    apps = os.path.join(out, "scalable", "apps")
+    os.makedirs(apps, exist_ok=True)
+    for n, g in MAP.items():
+        open(os.path.join(apps, n + ".svg"), "w").write(icon_svg(g, c["icon_style"], c["accent1"], c["accent2"]))
+    open(os.path.join(out, "index.theme"), "w").write(
+        "[Icon Theme]\nName=%s\nComment=Icônes QUENTIN OS\nInherits=Papirus-Dark,Adwaita,hicolor\nDirectories=scalable/apps\n\n"
+        "[scalable/apps]\nSize=256\nMinSize=8\nMaxSize=512\nType=Scalable\nContext=Applications\n" % name)
+    os.makedirs(DATA, exist_ok=True)
+    shutil.copyfile(os.path.join(apps, "start-here.svg"), os.path.join(DATA, "menu-icon.svg"))
+    subprocess.run(["gtk-update-icon-cache", "-f", "-t", out], stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
+    return out
 
-QICONEOF
-python3 "$DATA/gen_icons.py" "$HOME/.local/share/icons/Quentin-Icons"
-gtk-update-icon-cache -f -t "$HOME/.local/share/icons/Quentin-Icons" 2>/dev/null || true
+
+# ---------------------------------------------------------------- application
+def gset(schema, key, value):
+    try:
+        subprocess.run(["gsettings", "set", schema, key, value], stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
+    except Exception:
+        pass
+
+
+def apply_theme(c):
+    c["tslot"] = 1 - int(c.get("tslot", 0))
+    name = THEME_NAMES[c["tslot"]]
+    build_theme(name, c)
+    gset("org.cinnamon.desktop.interface", "gtk-theme", name)
+    gset("org.cinnamon.desktop.wm.preferences", "theme", name)
+    gset("org.cinnamon.theme", "name", name)
+    return name
+
+
+def apply_icons(c):
+    c["islot"] = 1 - int(c.get("islot", 0))
+    name = ICON_NAMES[c["islot"]]
+    build_icons(name, c)
+    gset("org.cinnamon.desktop.interface", "icon-theme", name)
+    return name
+
+
+def apply_all(c):
+    t = apply_theme(c)
+    i = apply_icons(c)
+    save_cfg(c)
+    return t, i
+
+
+if __name__ == "__main__":
+    cmd = sys.argv[1] if len(sys.argv) > 1 else "apply"
+    cfg = load_cfg()
+    if cmd == "apply":
+        print("Thème %s, icônes %s" % apply_all(cfg))
+    elif cmd == "reset":
+        cfg.update({k: DEFAULTS[k] for k in ("accent1", "accent2", "glass", "radius", "glow", "panel_style", "icon_style")})
+        print("Thème %s, icônes %s" % apply_all(cfg))
+    else:
+        sys.exit("Usage : quentin_theme.py apply|reset")
+
+QTHEMEEOF
+chmod +x "$DATA/apps/quentin_theme.py"
 chmod +x "$DATA/apps/quentin_apps.py"
 cat > "$DATA/apps/quentin_splash.py" <<'QSPLASHEOF'
 #!/usr/bin/env python3
@@ -1773,10 +2171,11 @@ CINCSS2='
 .applet-box:hover { background-color: rgba(34,211,238,0.20); box-shadow: 0 0 12px rgba(34,211,238,0.5); }
 .applet-label { color: #e0f2fe; font-weight: bold; padding: 0 6px; }
 .panel-launchers .launcher { border-radius: 14px; }
-.grouped-window-list-item-box { border-radius: 16px; margin: 6px 4px; padding: 0 10px; background-color: rgba(34,211,238,0.07); border: 1px solid rgba(34,211,238,0.55); border-bottom: 3px solid rgba(34,211,238,0.55); transition-duration: 150; }
-.grouped-window-list-item-box:hover { background-color: rgba(34,211,238,0.22); box-shadow: 0 0 16px rgba(34,211,238,0.6); }
-.grouped-window-list-item-box:focus, .grouped-window-list-item-box:active { background-color: rgba(168,85,247,0.34); border: 1px solid #22d3ee; border-bottom: 3px solid #22d3ee; box-shadow: 0 0 16px rgba(168,85,247,0.7); }
-.grouped-window-list-item-box:running { border-bottom: 3px solid rgba(168,85,247,0.9); }
+.grouped-window-list-item-box { border-radius: 14px; margin: 7px 3px; padding: 0 8px; background-color: transparent; border: none; border-bottom: 2px solid transparent; transition-duration: 150; }
+.grouped-window-list-item-box:hover { background-color: rgba(34,211,238,0.16); box-shadow: 0 0 14px rgba(34,211,238,0.5); }
+.grouped-window-list-item-box:focus, .grouped-window-list-item-box:active { background-color: rgba(168,85,247,0.26); border-bottom: 3px solid #22d3ee; }
+.grouped-window-list-item-box:running { border-bottom: 2px solid rgba(168,85,247,0.9); }
+
 .grouped-window-list-thumbnail-menu, .grouped-window-list-thumbnail-alert { background-color: rgba(10,12,40,0.94); border: 1px solid rgba(168,85,247,0.6); border-radius: 16px; padding: 8px; }
 .window-list-preview, .grouped-window-list-badge { border-radius: 10px; }
 .calendar-today { background-color: rgba(34,211,238,0.35); border-radius: 12px; }
@@ -1809,6 +2208,7 @@ gs org.cinnamon desktop-effects true
 gs org.cinnamon desktop-effects-workspace true
 gs org.cinnamon.desktop.interface cursor-size 24
 gs org.cinnamon.desktop.interface gtk-theme "$THEME"
+python3 "$DATA/apps/quentin_theme.py" apply || log "  (le thème personnalisable n'a pas pu être généré : le thème QUENTIN OS de base reste actif)"
 
 # Barre des tâches unique en bas, plus haute, style Windows 11/QUENTIN OS
 gs org.cinnamon panels-enabled "['1:0:bottom']"
@@ -2275,7 +2675,7 @@ def patch(applet, changes):
             print("OK :", f)
         except Exception as e:
             print("Non modifié :", f, e)
-patch("menu@cinnamon.org", {"menu-icon-custom": True, "menu-icon": os.path.expanduser("~/.local/share/icons/Quentin-Icons/scalable/apps/start-here.svg"), "menu-label": ""})
+patch("menu@cinnamon.org", {"menu-icon-custom": True, "menu-icon": os.path.expanduser("~/.local/share/quentin-os/menu-icon.svg"), "menu-label": ""})
 patch("grouped-window-list@cinnamon.org", {"pinned-apps": ["quentin-files.desktop", "firefox.desktop", "org.gnome.Terminal.desktop", "quentin-settings.desktop", "mintinstall.desktop", "vlc.desktop", "org.gnome.Rhythmbox3.desktop", "quentin-notes.desktop"]})
 PYEOF
 nohup cinnamon --replace >/dev/null 2>&1 &
@@ -2288,7 +2688,8 @@ printf '   1. Redémarrez la machine pour voir le nouveau nom dans GRUB et l éc
 printf '   2. Ouvrez "Paramètres" pour choisir un fond d écran dans la galerie.\n'
 printf '   3. Les widgets se déplacent à la souris (clic droit : Retirer).\n'
 printf '   4. L animation de lancement se joue à chaque ouverture de session (Échap ou clic pour la passer).\n'
-printf '      Pour la revoir ou la désactiver : Paramètres > Apparence.\n\n'
+printf '      Pour la revoir ou la désactiver : Paramètres > Apparence.\n'
+printf '   5. Paramètres > Thème et Icônes : couleurs, verre, arrondis, style de la barre, icônes.\n\n'
 printf ' Journal : %s\n' "$LOG"
 printf ' Retour en arrière : bash %s uninstall\n' "$(basename "$0")"
 printf '\033[1;36m------------------------------------------------------------\033[0m\n'
