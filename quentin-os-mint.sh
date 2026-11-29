@@ -68,7 +68,7 @@ uninstall() {
     d="$BACKUP/rename/$(echo "$f" | tr / _)"
     [ -f "$d" ] && sudo cp "$d" "$f" || true
   done
-  sudo rm -f /etc/default/grub.d/98-quentin-name.cfg
+  sudo rm -f /etc/default/grub.d/98-quentin-name.cfg /etc/apt/apt.conf.d/99quentin-os /usr/local/sbin/quentin-os-reapply
   sudo update-grub >/dev/null 2>&1 || true
   rm -f "$HOME/.config/autostart/quentin-conky.desktop" "$HOME/.config/conky/quentin.conf"
   for t in /var/backups/quentin-os/backgrounds-*.tar; do
@@ -2199,6 +2199,29 @@ sudo sed -i --follow-symlinks -E 's/^(NAME|PRETTY_NAME)=.*/\1="QUENTIN OS"/' /et
 sudo mkdir -p /etc/default/grub.d
 echo 'GRUB_DISTRIBUTOR="QUENTIN OS"' | sudo tee /etc/default/grub.d/98-quentin-name.cfg >/dev/null
 sudo update-grub >/dev/null 2>&1 || log "  (update-grub a échoué : le nom dans GRUB changera au prochain essai)"
+
+# Protection contre les mises à jour : réapplique le nom et retire les fonds d'origine après chaque apt/mise à jour
+sudo tee /usr/local/sbin/quentin-os-reapply >/dev/null <<'REAPPLYEOF'
+#!/bin/sh
+# QUENTIN OS : réapplique les changements système écrasés par les mises à jour
+sed -i --follow-symlinks -E 's/^(NAME|PRETTY_NAME)=.*/\1="QUENTIN OS"/' /etc/os-release 2>/dev/null
+[ -f /etc/lsb-release ] && sed -i --follow-symlinks -E 's/^DISTRIB_DESCRIPTION=.*/DISTRIB_DESCRIPTION="QUENTIN OS"/' /etc/lsb-release
+[ -f /etc/linuxmint/info ] && sed -i -E 's/^DESCRIPTION=.*/DESCRIPTION="QUENTIN OS"/' /etc/linuxmint/info
+[ -f /usr/share/xsessions/cinnamon.desktop ] && sed -i -E '/^Name\[/d; s/^Name=.*/Name=QUENTIN OS/' /usr/share/xsessions/cinnamon.desktop
+[ -f /usr/share/xsessions/cinnamon2d.desktop ] && sed -i -E '/^Name\[/d; s/^Name=.*/Name=QUENTIN OS (rendu logiciel)/' /usr/share/xsessions/cinnamon2d.desktop
+set --
+for p in /usr/share/backgrounds/* /usr/share/cinnamon/backgrounds/* /usr/share/gnome-background-properties/*.xml; do
+  case "$p" in /usr/share/backgrounds/quentin-os|/usr/share/gnome-background-properties/quentin-os.xml) continue;; esac
+  [ -e "$p" ] && set -- "$@" "${p#/}"
+done
+if [ "$#" -gt 0 ]; then
+  mkdir -p /var/backups/quentin-os
+  tar -C / -cf "/var/backups/quentin-os/backgrounds-$(date +%s).tar" --remove-files "$@"
+fi
+exit 0
+REAPPLYEOF
+sudo chmod 755 /usr/local/sbin/quentin-os-reapply
+echo 'DPkg::Post-Invoke { "[ -x /usr/local/sbin/quentin-os-reapply ] && /usr/local/sbin/quentin-os-reapply || true"; };' | sudo tee /etc/apt/apt.conf.d/99quentin-os >/dev/null
 
 python3 - <<'PYEOF3'
 import glob, os
