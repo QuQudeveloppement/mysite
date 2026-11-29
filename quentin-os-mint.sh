@@ -5,14 +5,14 @@
 #  bordures cyan/violet), icônes, barre des tâches, menu, widgets, terminal,
 #  écran de connexion. Réversible.
 #
-#  Usage :  bash quentin-os-mint.sh [install|uninstall|repair-boot] [--plymouth (expérimental)] [--no-media]
+#  Usage :  bash quentin-os-mint.sh [install|uninstall|repair-boot] [--plymouth (expérimental)] [--no-media] [--yes]
 #  repair-boot : annule SEULEMENT le menu GRUB et l'écran de démarrage (utilisable en root depuis une console)
 #  À lancer en utilisateur normal (sudo sera demandé), dans une session Cinnamon.
 # ============================================================================
 set -euo pipefail
 
-ACTION="install"; PLY=0; MEDIA=1
-for a in "$@"; do case "$a" in install|uninstall|repair-boot) ACTION="$a";; --plymouth) PLY=1;; --no-plymouth) PLY=0;; --no-media) MEDIA=0;; esac; done
+ACTION="install"; PLY=0; MEDIA=1; YES=0
+for a in "$@"; do case "$a" in install|uninstall|repair-boot) ACTION="$a";; --plymouth) PLY=1;; --no-plymouth) PLY=0;; --no-media) MEDIA=0;; -y|--yes) YES=1;; esac; done
 
 DATA="$HOME/.local/share/quentin-os"
 BACKUP="$HOME/.quentin-os-backup"
@@ -41,7 +41,7 @@ if [ "$ACTION" = "repair-boot" ]; then
 fi
 
 [ "$(id -u)" -ne 0 ] || die "Ne lancez pas ce script avec sudo : lancez-le en utilisateur normal."
-case "${XDG_CURRENT_DESKTOP:-}" in *Cinnamon*) ;; *) die "Session Cinnamon requise (actuel : ${XDG_CURRENT_DESKTOP:-inconnu}).";; esac
+case "${XDG_CURRENT_DESKTOP:-}" in *Cinnamon*) ;; *) die "Session Linux Mint requise (session actuelle : ${XDG_CURRENT_DESKTOP:-inconnue}).";; esac
 command -v gsettings >/dev/null || die "gsettings introuvable."
 command -v dconf >/dev/null || die "dconf introuvable."
 
@@ -55,12 +55,13 @@ uninstall() {
     [ -f "$BACKUP/terminal.dconf" ] && { dconf reset -f /org/gnome/terminal/ || true; dconf load /org/gnome/terminal/ < "$BACKUP/terminal.dconf"; }
     [ -f "$BACKUP/interface.dconf" ] && { dconf reset -f /org/gnome/desktop/interface/ || true; dconf load /org/gnome/desktop/interface/ < "$BACKUP/interface.dconf"; }
   else
-    log "Pas de sauvegarde trouvée : réinitialisation aux valeurs par défaut de Cinnamon."
+    log "Pas de sauvegarde trouvée : réinitialisation aux valeurs par défaut du bureau."
     dconf reset -f /org/cinnamon/ || true
   fi
   pkill conky 2>/dev/null || true
   rm -rf "$HOME"/.local/share/cinnamon/desklets/quentin-*
   rm -f "$HOME"/.local/share/applications/quentin-*.desktop
+  rm -f "$HOME/.config/autostart/quentin-splash.desktop"
   grep -l "QUENTIN-OS-OVERRIDE" "$HOME"/.local/share/applications/*.desktop 2>/dev/null | xargs -r rm -f
   rm -rf "$HOME/.local/share/icons/Quentin-Icons"
   for f in $RENAME_FILES; do
@@ -70,6 +71,10 @@ uninstall() {
   sudo rm -f /etc/default/grub.d/98-quentin-name.cfg
   sudo update-grub >/dev/null 2>&1 || true
   rm -f "$HOME/.config/autostart/quentin-conky.desktop" "$HOME/.config/conky/quentin.conf"
+  for t in /var/backups/quentin-os/backgrounds-*.tar; do
+    [ -f "$t" ] && sudo tar -C / -xf "$t" && sudo rm -f "$t"
+  done
+  sudo rm -f /usr/share/gnome-background-properties/quentin-os.xml
   sudo rm -rf "/usr/share/themes/$THEME" "$SYS_BG"
   if [ -f "$BACKUP/slick-greeter.conf.orig" ]; then sudo cp "$BACKUP/slick-greeter.conf.orig" /etc/lightdm/slick-greeter.conf
   else sudo rm -f /etc/lightdm/slick-greeter.conf; fi
@@ -90,8 +95,43 @@ uninstall() {
 }
 [ "$ACTION" = "uninstall" ] && uninstall
 
+banner() {
+  printf '\033[1;36m'
+  cat <<'ART'
+
+   ___  _   _ _____ _   _ _____ ___ _   _     ___  ____
+  / _ \| | | | ____| \ | |_   _|_ _| \ | |   / _ \/ ___|
+ | | | | | | |  _| |  \| | | |  | ||  \| |  | | | \___ \
+ | |_| | |_| | |___| |\  | | |  | || |\  |  | |_| |___) |
+  \__\_\\___/|_____|_| \_| |_| |___|_| \_|   \___/|____/
+
+ART
+  printf '\033[0m   Bureau QUENTIN OS pour Linux Mint - version 0.3\n\n'
+}
+banner
+cat <<TXT
+Ce script transforme ce bureau en QUENTIN OS :
+  - thème, icônes, fonds d'écran, barre des tâches, widgets, écrans de verrouillage et de connexion
+  - applications QUENTIN OS : Paramètres, Fichiers, Moniteur système, Notes, Calculatrice
+  - applications multimédia (téléchargement important, option --no-media pour l'éviter)
+  - les fonds d'écran d'origine du système sont retirés (sauvegardés)
+  - le système est renommé QUENTIN OS (GRUB, session, À propos)
+
+Votre configuration actuelle est sauvegardée dans $BACKUP
+Retour en arrière complet : bash $(basename "$0") uninstall
+
+TXT
+if [ "$YES" -ne 1 ]; then
+  read -rp "Continuer ? [o/N] " _r
+  [[ "$_r" =~ ^[oOyY]$ ]] || { echo "Annulé."; exit 0; }
+fi
+mkdir -p "$BACKUP"
+LOG="$BACKUP/install.log"
+exec > >(tee -a "$LOG") 2>&1
+trap 'printf "\n\033[1;31m[ERREUR]\033[0m Échec à la ligne %s. Journal : %s\nPour annuler : bash %s uninstall\n" "$LINENO" "$LOG" "$(basename "$0")"' ERR
+
 # ----------------------------------------------------------------------------
-log "1/8 Sauvegarde de votre configuration actuelle dans $BACKUP"
+log "1/12 Sauvegarde de votre configuration actuelle dans $BACKUP"
 mkdir -p "$BACKUP" "$DATA"
 if [ ! -f "$BACKUP/cinnamon.dconf" ]; then   # ne jamais écraser la 1re sauvegarde
   dconf dump /org/cinnamon/ > "$BACKUP/cinnamon.dconf"
@@ -102,7 +142,7 @@ if [ ! -f "$BACKUP/cinnamon.dconf" ]; then   # ne jamais écraser la 1re sauvega
   command -v plymouth-set-default-theme >/dev/null && plymouth-set-default-theme > "$BACKUP/plymouth.orig" 2>/dev/null || true
 fi
 
-log "2/8 Installation des dépendances (sudo requis)"
+log "2/12 Installation des dépendances (sudo requis)"
 if ! sudo apt-get update -qq; then
   log "apt-get update a échoué (souvent : horloge de la machine en retard ou en avance, fréquent en machine virtuelle)."
   log "Synchronisation de l'heure puis nouvel essai dans 15 s..."
@@ -110,10 +150,10 @@ if ! sudo apt-get update -qq; then
   sleep 15
   sudo apt-get update -qq || die "apt-get update échoue encore. Vérifiez la date/l'heure (commande : date) et la connexion Internet, puis relancez."
 fi
-sudo apt-get install -y librsvg2-bin papirus-icon-theme fonts-inter python3 dconf-cli
+sudo apt-get install -y librsvg2-bin papirus-icon-theme fonts-inter python3 python3-gi python3-gi-cairo python3-cairo gir1.2-gtk-3.0 dconf-cli
 
 if [ "$MEDIA" -eq 1 ]; then
-  log "2b/8 Applications multimédia (lecteurs, codecs, audio, vidéo, image) - gros téléchargement"
+  log "3/12 Applications multimédia (lecteurs, codecs, audio, vidéo, image) - gros téléchargement"
   WANT="mint-meta-codecs ffmpeg vlc celluloid rhythmbox audacity pavucontrol easyeffects obs-studio kdenlive handbrake gimp inkscape shotwell mediainfo-gui yt-dlp"
   AVAIL=()
   for pk in $WANT; do
@@ -124,7 +164,7 @@ if [ "$MEDIA" -eq 1 ]; then
 fi
 
 # ----------------------------------------------------------------------------
-log "3/8 Création des ressources graphiques (fond, logo)"
+log "4/12 Création des ressources graphiques (fond, logo)"
 python3 - "$DATA" <<'PYEOF'
 import random, sys
 out = sys.argv[1]
@@ -212,7 +252,7 @@ WALL="$SYS_BG/wallpaper-$WP.png"
 # (fond 4k conservé pour l'écran de connexion)
 
 # ----------------------------------------------------------------------------
-log "3b/8 Icônes QUENTIN OS et applications QUENTIN OS (Paramètres, Fichiers, Moniteur, Notes, Calculatrice)"
+log "5/12 Icônes QUENTIN OS et applications QUENTIN OS (Paramètres, Fichiers, Moniteur, Notes, Calculatrice)"
 mkdir -p "$DATA/apps" "$HOME/.local/share/applications"
 cat > "$DATA/apps/quentin_apps.py" <<'QAPPSEOF'
 #!/usr/bin/env python3
@@ -220,11 +260,26 @@ cat > "$DATA/apps/quentin_apps.py" <<'QAPPSEOF'
 import ast, operator, os, platform, shutil, signal, subprocess, sys, time
 import gi
 gi.require_version("Gtk", "3.0")
-from gi.repository import Gtk, Gio, GLib, Gdk
+from gi.repository import Gtk, Gio, GLib, Gdk, GdkPixbuf
 
 HOME = os.path.expanduser("~")
 SYS_BG = "/usr/share/backgrounds/quentin-os"
 LOGO = SYS_BG + "/logo-full.png"
+SPLASH = os.path.join(HOME, ".local/share/quentin-os/apps/quentin_splash.py")
+SPLASH_AUTO = os.path.join(HOME, ".config/autostart/quentin-splash.desktop")
+
+
+def splash_enabled():
+    try:
+        return "X-GNOME-Autostart-enabled=true" in open(SPLASH_AUTO).read()
+    except Exception:
+        return False
+
+
+def set_splash_autostart(on):
+    os.makedirs(os.path.dirname(SPLASH_AUTO), exist_ok=True)
+    with open(SPLASH_AUTO, "w") as f:
+        f.write("[Desktop Entry]\nType=Application\nName=Animation de lancement QUENTIN OS\nExec=python3 %s\nX-GNOME-Autostart-enabled=%s\n" % (SPLASH, "true" if on else "false"))
 
 
 def gset(schema):
@@ -350,6 +405,31 @@ class SettingsApp(Gtk.Window):
                 self.bg.set_string("picture-uri", "file://%s/wallpaper-%s.png" % (SYS_BG, n))
         b.connect("clicked", default_bg)
         box.pack_start(row("", b), False, False, 0)
+        tsv = os.path.join(SYS_BG, "wallpapers.tsv")
+        if self.bg and os.path.exists(tsv):
+            gl = Gtk.Label(xalign=0)
+            gl.set_markup("<b>Galerie de fonds d'écran</b>")
+            box.pack_start(gl, False, False, 6)
+            fb = Gtk.FlowBox(selection_mode=Gtk.SelectionMode.NONE, max_children_per_line=3, column_spacing=12, row_spacing=12, homogeneous=True)
+            for line in open(tsv, encoding="utf-8"):
+                if "\t" not in line:
+                    continue
+                slug, name = line.rstrip("\n").split("\t", 1)
+                path = os.path.join(SYS_BG, slug + ".png")
+                if not os.path.exists(path):
+                    continue
+                try:
+                    pb = GdkPixbuf.Pixbuf.new_from_file_at_scale(path, 200, 112, True)
+                except Exception:
+                    continue
+                btn = Gtk.Button()
+                vb = Gtk.Box(orientation=Gtk.Orientation.VERTICAL, spacing=4)
+                vb.pack_start(Gtk.Image.new_from_pixbuf(pb), False, False, 0)
+                vb.pack_start(Gtk.Label(label=name), False, False, 0)
+                btn.add(vb)
+                btn.connect("clicked", lambda _, p=path: self.bg.set_string("picture-uri", "file://" + p))
+                fb.add(btn)
+            box.pack_start(fb, False, False, 0)
         if self.interface:
             themes = self._list_themes(["/usr/share/themes", os.path.join(HOME, ".themes")], "gtk-3.0")
             def set_theme(n):
@@ -368,6 +448,14 @@ class SettingsApp(Gtk.Window):
             sw = Gtk.Switch()
             self.cin.bind("desktop-effects", sw, "active", Gio.SettingsBindFlags.DEFAULT)
             box.pack_start(row("Animations et effets", sw), False, False, 0)
+        sp = Gtk.Switch()
+        sp.set_active(splash_enabled())
+        sp.connect("notify::active", lambda w, _: set_splash_autostart(w.get_active()))
+        box.pack_start(row("Animation au lancement de la session", sp), False, False, 0)
+        pb = Gtk.Button(label="Voir l'animation")
+        pb.set_sensitive(os.path.exists(SPLASH))
+        pb.connect("clicked", lambda _: run_detached(["python3", SPLASH]))
+        box.pack_start(row("", pb), False, False, 0)
         return sc
 
     def _desklets(self):
@@ -1013,7 +1101,7 @@ MAP = {
  "shotwell": "image", "org.gnome.Shotwell": "image", "pix": "image", "eog": "image", "org.gnome.eog": "image",
  "mintupdate": "download", "mintupdate-symbolic": "download", "warpinator": "download", "transmission-gtk": "download",
  "thunderbird": "mail", "org.mozilla.Thunderbird": "mail", "mail-client": "mail",
- "mint-logo": "qlogo", "start-here": "qlogo", "linuxmint-logo": "qlogo",
+ "mint-logo": "qlogo", "cinnamon": "qlogo", "cinnamon-session": "qlogo", "cinnamon-menu-editor": "folder", "start-here": "qlogo", "linuxmint-logo": "qlogo",
 }
 
 import re
@@ -1051,6 +1139,325 @@ QICONEOF
 python3 "$DATA/gen_icons.py" "$HOME/.local/share/icons/Quentin-Icons"
 gtk-update-icon-cache -f -t "$HOME/.local/share/icons/Quentin-Icons" 2>/dev/null || true
 chmod +x "$DATA/apps/quentin_apps.py"
+cat > "$DATA/apps/quentin_splash.py" <<'QSPLASHEOF'
+#!/usr/bin/env python3
+"""Animation de lancement QUENTIN OS (plein écran, ~5 s, Échap ou clic pour passer)."""
+import getpass, math, os, random, sys, time
+import cairo
+import gi
+gi.require_version("Gtk", "3.0")
+from gi.repository import Gtk, Gdk, GLib
+
+TOTAL = 5.4
+CYAN = (0.133, 0.827, 0.933)
+VIOLET = (0.659, 0.333, 0.969)
+PINK = (0.91, 0.47, 0.98)
+TAU = math.pi * 2
+
+
+def clamp(x, a=0.0, b=1.0):
+    return max(a, min(b, x))
+
+
+def phase(t, a, b):
+    return clamp((t - a) / (b - a))
+
+
+def ease_out(x):
+    return 1 - (1 - x) ** 3
+
+
+def ease_in_out(x):
+    return x * x * (3 - 2 * x)
+
+
+def ease_out_back(x):
+    c = 1.4
+    return 1 + (c + 1) * (x - 1) ** 3 + c * (x - 1) ** 2
+
+
+class Scene:
+    def __init__(self, user):
+        r = random.Random(5)
+        self.stars = [(r.random(), r.random() * 0.88, r.uniform(0.6, 2.1), r.uniform(0, TAU), r.uniform(0.8, 2.6), r.uniform(0.002, 0.014)) for _ in range(170)]
+        self.parts = [(r.uniform(0, TAU), r.uniform(1.0, 2.1), r.uniform(0.25, 0.9) * r.choice([-1, 1]), r.uniform(1.0, 2.6), r.choice([CYAN, VIOLET, PINK])) for _ in range(54)]
+        self.user = user
+        self.bg = None
+        self.bg_size = None
+
+    # fond statique (dégradé, nébuleuses, montagnes), dessiné une seule fois
+    def make_bg(self, w, h):
+        s = cairo.ImageSurface(cairo.FORMAT_ARGB32, w, h)
+        cr = cairo.Context(s)
+        g = cairo.LinearGradient(0, 0, 0, h)
+        g.add_color_stop_rgb(0, 0.01, 0.015, 0.05)
+        g.add_color_stop_rgb(0.55, 0.06, 0.05, 0.20)
+        g.add_color_stop_rgb(1, 0.16, 0.06, 0.37)
+        cr.set_source(g)
+        cr.paint()
+        for cx, cy, rr, col, a in ((0.22, 0.30, 0.50, PINK, 0.11), (0.80, 0.62, 0.55, CYAN, 0.10), (0.50, 0.45, 0.48, VIOLET, 0.14)):
+            rg = cairo.RadialGradient(cx * w, cy * h, 0, cx * w, cy * h, rr * max(w, h))
+            rg.add_color_stop_rgba(0, col[0], col[1], col[2], a)
+            rg.add_color_stop_rgba(1, col[0], col[1], col[2], 0)
+            cr.set_source(rg)
+            cr.paint()
+        pts = [(0, .86), (.09, .79), (.16, .83), (.27, .70), (.34, .77), (.43, .66), (.50, .76), (.58, .70), (.68, .82), (.77, .73), (.88, .84), (1, .78)]
+        cr.move_to(0, h)
+        for x, y in pts:
+            cr.line_to(x * w, y * h)
+        cr.line_to(w, h)
+        cr.close_path()
+        mg = cairo.LinearGradient(0, h * 0.65, 0, h)
+        mg.add_color_stop_rgb(0, 0.12, 0.07, 0.28)
+        mg.add_color_stop_rgb(1, 0.02, 0.01, 0.06)
+        cr.set_source(mg)
+        cr.fill()
+        rim = cairo.LinearGradient(0, 0, w, 0)
+        rim.add_color_stop_rgba(0, CYAN[0], CYAN[1], CYAN[2], 0.9)
+        rim.add_color_stop_rgba(1, PINK[0], PINK[1], PINK[2], 0.9)
+        cr.set_source(rim)
+        cr.set_line_width(max(1.5, h / 540))
+        cr.move_to(pts[0][0] * w, pts[0][1] * h)
+        for x, y in pts[1:]:
+            cr.line_to(x * w, y * h)
+        cr.stroke()
+        self.bg, self.bg_size = s, (w, h)
+
+    def glow_circle(self, cr, x, y, r, col, a):
+        rg = cairo.RadialGradient(x, y, 0, x, y, r)
+        rg.add_color_stop_rgba(0, col[0], col[1], col[2], a)
+        rg.add_color_stop_rgba(1, col[0], col[1], col[2], 0)
+        cr.set_source(rg)
+        cr.arc(x, y, r, 0, TAU)
+        cr.fill()
+
+    def draw(self, cr, w, h, t):
+        if self.bg is None or self.bg_size != (w, h):
+            self.make_bg(w, h)
+        cr.set_source_surface(self.bg, 0, 0)
+        cr.paint()
+
+        # étoiles qui scintillent et dérivent
+        fade = phase(t, 0.0, 1.0)
+        for sx, sy, sr, ph, sp, dr in self.stars:
+            tw = 0.5 + 0.5 * math.sin(t * sp * 2.2 + ph)
+            x = ((sx - t * dr) % 1.0) * w
+            cr.set_source_rgba(1, 1, 1, (0.2 + 0.75 * tw) * fade)
+            cr.arc(x, sy * h, sr * (w / 1920.0 + 0.4), 0, TAU)
+            cr.fill()
+
+        cx, cy = w / 2.0, h * 0.40
+        R = min(w, h) * 0.135
+        pulse = 0.5 + 0.5 * math.sin(t * 2.4)
+
+        # halo
+        a = phase(t, 0.3, 1.8)
+        self.glow_circle(cr, cx, cy, R * 3.6, VIOLET, 0.34 * a * (0.75 + 0.25 * pulse))
+        self.glow_circle(cr, cx, cy, R * 2.2, CYAN, 0.22 * a * (0.7 + 0.3 * pulse))
+
+        # anneaux en pointillés qui tournent en sens inverse
+        for rad, spd, col, dash, width in ((1.62, 0.45, CYAN, (0.55, 0.30), 0.035), (1.95, -0.32, VIOLET, (0.9, 0.45), 0.028), (2.35, 0.2, PINK, (0.25, 0.5), 0.02)):
+            ra = phase(t, 0.5, 1.6) * (1 - 0.0)
+            cr.save()
+            cr.translate(cx, cy)
+            cr.rotate(t * spd)
+            cr.set_dash([R * dash[0], R * dash[1]])
+            cr.set_line_width(R * width)
+            cr.set_source_rgba(col[0], col[1], col[2], 0.75 * ra)
+            cr.arc(0, 0, R * rad * (0.6 + 0.4 * ease_out(phase(t, 0.4, 1.8))), 0, TAU)
+            cr.stroke()
+            cr.restore()
+        cr.set_dash([])
+
+        # logo Q : l'anneau se dessine, puis la queue
+        p = ease_out(phase(t, 0.7, 2.2))
+        if p > 0:
+            lg = cairo.LinearGradient(cx - R, cy - R, cx + R, cy + R)
+            lg.add_color_stop_rgb(0, *CYAN)
+            lg.add_color_stop_rgb(1, *VIOLET)
+            start = -math.pi / 2
+            for lw, al in ((R * 0.50, 0.12), (R * 0.34, 0.22), (R * 0.20, 1.0)):
+                cr.set_line_width(lw)
+                cr.set_line_cap(cairo.LINE_CAP_ROUND)
+                if al < 1:
+                    cr.set_source_rgba(CYAN[0], CYAN[1], CYAN[2], al * p)
+                else:
+                    cr.set_source(lg)
+                cr.new_path()
+                cr.arc(cx, cy, R, start, start + TAU * p)
+                cr.stroke()
+        p2 = ease_out(phase(t, 2.0, 2.6))
+        if p2 > 0:
+            x0, y0 = cx + R * 0.30, cy + R * 0.30
+            x1, y1 = cx + R * 1.18, cy + R * 1.18
+            lg = cairo.LinearGradient(x0, y0, x1, y1)
+            lg.add_color_stop_rgb(0, *CYAN)
+            lg.add_color_stop_rgb(1, *PINK)
+            for lw, al in ((R * 0.42, 0.18), (R * 0.20, 1.0)):
+                cr.set_line_width(lw)
+                cr.set_line_cap(cairo.LINE_CAP_ROUND)
+                if al < 1:
+                    cr.set_source_rgba(PINK[0], PINK[1], PINK[2], al * p2)
+                else:
+                    cr.set_source(lg)
+                cr.move_to(x0, y0)
+                cr.line_to(x0 + (x1 - x0) * p2, y0 + (y1 - y0) * p2)
+                cr.stroke()
+
+        # onde de choc quand le logo est complet
+        sw = phase(t, 2.5, 3.5)
+        if 0 < sw < 1:
+            cr.set_line_width(R * 0.05 * (1 - sw) + 1)
+            cr.set_source_rgba(CYAN[0], CYAN[1], CYAN[2], 0.8 * (1 - sw))
+            cr.arc(cx, cy, R * (1.2 + 4.2 * ease_out(sw)), 0, TAU)
+            cr.stroke()
+            cr.set_source_rgba(PINK[0], PINK[1], PINK[2], 0.5 * (1 - sw))
+            cr.arc(cx, cy, R * (1.0 + 3.2 * ease_out(sw)), 0, TAU)
+            cr.stroke()
+
+        # particules en orbite
+        pa = phase(t, 1.2, 2.4)
+        for ang, rf, spd, size, col in self.parts:
+            th = ang + t * spd
+            rr = R * rf * (1.05 + 0.08 * math.sin(t * 1.7 + ang * 3)) * (0.5 + 0.5 * ease_out(phase(t, 1.0, 2.6)))
+            x, y = cx + math.cos(th) * rr, cy + math.sin(th) * rr * 0.92
+            self.glow_circle(cr, x, y, size * 5 * (w / 1920.0 + 0.5), col, 0.55 * pa)
+            cr.set_source_rgba(1, 1, 1, 0.9 * pa)
+            cr.arc(x, y, size * 0.7, 0, TAU)
+            cr.fill()
+
+        # nom : lettre par lettre
+        fs = R * 0.66
+        cr.select_font_face("Inter", cairo.FONT_SLANT_NORMAL, cairo.FONT_WEIGHT_BOLD)
+        cr.set_font_size(fs)
+        letters = [(c, (1, 1, 1)) for c in "QUENTIN"] + [(" ", None)] + [(c, CYAN) for c in "OS"]
+        spacing = fs * 0.28
+        widths = [cr.text_extents(c).x_advance if c != " " else fs * 0.5 for c, _ in letters]
+        total = sum(widths) + spacing * (len(letters) - 1)
+        x = cx - total / 2.0
+        base_y = cy + R * 2.85
+        for i, ((c, col), wd) in enumerate(zip(letters, widths)):
+            s = 2.5 + i * 0.09
+            lp = phase(t, s, s + 0.55)
+            if col is not None and lp > 0:
+                e = ease_out_back(lp)
+                cr.set_source_rgba(col[0], col[1], col[2], clamp(lp * 1.6))
+                cr.move_to(x, base_y + (1 - e) * fs * 0.5)
+                cr.show_text(c)
+            x += wd + spacing
+        # filet lumineux sous le nom
+        lp = ease_in_out(phase(t, 3.3, 4.1))
+        if lp > 0:
+            lw = total * lp
+            lg = cairo.LinearGradient(cx - total / 2, 0, cx + total / 2, 0)
+            lg.add_color_stop_rgba(0, CYAN[0], CYAN[1], CYAN[2], 0)
+            lg.add_color_stop_rgba(0.5, 1, 1, 1, 0.9)
+            lg.add_color_stop_rgba(1, PINK[0], PINK[1], PINK[2], 0)
+            cr.set_source(lg)
+            cr.rectangle(cx - lw / 2, base_y + fs * 0.35, lw, max(2, fs * 0.04))
+            cr.fill()
+
+        # bienvenue
+        wa = phase(t, 3.5, 4.3)
+        if wa > 0:
+            cr.select_font_face("Inter", cairo.FONT_SLANT_NORMAL, cairo.FONT_WEIGHT_NORMAL)
+            cr.set_font_size(R * 0.27)
+            msg = "Bienvenue, %s" % self.user
+            ext = cr.text_extents(msg)
+            cr.set_source_rgba(0.88, 0.95, 1.0, 0.9 * wa)
+            cr.move_to(cx - ext.x_advance / 2, base_y + fs * 1.25 + (1 - ease_out(wa)) * 14)
+            cr.show_text(msg)
+
+        # barre de chargement fine
+        bw, bh = w * 0.26, max(3, h * 0.005)
+        bx, by = cx - bw / 2, h * 0.955
+        ba = phase(t, 0.2, 0.8)
+        cr.set_source_rgba(1, 1, 1, 0.12 * ba)
+        cr.rectangle(bx, by, bw, bh)
+        cr.fill()
+        fillp = ease_in_out(phase(t, 0.3, 4.6))
+        lg = cairo.LinearGradient(bx, 0, bx + bw, 0)
+        lg.add_color_stop_rgb(0, *CYAN)
+        lg.add_color_stop_rgb(1, *VIOLET)
+        cr.set_source(lg)
+        cr.rectangle(bx, by, bw * fillp, bh)
+        cr.fill()
+
+
+class Splash(Gtk.Window):
+    def __init__(self, windowed=False):
+        super().__init__(title="QUENTIN OS")
+        try:
+            user = getpass.getuser().capitalize()
+        except Exception:
+            user = "Quentin"
+        self.scene = Scene(user)
+        self.t0 = time.monotonic()
+        self.set_app_paintable(True)
+        self.set_decorated(False)
+        if windowed:
+            self.set_default_size(960, 540)
+        else:
+            self.set_type_hint(Gdk.WindowTypeHint.SPLASHSCREEN)
+            self.set_keep_above(True)
+            self.set_skip_taskbar_hint(True)
+            self.fullscreen()
+        self.connect("draw", self.on_draw)
+        self.connect("key-press-event", lambda *a: self.finish())
+        self.connect("button-press-event", lambda *a: self.finish())
+        self.add_events(Gdk.EventMask.BUTTON_PRESS_MASK | Gdk.EventMask.KEY_PRESS_MASK)
+        self.connect("realize", self.on_realize)
+        GLib.timeout_add(33, self.tick)
+
+    def on_realize(self, w):
+        try:
+            disp = Gdk.Display.get_default()
+            self.get_window().set_cursor(Gdk.Cursor.new_for_display(disp, Gdk.CursorType.BLANK_CURSOR))
+        except Exception:
+            pass
+
+    def elapsed(self):
+        return time.monotonic() - self.t0
+
+    def on_draw(self, widget, cr):
+        a = widget.get_allocation()
+        self.scene.draw(cr, a.width, a.height, self.elapsed())
+        return False
+
+    def tick(self):
+        t = self.elapsed()
+        if t >= TOTAL:
+            self.finish()
+            return False
+        fo = phase(t, TOTAL - 0.8, TOTAL)
+        if fo > 0:
+            try:
+                self.set_opacity(1.0 - fo)
+            except Exception:
+                pass
+        self.queue_draw()
+        return True
+
+    def finish(self):
+        Gtk.main_quit()
+        return True
+
+
+if __name__ == "__main__":
+    win = Splash(windowed="--windowed" in sys.argv)
+    win.show_all()
+    Gtk.main()
+
+QSPLASHEOF
+chmod +x "$DATA/apps/quentin_splash.py"
+mkdir -p "$HOME/.config/autostart"
+cat > "$HOME/.config/autostart/quentin-splash.desktop" <<EOF
+[Desktop Entry]
+Type=Application
+Name=Animation de lancement QUENTIN OS
+Exec=python3 $DATA/apps/quentin_splash.py
+X-GNOME-Autostart-enabled=true
+EOF
 
 mkapp() {  # id  nom  commentaire  mots-clés
   cat > "$HOME/.local/share/applications/quentin-$1.desktop" <<EOF
@@ -1100,7 +1507,220 @@ PYEOF2
 update-desktop-database "$HOME/.local/share/applications" 2>/dev/null || true
 
 # ----------------------------------------------------------------------------
-log "4/8 Création du thème $THEME (GTK + Cinnamon + fenêtres)"
+log "6/12 Fonds d'écran QUENTIN OS et retrait des fonds d'origine"
+cat > "$DATA/gen_wallpapers.py" <<'QWALLEOF'
+#!/usr/bin/env python3
+"""Fonds d'écran QUENTIN OS (générés en SVG, 1920x1080)."""
+import math, os, random, sys
+
+OUT = sys.argv[1]
+os.makedirs(OUT, exist_ok=True)
+W, H = 1920, 1080
+
+
+def stars(n, ymax=H, seed=1, rmax=1.8):
+    r = random.Random(seed)
+    return "".join('<circle cx="%d" cy="%d" r="%.1f" fill="#fff" opacity="%.2f"/>' % (r.randint(0, W), r.randint(0, ymax), r.choice([0.5, 0.8, 1.1, rmax]), r.uniform(.25, .95)) for _ in range(n))
+
+
+def svg(body, defs=""):
+    return '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 1080" width="1920" height="1080"><defs>%s<filter id="b20"><feGaussianBlur stdDeviation="20"/></filter><filter id="b50"><feGaussianBlur stdDeviation="50"/></filter><filter id="b8"><feGaussianBlur stdDeviation="8"/></filter></defs>%s</svg>' % (defs, body)
+
+
+def lg(id_, stops, x1=0, y1=0, x2=0, y2=1):
+    return '<linearGradient id="%s" x1="%s" y1="%s" x2="%s" y2="%s">%s</linearGradient>' % (id_, x1, y1, x2, y2, "".join('<stop offset="%s" stop-color="%s" stop-opacity="%s"/>' % (o, c, a) for o, c, a in stops))
+
+
+def rg(id_, stops, cx=.5, cy=.5, r=.5):
+    return '<radialGradient id="%s" cx="%s" cy="%s" r="%s">%s</radialGradient>' % (id_, cx, cy, r, "".join('<stop offset="%s" stop-color="%s" stop-opacity="%s"/>' % (o, c, a) for o, c, a in stops))
+
+
+# 1. Aurore boréale
+def aurore():
+    d = lg("sky", [(0, "#020510", 1), (.6, "#0a1c3a", 1), (1, "#143a52", 1)]) + \
+        lg("r1", [(0, "#34d399", 0), (.5, "#34d399", .75), (1, "#22d3ee", 0)]) + \
+        lg("r2", [(0, "#a855f7", 0), (.5, "#c084fc", .6), (1, "#22d3ee", 0)]) + \
+        lg("r3", [(0, "#22d3ee", 0), (.5, "#60a5fa", .55), (1, "#34d399", 0)]) + \
+        lg("mt", [(0, "#0b1226", 1), (1, "#02040a", 1)])
+    b = '<rect width="1920" height="1080" fill="url(#sky)"/>' + stars(300, 700, 3)
+    b += '<g filter="url(#b20)">'
+    b += '<path d="M0 360 C300 160 620 520 980 300 S1560 120 1920 300 L1920 560 C1560 380 1240 600 960 470 S400 660 0 540Z" fill="url(#r1)"/>'
+    b += '<path d="M0 470 C260 300 640 600 980 420 S1580 260 1920 420 L1920 600 C1580 480 1260 660 980 560 S420 720 0 640Z" fill="url(#r2)" opacity=".8"/>'
+    b += '<path d="M0 250 C340 80 700 380 1040 200 S1580 60 1920 190 L1920 330 C1580 230 1260 430 1040 340 S400 480 0 380Z" fill="url(#r3)" opacity=".7"/></g>'
+    b += '<path d="M0 1080 V820 L160 740 L300 800 L520 640 L660 730 L860 590 L1000 700 L1200 620 L1380 760 L1580 660 L1760 780 L1920 720 V1080Z" fill="url(#mt)"/>'
+    b += '<path d="M0 820 L160 740 L300 800 L520 640 L660 730 L860 590 L1000 700 L1200 620 L1380 760 L1580 660 L1760 780 L1920 720" fill="none" stroke="#34d399" stroke-width="2" opacity=".6"/>'
+    return svg(b, d)
+
+
+# 2. Nébuleuse
+def nebula():
+    d = rg("m", [(0, "#e879f9", .7), (1, "#e879f9", 0)]) + rg("c", [(0, "#38bdf8", .6), (1, "#38bdf8", 0)]) + rg("v", [(0, "#7c3aed", .7), (1, "#7c3aed", 0)]) + rg("g", [(0, "#ffffff", 1), (1, "#ffffff", 0)])
+    b = '<rect width="1920" height="1080" fill="#04020c"/>'
+    b += '<circle cx="520" cy="420" r="520" fill="url(#v)"/><circle cx="1280" cy="360" r="460" fill="url(#m)"/><circle cx="1000" cy="760" r="520" fill="url(#c)"/><circle cx="1600" cy="800" r="360" fill="url(#v)"/><circle cx="300" cy="860" r="300" fill="url(#c)" opacity=".7"/>'
+    b += '<g filter="url(#b50)" opacity=".5"><ellipse cx="900" cy="520" rx="520" ry="120" fill="#f0abfc" transform="rotate(-18 900 520)"/></g>'
+    b += stars(520, 1080, 5)
+    r = random.Random(9)
+    for _ in range(9):
+        x, y = r.randint(80, 1840), r.randint(60, 1000)
+        b += '<circle cx="%d" cy="%d" r="26" fill="url(#g)" opacity=".7"/><path d="M%d %d h36 M%d %d h-36 M%d %d v36 M%d %d v-36" stroke="#fff" stroke-width="1.5" opacity=".8"/>' % (x, y, x + 6, y, x - 6, y, x, y + 6, x, y - 6)
+    return svg(b, d)
+
+
+# 3. Lune sur l'océan
+def lune():
+    d = lg("sky", [(0, "#02040a", 1), (.7, "#16164a", 1), (1, "#2d1b69", 1)]) + \
+        rg("moon", [(0, "#f8fafc", 1), (.7, "#cbd5e1", 1), (1, "#94a3b8", 1)], .4, .4, .7) + rg("halo", [(0, "#a5b4fc", .55), (1, "#a5b4fc", 0)]) + \
+        lg("sea", [(0, "#1e1b4b", 1), (1, "#020617", 1)]) + lg("ref", [(0, "#c7d2fe", .8), (1, "#c7d2fe", 0)])
+    b = '<rect width="1920" height="1080" fill="url(#sky)"/>' + stars(260, 640, 11)
+    b += '<circle cx="1280" cy="380" r="480" fill="url(#halo)"/><circle cx="1280" cy="380" r="230" fill="url(#moon)"/>'
+    for cx, cy, r in ((1220, 330, 38), (1340, 420, 52), (1290, 300, 20), (1190, 440, 26), (1370, 330, 16)):
+        b += '<circle cx="%d" cy="%d" r="%d" fill="#64748b" opacity=".35"/>' % (cx, cy, r)
+    b += '<rect y="700" width="1920" height="380" fill="url(#sea)"/>'
+    r = random.Random(4)
+    for i in range(34):
+        y = 710 + i * 11
+        w = 40 + i * 9 + r.randint(0, 40)
+        x = 1280 - w / 2 + r.randint(-20, 20)
+        b += '<rect x="%d" y="%d" width="%d" height="3" rx="1.5" fill="url(#ref)" opacity="%.2f"/>' % (x, y, w, max(.12, .75 - i * .02))
+    b += '<path d="M0 700 H1920" stroke="#a5b4fc" stroke-width="2" opacity=".5"/>'
+    return svg(b, d)
+
+
+# 4. Synthwave
+def synthwave():
+    d = lg("sky", [(0, "#10002b", 1), (.55, "#5a0a78", 1), (1, "#ff2e93", 1)]) + lg("sun", [(0, "#fde047", 1), (1, "#ff2e93", 1)]) + lg("fl", [(0, "#12002e", 1), (1, "#05000f", 1)])
+    b = '<rect width="1920" height="1080" fill="url(#sky)"/>' + stars(120, 420, 6)
+    b += '<circle cx="960" cy="520" r="230" fill="url(#sun)"/>'
+    for i in range(7):
+        y = 540 + i * 18
+        b += '<rect x="700" y="%d" width="520" height="%d" fill="#a0126a" opacity=".95"/>' % (y, 3 + i * 2)
+    b += '<path d="M0 640 L180 470 L330 640Z M1580 640 L1750 450 L1920 640Z M1300 640 L1450 520 L1600 640Z" fill="#1a0238"/>'
+    b += '<rect y="640" width="1920" height="440" fill="url(#fl)"/>'
+    b += '<g stroke="#22d3ee" stroke-width="2.5" opacity=".85">'
+    y, step = 640, 6
+    while y < 1080:
+        b += '<path d="M0 %d H1920"/>' % y
+        step *= 1.32
+        y += step
+    for i in range(-14, 15):
+        b += '<path d="M960 640 L%d 1080"/>' % (960 + i * 260)
+    b += '</g><path d="M0 640 H1920" stroke="#f0abfc" stroke-width="4" opacity=".9"/>'
+    return svg(b, d)
+
+
+# 5. Ville de nuit
+def city():
+    d = lg("sky", [(0, "#050824", 1), (.6, "#2b0f63", 1), (1, "#8b2f9a", 1)]) + lg("fog", [(0, "#a855f7", 0), (1, "#22d3ee", .45)])
+    b = '<rect width="1920" height="1080" fill="url(#sky)"/>' + stars(150, 520, 12)
+    b += '<circle cx="1500" cy="220" r="70" fill="#f1f5f9" opacity=".9"/>'
+    r = random.Random(21)
+    for layer, (col, hmin, hmax, op) in enumerate((("#1b1450", 220, 520, 1), ("#120d3a", 260, 640, 1), ("#07051c", 300, 760, 1))):
+        x = -20
+        while x < W:
+            w = r.randint(70, 150)
+            h = r.randint(hmin, hmax)
+            y = H - h
+            b += '<rect x="%d" y="%d" width="%d" height="%d" fill="%s"/>' % (x, y, w, h, col)
+            if layer == 2:
+                for wy in range(y + 24, H - 40, 34):
+                    for wx in range(x + 14, x + w - 14, 24):
+                        if r.random() < .35:
+                            b += '<rect x="%d" y="%d" width="8" height="12" fill="%s" opacity=".85"/>' % (wx, wy, r.choice(["#fde68a", "#67e8f9", "#f0abfc"]))
+            x += w + r.randint(-6, 10)
+    b += '<rect y="620" width="1920" height="460" fill="url(#fog)"/>'
+    return svg(b, d)
+
+
+# 6. Océan cosmique
+def ocean():
+    d = lg("sky", [(0, "#03030f", 1), (1, "#1b1a5e", 1)]) + lg("sea", [(0, "#312e81", 1), (1, "#020617", 1)]) + rg("pl", [(0, "#c4b5fd", 1), (.6, "#7c3aed", 1), (1, "#1e1b4b", 1)], .35, .3, .8) + lg("w1", [(0, "#22d3ee", .0), (.5, "#22d3ee", .55), (1, "#a855f7", 0)], 0, 0, 1, 0)
+    b = '<rect width="1920" height="1080" fill="url(#sky)"/>' + stars(300, 700, 8)
+    b += '<g transform="rotate(-18 1400 300)"><ellipse cx="1400" cy="300" rx="330" ry="52" fill="none" stroke="#c4b5fd" stroke-width="10" opacity=".55"/></g>'
+    b += '<circle cx="1400" cy="300" r="140" fill="url(#pl)"/>'
+    b += '<g transform="rotate(-18 1400 300)"><path d="M1070 300 A330 52 0 0 0 1730 300" fill="none" stroke="#e9d5ff" stroke-width="10" opacity=".85"/></g>'
+    b += '<rect y="660" width="1920" height="420" fill="url(#sea)"/>'
+    for i, (y0, amp, op) in enumerate(((680, 14, .5), (740, 22, .55), (810, 30, .6), (900, 40, .7), (990, 50, .85))):
+        pts = "M0 %d " % y0
+        for x in range(0, 1921, 40):
+            pts += "L%d %.1f " % (x, y0 + math.sin(x / 140.0 + i * 1.3) * amp)
+        pts += "V1080 H0Z"
+        b += '<path d="%s" fill="#%s" opacity="%.2f"/>' % (pts, ["3730a3", "312e81", "27226e", "1b1750", "0b0a30"][i], op)
+        b += '<path d="%s" fill="none" stroke="url(#w1)" stroke-width="2"/>' % pts.split("V1080")[0]
+    return svg(b, d)
+
+
+# 7. Forêt de nuit
+def forest():
+    d = lg("sky", [(0, "#020617", 1), (.6, "#0f2a4a", 1), (1, "#1d5a63", 1)]) + rg("halo", [(0, "#e0f2fe", .5), (1, "#e0f2fe", 0)]) + lg("mist", [(0, "#67e8f9", 0), (1, "#a78bfa", .4)])
+    b = '<rect width="1920" height="1080" fill="url(#sky)"/>' + stars(260, 620, 14)
+    b += '<circle cx="420" cy="260" r="260" fill="url(#halo)"/><circle cx="420" cy="260" r="110" fill="#f1f5f9"/><circle cx="395" cy="235" r="14" fill="#cbd5e1" opacity=".7"/><circle cx="450" cy="290" r="20" fill="#cbd5e1" opacity=".6"/>'
+    r = random.Random(33)
+    for col, base, hmin, hmax, step in (("#0b2c3a", 860, 160, 300, 70), ("#071a2b", 940, 200, 380, 60), ("#030a14", 1040, 240, 460, 52)):
+        x = -30
+        while x < W + 30:
+            h = r.randint(hmin, hmax)
+            w = h * .38
+            cx = x
+            b += '<path d="M%d %d L%d %d L%d %d Z" fill="%s"/>' % (cx - w, base, cx, base - h, cx + w, base, col)
+            b += '<path d="M%d %d L%d %d L%d %d Z" fill="%s"/>' % (cx - w * .75, base - h * .45, cx, base - h * 1.02, cx + w * .75, base - h * .45, col)
+            x += step + r.randint(-14, 14)
+        b += '<rect y="%d" width="1920" height="80" fill="%s"/>' % (base - 2, col)
+    b += '<rect y="700" width="1920" height="380" fill="url(#mist)"/>'
+    for _ in range(46):
+        x, y = r.randint(40, 1880), r.randint(620, 1020)
+        b += '<circle cx="%d" cy="%d" r="3" fill="#fde68a" opacity=".9"/><circle cx="%d" cy="%d" r="9" fill="#fde68a" opacity=".18"/>' % (x, y, x, y)
+    return svg(b, d)
+
+
+# 8. Minimal Q
+def minimal():
+    d = rg("bg", [(0, "#16195a", 1), (.6, "#0a0c2e", 1), (1, "#02030a", 1)], .5, .5, .75) + lg("g", [(0, "#22d3ee", 1), (1, "#a855f7", 1)], 0, 0, 1, 1)
+    b = '<rect width="1920" height="1080" fill="url(#bg)"/>'
+    for i, rr in enumerate((420, 520, 640, 780)):
+        b += '<circle cx="960" cy="540" r="%d" fill="none" stroke="#22d3ee" stroke-width="1" opacity="%.2f"/>' % (rr, .22 - i * .04)
+    b += '<g filter="url(#b20)" opacity=".7"><circle cx="960" cy="520" r="170" fill="none" stroke="url(#g)" stroke-width="26"/></g>'
+    b += '<circle cx="960" cy="520" r="170" fill="none" stroke="url(#g)" stroke-width="22"/><path d="M1020 580 L1100 660" stroke="url(#g)" stroke-width="26" stroke-linecap="round"/>'
+    b += '<text x="960" y="840" text-anchor="middle" font-family="Inter, DejaVu Sans, sans-serif" font-size="64" font-weight="700" letter-spacing="14" fill="#fff">QUENTIN <tspan fill="#22d3ee" font-weight="300">OS</tspan></text>'
+    b += stars(120, 1080, 15)
+    return svg(b, d)
+
+
+WALLS = [("aurore", "Aurore boréale", aurore), ("nebuleuse", "Nébuleuse", nebula), ("lune", "Lune sur l'océan", lune),
+         ("synthwave", "Néon rétro", synthwave), ("ville", "Ville de nuit", city), ("ocean", "Océan cosmique", ocean),
+         ("foret", "Forêt de nuit", forest), ("minimal", "Minimal Q", minimal)]
+
+xml = ['<?xml version="1.0"?>', '<!DOCTYPE wallpapers SYSTEM "gnome-wp-list.dtd">', '<wallpapers>']
+tsv = ["wallpaper-fhd\tEspace QUENTIN OS"]
+xml.append('  <wallpaper deleted="false"><name>Espace QUENTIN OS</name><filename>/usr/share/backgrounds/quentin-os/wallpaper-4k.png</filename><options>zoom</options><pcolor>#050816</pcolor><scolor>#2a0f5e</scolor><shade_type>solid</shade_type></wallpaper>')
+for slug, name, fn in WALLS:
+    open(os.path.join(OUT, slug + ".svg"), "w").write(fn())
+    xml.append('  <wallpaper deleted="false"><name>%s</name><filename>/usr/share/backgrounds/quentin-os/%s.png</filename><options>zoom</options><pcolor>#050816</pcolor><scolor>#2a0f5e</scolor><shade_type>solid</shade_type></wallpaper>' % (name, slug))
+    tsv.append("%s\t%s" % (slug, name))
+xml.append("</wallpapers>")
+open(os.path.join(OUT, "quentin-os.xml"), "w").write("\n".join(xml) + "\n")
+open(os.path.join(OUT, "wallpapers.tsv"), "w").write("\n".join(tsv) + "\n")
+print("%d fonds générés" % len(WALLS))
+
+QWALLEOF
+python3 "$DATA/gen_wallpapers.py" "$DATA/walls"
+for f in "$DATA"/walls/*.svg; do rsvg-convert -w 2560 -h 1440 "$f" -o "${f%.svg}.png"; done
+sudo cp "$DATA"/walls/*.png "$DATA/walls/wallpapers.tsv" "$SYS_BG/"
+sudo mkdir -p /usr/share/gnome-background-properties
+sudo cp "$DATA/walls/quentin-os.xml" /usr/share/gnome-background-properties/quentin-os.xml
+sudo chmod -R a+rX "$SYS_BG"
+ITEMS=()
+for p in /usr/share/backgrounds/* /usr/share/cinnamon/backgrounds/* /usr/share/gnome-background-properties/*.xml; do
+  case "$p" in /usr/share/backgrounds/quentin-os|/usr/share/gnome-background-properties/quentin-os.xml) continue;; esac
+  [ -e "$p" ] && ITEMS+=("${p#/}")
+done
+if [ "${#ITEMS[@]}" -gt 0 ]; then
+  sudo mkdir -p /var/backups/quentin-os
+  sudo tar -C / -cf "/var/backups/quentin-os/backgrounds-$(date +%s).tar" --remove-files "${ITEMS[@]}"
+  log "   ${#ITEMS[@]} élément(s) retiré(s), sauvegardés dans /var/backups/quentin-os"
+fi
+
+# ----------------------------------------------------------------------------
+log "7/12 Création du thème $THEME (applications, bureau, fenêtres)"
 BASE=""
 for t in Mint-Y-Dark-Aqua Mint-Y-Dark Mint-Y-Dark-Purple; do [ -d "/usr/share/themes/$t" ] && { BASE="$t"; break; }; done
 [ -n "$BASE" ] || die "Thème de base Mint-Y-Dark introuvable."
@@ -1132,7 +1752,7 @@ for f in gtk-3.0/gtk.css gtk-3.0/gtk-dark.css; do
 done
 
 CINCSS='
-/* ===== QUENTIN OS : shell Cinnamon ===== */
+/* ===== QUENTIN OS : shell du bureau ===== */
 #panel { background-color: rgba(10,14,50,0.72); border-top: 1px solid rgba(34,211,238,0.55); box-shadow: 0 -4px 24px rgba(124,58,237,0.35); font-weight: bold; }
 .panel-top, .panel-bottom { background-color: rgba(10,14,50,0.72); }
 .window-list-item-box { border-radius: 10px; margin: 4px 2px; }
@@ -1175,7 +1795,7 @@ sudo chmod -R a+rX "/usr/share/themes/$THEME"
 rm -rf "$TMP"
 
 # ----------------------------------------------------------------------------
-log "5/8 Application de l'interface (thème, icônes, panneau, menu, effets)"
+log "8/12 Application de l'interface (thème, icônes, panneau, menu, effets)"
 gs() { gsettings set "$@" 2>/dev/null || log "  (ignoré : $1 $2)"; }
 gs org.cinnamon.desktop.interface gtk-theme "$THEME"
 gs org.cinnamon.desktop.interface icon-theme "Quentin-Icons"
@@ -1226,7 +1846,7 @@ if command -v gnome-terminal >/dev/null; then
 fi
 
 # ----------------------------------------------------------------------------
-log "6/8 Widgets du bureau (desklets : déplaçables à la souris, supprimables par clic droit)"
+log "9/12 Widgets du bureau (desklets : déplaçables à la souris, supprimables par clic droit)"
 pkill conky 2>/dev/null || true
 rm -f "$HOME/.config/autostart/quentin-conky.desktop" "$HOME/.config/conky/quentin.conf"
 DK="$HOME/.local/share/cinnamon/desklets"
@@ -1392,7 +2012,7 @@ gs org.cinnamon enabled-desklets "['quentin-clock@quentin-os:0:$DX:70', 'quentin
 gs org.cinnamon desklet-decorations 0
 
 # ----------------------------------------------------------------------------
-log "7/8 Écran de connexion (LightDM / slick-greeter)"
+log "10/12 Écran de connexion (LightDM / slick-greeter)"
 sudo tee /etc/lightdm/slick-greeter.conf >/dev/null <<EOF
 [Greeter]
 background=$SYS_BG/wallpaper-4k.png
@@ -1407,7 +2027,7 @@ show-a11y=false
 EOF
 
 if [ "$PLY" -eq 1 ]; then
-  log "   Écran de démarrage (Plymouth) : remplace le logo Mint/Cinnamon"
+  log "   Écran de démarrage (Plymouth) : remplace le logo Mint"
   command -v plymouth-set-default-theme >/dev/null || sudo apt-get install -y plymouth plymouth-themes
   PT=/usr/share/plymouth/themes/quentin
   sudo mkdir -p "$PT"
@@ -1564,7 +2184,7 @@ sudo update-grub || log "  (update-grub a échoué : le menu GRUB reste inchang�
 fi
 
 # ----------------------------------------------------------------------------
-log "7b/8 Nom du système : QUENTIN OS (GRUB, écran de connexion, À propos)"
+log "11/12 Nom du système : QUENTIN OS (GRUB, écran de connexion, À propos)"
 mkdir -p "$BACKUP/rename"
 for f in $RENAME_FILES; do
   [ -f "$f" ] || continue
@@ -1580,8 +2200,32 @@ sudo mkdir -p /etc/default/grub.d
 echo 'GRUB_DISTRIBUTOR="QUENTIN OS"' | sudo tee /etc/default/grub.d/98-quentin-name.cfg >/dev/null
 sudo update-grub >/dev/null 2>&1 || log "  (update-grub a échoué : le nom dans GRUB changera au prochain essai)"
 
+python3 - <<'PYEOF3'
+import glob, os
+src = "/usr/share/applications"
+dst = os.path.expanduser("~/.local/share/applications")
+n = 0
+for sp in glob.glob(os.path.join(src, "*.desktop")):
+    dp = os.path.join(dst, os.path.basename(sp))
+    if os.path.exists(dp):
+        continue
+    out, changed = ["# QUENTIN-OS-OVERRIDE"], False
+    for line in open(sp, encoding="utf-8", errors="replace"):
+        l = line.rstrip("\n")
+        key = l.split("=", 1)[0].split("[")[0]
+        if key in ("Name", "GenericName", "Comment", "Keywords") and ("Cinnamon" in l or "Linux Mint" in l):
+            l = l.replace("Cinnamon", "QUENTIN OS").replace("Linux Mint", "QUENTIN OS")
+            changed = True
+        out.append(l)
+    if changed:
+        open(dp, "w", encoding="utf-8").write("\n".join(out) + "\n")
+        n += 1
+print("Entrées d'applications renommées :", n)
+PYEOF3
+update-desktop-database "$HOME/.local/share/applications" 2>/dev/null || true
+
 # ----------------------------------------------------------------------------
-log "8/8 Redémarrage de Cinnamon et finition de la barre des tâches (Q seul, sans texte)"
+log "12/12 Redémarrage du bureau et finition de la barre des tâches (Q seul, sans texte)"
 nohup cinnamon --replace >/dev/null 2>&1 &
 disown || true
 for _ in $(seq 1 45); do
@@ -1603,7 +2247,7 @@ def patch(applet, changes):
                 if k in d:
                     d[k]["value"] = v
                 else:
-                    print("Clé absente (version de Cinnamon différente) :", applet, k)
+                    print("Clé absente (version du bureau différente) :", applet, k)
             json.dump(d, open(f, "w"), indent=4)
             print("OK :", f)
         except Exception as e:
@@ -1614,7 +2258,14 @@ PYEOF
 nohup cinnamon --replace >/dev/null 2>&1 &
 disown || true
 
-log "Terminé. QUENTIN OS est appliqué."
-log "Déconnectez-vous puis reconnectez-vous pour tout voir (écran de connexion inclus)."
-log "Widgets : glissez-les à la souris ; clic droit > Retirer pour les supprimer (clic droit sur le bureau > Ajouter des desklets pour les remettre)."
-log "Pour revenir en arrière : bash $(basename "$0") uninstall"
+printf '\n\033[1;36m------------------------------------------------------------\033[0m\n'
+printf ' QUENTIN OS est appliqué.\n\n'
+printf ' Prochaines étapes :\n'
+printf '   1. Redémarrez la machine pour voir le nouveau nom dans GRUB et l écran de connexion.\n'
+printf '   2. Ouvrez "Paramètres" pour choisir un fond d écran dans la galerie.\n'
+printf '   3. Les widgets se déplacent à la souris (clic droit : Retirer).\n'
+printf '   4. L animation de lancement se joue à chaque ouverture de session (Échap ou clic pour la passer).\n'
+printf '      Pour la revoir ou la désactiver : Paramètres > Apparence.\n\n'
+printf ' Journal : %s\n' "$LOG"
+printf ' Retour en arrière : bash %s uninstall\n' "$(basename "$0")"
+printf '\033[1;36m------------------------------------------------------------\033[0m\n'
