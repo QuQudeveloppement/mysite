@@ -6830,5 +6830,97 @@
     "archivedManually": false,
     "keepActive": false,
     "pinned": false
+  },
+  {
+    "id": "lumo-desktop-de-proton-ia-de-bureau-connecteurs-et-automatisations",
+    "title": "Lumo Desktop de Proton : IA de bureau, connecteurs et automatisations",
+    "date": "2026-11-30",
+    "excerpt": "Lumo Desktop étend l'IA de Proton aux fichiers locaux et à la messagerie, grâce à des connecteurs, des skills et des tâches programmées, mais l’accès aux mails reste lent et imprécis.",
+    "category": "Logiciels",
+    "cover": "https://pic.clubic.com/v1/images/2479501/raw",
+    "blocks": [
+      {
+        "type": "heading",
+        "value": "Une IA de bureau qui dépasse le navigateur",
+        "url": "",
+        "caption": ""
+      },
+      {
+        "type": "text",
+        "value": "Proton a lancé Lumo Desktop, une application disponible sur macOS, Windows et Linux. Elle conserve le même moteur que la version web, basé sur les modèles ouverts Qwen 3.5 et GLM 5.2, mais ajoute la capacité d’interagir directement avec le système de fichiers, le terminal et la messagerie Proton Mail via des connecteurs dédiés. L’accès à Lumo Desktop nécessite un abonnement Lumo Plus, et l’utilisation du mail requiert en plus un compte Proton Mail payant.",
+        "url": "",
+        "caption": ""
+      },
+      {
+        "type": "heading",
+        "value": "Connecteurs : le pont entre l’IA et vos outils",
+        "url": "",
+        "caption": ""
+      },
+      {
+        "type": "text",
+        "value": "L’application propose plus de trente connecteurs classés par catégorie. Parmi les locaux, le connecteur *Filesystem* permet de rechercher et lire des fichiers, tandis que *Shell* exécute des commandes terminales dans les dossiers explicitement autorisés. D’autres connecteurs intègrent des services externes comme Dropbox, Proton Mail (via Proton Mail Bridge), ou des plateformes professionnelles (Atlassian, Asana, GitHub, Stripe, etc.). Aucun connecteur dédié n’existe encore pour Google Drive ; il faut passer par le répertoire de synchronisation local. Certains connecteurs demandent des jetons ou des clés d’API que l’utilisateur doit créer dans les paramètres du service concerné.",
+        "url": "",
+        "caption": ""
+      },
+      {
+        "type": "heading",
+        "value": "Skills et plugins : des consignes réutilisables",
+        "url": "",
+        "caption": ""
+      },
+      {
+        "type": "text",
+        "value": "Les *skills* sont des fichiers SKILL.md contenant un nom, une description et des instructions précises (par exemple /weekly‑status‑report). Ils peuvent embarquer des modèles ou des documents de référence et sont invoqués en tapant « / » dans le chat. Lumo accepte l’import de skills au format .md, .zip, .skill ou .plugin, avec une limite de 200 fichiers et 25 Mo au total. Proton fournit quinze packs de plugins, regroupant 68 skills, couvrant la recherche, la rédaction, la sécurité ou l’ingénierie. Les skills remplacent les anciens Custom Lumos et restent modifiables directement depuis l’interface.",
+        "url": "",
+        "caption": ""
+      },
+      {
+        "type": "heading",
+        "value": "Tâches programmées : automatiser sans répéter",
+        "url": "",
+        "caption": ""
+      },
+      {
+        "type": "text",
+        "value": "Lumo Desktop permet de planifier l’exécution de consignes, de skills ou de connecteurs à des moments précis ou à intervalles réguliers. La création se fait via l’onglet *Scheduled* où l’on définit le nom, les instructions, la fréquence, les autorisations et les options de notification. Chaque tâche possède ses propres droits : l’utilisateur peut choisir que Lumo agisse automatiquement ou qu’il demande une validation avant toute action sur les fichiers ou les messages. Les tâches peuvent être testées immédiatement, modifiées, suspendues ou supprimées.",
+        "url": "",
+        "caption": ""
+      },
+      {
+        "type": "heading",
+        "value": "Proton Mail : un accès limité et lent",
+        "url": "",
+        "caption": ""
+      },
+      {
+        "type": "text",
+        "value": "Le connecteur Proton Mail repose sur Proton Mail Bridge, qui crée des serveurs IMAP/SMTP locaux pour les comptes payants. La synchronisation initiale des métadonnées peut prendre plusieurs heures pour une boîte de 10 000 messages. Les requêtes simples (ex. « mes 5 derniers mails Shopping ») mettent environ une minute à répondre, bien plus lent que la vérification manuelle. De plus, les horaires sont renvoyés en UTC alors que l’affichage du client utilise UTC+1, et certains résultats sont erronés. L’envoi d’un mail est possible via le mot‑clé @pm, mais uniquement au format texte ; les pièces jointes sont d’abord extraites et insérées dans le corps du message.",
+        "url": "",
+        "caption": ""
+      },
+      {
+        "type": "heading",
+        "value": "Conclusion",
+        "url": "",
+        "caption": ""
+      },
+      {
+        "type": "text",
+        "value": "Lumo Desktop montre que Proton mise sur une IA de bureau capable d’interagir avec les fichiers, le terminal et la messagerie, tout en conservant une architecture sécurisée et européenne. Les connecteurs, skills et tâches programmées offrent une bonne base d’automatisation, mais l’expérience avec Proton Mail reste perfectible, tant en rapidité qu’en précision. L’application pourra gagner en pertinence si les performances de synchronisation s’améliorent et si de nouveaux connecteurs, comme Google Drive, sont ajoutés.",
+        "url": "",
+        "caption": ""
+      },
+      {
+        "type": "text",
+        "url": "",
+        "caption": "",
+        "value": "Sources : Clubic"
+      }
+    ],
+    "archiveAfterMonths": 6,
+    "archivedManually": false,
+    "keepActive": false,
+    "pinned": false
   }
 ]
