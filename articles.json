@@ -6922,5 +6922,85 @@
     "archivedManually": false,
     "keepActive": false,
     "pinned": false
+  },
+  {
+    "id": "anthropic-retarde-le-lancement-de-la-prochaine-version-de-claude-pour-renforcer-securite-e",
+    "title": "Anthropic retarde le lancement de la prochaine version de Claude pour renforcer sécurité et alignement",
+    "date": "2026-11-30",
+    "excerpt": "Anthropic reporte le pré‑entraînement de son futur modèle Claude de novembre à janvier, afin de protéger les poids du modèle et d’améliorer son alignement, tout en proposant des mesures législatives pour encadrer les IA avancées.",
+    "category": "Intelligence artificielle",
+    "cover": "https://img.frandroid.com/images.frandroid.com/wp-content/uploads/2026/04/dario-amodei-at-techcrunch-disrupt-2023-01.jpeg?resize=1600,900&key=16c676fb",
+    "blocks": [
+      {
+        "type": "heading",
+        "value": "Contexte du report de Claude",
+        "url": "",
+        "caption": ""
+      },
+      {
+        "type": "text",
+        "value": "Après le lancement de Claude Fable 5.2 le 9 novembre, Anthropic a annoncé que le pré‑entraînement de la version suivante sera repoussé de novembre à janvier. Cette étape, la plus lourde du processus de création d’une IA, détermine le calendrier de sortie du nouveau modèle.",
+        "url": "",
+        "caption": ""
+      },
+      {
+        "type": "heading",
+        "value": "Motivations de sécurité et de protection des données",
+        "url": "",
+        "caption": ""
+      },
+      {
+        "type": "text",
+        "value": "Le dirigeant Dario Amodei explique que le retard vise à sécuriser les poids du modèle – les fichiers contenant l’ensemble des connaissances acquises – contre d’éventuelles compromissions, et à renforcer l’alignement, c’est‑à‑dire la capacité de l’IA à se comporter conformément aux attentes. Aucun incident de sécurité n’est à l’origine du report.",
+        "url": "",
+        "caption": ""
+      },
+      {
+        "type": "heading",
+        "value": "Stratégie de contrôle de l’auto‑amélioration",
+        "url": "",
+        "caption": ""
+      },
+      {
+        "type": "text",
+        "value": "Anthropic a déjà suspendu la sortie de plusieurs modèles afin d’améliorer ses filtres anti‑abus. L’entreprise teste également un délai de 14 jours avant d’utiliser un modèle de pointe pour en entraîner un nouveau, afin d’éviter une boucle d’auto‑amélioration récursive où l’IA créerait ses successeurs sans supervision humaine.",
+        "url": "",
+        "caption": ""
+      },
+      {
+        "type": "heading",
+        "value": "Propositions législatives et implications commerciales",
+        "url": "",
+        "caption": ""
+      },
+      {
+        "type": "text",
+        "value": "Amodei propose cinq principes pour une future loi américaine, incluant des tests obligatoires, le blocage préventif des modèles jugés trop performants, la mise en place de contrôleurs indépendants et un délai légal de 60 à 90 jours entre la création d’un modèle et son utilisation pour en concevoir un autre. Ces mesures visent à protéger l’avance technologique d’Anthropic face aux concurrents, notamment les modèles chinois à accès libre.",
+        "url": "",
+        "caption": ""
+      },
+      {
+        "type": "heading",
+        "value": "Conclusion",
+        "url": "",
+        "caption": ""
+      },
+      {
+        "type": "text",
+        "value": "En repoussant le pré‑entraînement de six semaines, Anthropic mise sur une approche plus responsable, privilégiant la sécurité et l’alignement de ses IA. Cette décision illustre la tension entre vitesse d’innovation et maîtrise des risques, tout en soulignant l’importance d’un cadre réglementaire pour les technologies d’IA avancées.",
+        "url": "",
+        "caption": ""
+      },
+      {
+        "type": "text",
+        "url": "",
+        "caption": "",
+        "value": "Sources : Frandroid"
+      }
+    ],
+    "archiveAfterMonths": 6,
+    "archivedManually": false,
+    "keepActive": false,
+    "pinned": false
   }
 ]
