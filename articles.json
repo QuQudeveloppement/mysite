@@ -7002,5 +7002,85 @@
     "archivedManually": false,
     "keepActive": false,
     "pinned": false
+  },
+  {
+    "id": "spacex-unifie-ses-outils-ia-cursor-devient-grok-build",
+    "title": "SpaceX unifie ses outils IA : Cursor devient Grok Build",
+    "date": "2026-12-01",
+    "excerpt": "SpaceX a rebaptisé son environnement de développement intégré Cursor en Grok Build, intégrant ainsi la suite sous la marque Grok et apportant des améliorations de performances et de nouvelles fonctions collaboratives.",
+    "category": "Informatique",
+    "cover": "https://next.ink/wp-content/uploads/2026/12/grok-build.jpg",
+    "blocks": [
+      {
+        "type": "heading",
+        "value": "Introduction",
+        "url": "",
+        "caption": ""
+      },
+      {
+        "type": "text",
+        "value": "SpaceX a annoncé l’unification de ses produits d’intelligence artificielle sous la marque Grok. Cette décision implique le renommage de la suite de développement destinée aux programmeurs, anciennement appelée Cursor, qui devient désormais Grok Build. Le changement prend effet immédiatement et s’inscrit dans une stratégie de cohérence de marque.",
+        "url": "",
+        "caption": ""
+      },
+      {
+        "type": "heading",
+        "value": "Un nouveau nom pour un même produit",
+        "url": "",
+        "caption": ""
+      },
+      {
+        "type": "text",
+        "value": "Le produit, qui était connu sous le nom de Cursor, est désormais présenté comme l’application de bureau Grok Build. Selon les déclarations de la société, l’interface graphique de Grok Build sert également de terminal associé, simplifiant ainsi l’accès aux fonctions de ligne de commande. Le changement de nom s’accompagne d’une mise à jour de la commande interne : la référence @cursor sera remplacée par @build dès le 7 décembre dans les outils de gestion de projet comme GitHub ou Jira.",
+        "url": "",
+        "caption": ""
+      },
+      {
+        "type": "heading",
+        "value": "Des améliorations techniques et fonctionnelles",
+        "url": "",
+        "caption": ""
+      },
+      {
+        "type": "text",
+        "value": "SpaceX a réécrit le code de l’application desktop pour optimiser la réactivité, notamment lors du traitement de multiples charges de travail simultanées. La version terminale, nommée Grok Build TUI, bénéficie également de nouveautés : il est désormais possible de reprendre une session en cours depuis un autre appareil et les tâches complexes sont automatiquement réparties entre plusieurs sous‑agents. Ces agents peuvent communiquer entre eux pour coordonner leurs actions, ce qui renforce la productivité des équipes de développement.",
+        "url": "",
+        "caption": ""
+      },
+      {
+        "type": "heading",
+        "value": "Une offre élargie autour de la marque Grok",
+        "url": "",
+        "caption": ""
+      },
+      {
+        "type": "text",
+        "value": "Le renommage s’inscrit dans une démarche plus large qui regroupe plusieurs services sous l’étiquette Grok. Outre Grok Build pour les développeurs, SpaceX propose Grok, un chatbot grand public visible sur le réseau social X, ainsi que Grok Bot destiné aux missions d’entreprise. Des composants complémentaires comme Grok API et Grok Origin (qui succède au service Origin lancé par Cursor en août) complètent l’écosystème, offrant aux utilisateurs la possibilité d’utiliser des modèles d’IA tiers, qu’ils proviennent de projets open source, de fournisseurs chinois ou de concurrents tels qu’Anthropic ou OpenAI.",
+        "url": "",
+        "caption": ""
+      },
+      {
+        "type": "heading",
+        "value": "Conclusion",
+        "url": "",
+        "caption": ""
+      },
+      {
+        "type": "text",
+        "value": "En rassemblant l’ensemble de ses outils IA sous la bannière Grok, SpaceX cherche à renforcer la visibilité de sa plateforme face à des solutions concurrentes comme Claude Code, GitHub Copilot ou OpenAI Codex. Le passage de Cursor à Grok Build ne modifie pas les fonctionnalités de base, mais apporte des gains de performance et de nouvelles capacités de collaboration, positionnant la suite comme l’une des offres les plus complètes du marché du développement assisté par IA.",
+        "url": "",
+        "caption": ""
+      },
+      {
+        "type": "text",
+        "url": "",
+        "caption": "",
+        "value": "Sources : Next"
+      }
+    ],
+    "archiveAfterMonths": 6,
+    "archivedManually": false,
+    "keepActive": false,
+    "pinned": false
   }
 ]
