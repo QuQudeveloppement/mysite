@@ -7082,5 +7082,91 @@
     "archivedManually": false,
     "keepActive": false,
     "pinned": false
+  },
+  {
+    "id": "les-trois-smartphones-phares-recommandes-par-frandroid-en-decembre-2026",
+    "title": "Les trois smartphones phares recommandés par Frandroid en décembre 2026",
+    "date": "2026-12-01",
+    "excerpt": "Frandroid met en avant trois modèles hors du commun pour décembre 2026 : l'iPhone Duo pliable d'Apple, le Xiaomi 18 Pro Max premium et le RedMagic 12 Pro dédié au jeu. Analyse de leurs points forts, faiblesses et positionnement tarifaire.",
+    "category": "Smartphones",
+    "cover": "https://img.frandroid.com/images.frandroid.com/wp-content/uploads/2026/12/top-3-smartphones-decembre-2026.png?resize=1600,900&key=cdd67fcc",
+    "blocks": [
+      {
+        "type": "heading",
+        "value": "Introduction",
+        "url": "",
+        "caption": ""
+      },
+      {
+        "type": "text",
+        "value": "À l'approche des fêtes, Frandroid a sélectionné trois smartphones qui se démarquent par leurs innovations et leurs usages spécifiques. L'iPhone Duo introduit le premier pliable d'Apple, le Xiaomi 18 Pro Max représente le fleuron de la marque chinoise, et le RedMagic 12 Pro se veut le compagnon idéal des gamers. Leurs prix varient entre 899 € et 1 799 €.",
+        "url": "",
+        "caption": ""
+      },
+      {
+        "type": "heading",
+        "value": "iPhone Duo : le premier pliable d'Apple",
+        "url": "",
+        "caption": ""
+      },
+      {
+        "type": "text",
+        "value": "Apple franchit le pas du format pliable avec l'iPhone Duo. Le dispositif propose un écran interne OLED mat de 6,9 pouces, lisible même en plein soleil, et un petit écran externe de type passe‑passport. Le design se veut fin, avec une charnière discrète et un poids raisonnable pour un pliable. Côté performance, le Duo reste en retrait face aux iPhone 18 Pro et aux meilleurs Android, mais il offre une autonomie de plus de deux jours en usage modéré. Apple a remplacé Face ID par Touch ID et a retiré le téléobjectif afin de conserver une épaisseur minimale. Les points faibles relevés sont le prix de lancement élevé, un Touch ID parfois lent et l'absence de téléobjectif dédié.",
+        "url": "",
+        "caption": ""
+      },
+      {
+        "type": "heading",
+        "value": "Xiaomi 18 Pro Max : le smartphone premium aux multiples capteurs",
+        "url": "",
+        "caption": ""
+      },
+      {
+        "type": "text",
+        "value": "Le Xiaomi 18 Pro Max se distingue par son écran principal de 6,9 pouces et un écran secondaire AMOLED de 2,9 pouces placé derrière le module photo. Propulsé par le Snapdragon 8 Elite Extreme Gen 6, il bénéficie d'une puissance de pointe et d'une batterie de 7 050 mAh assurant une bonne autonomie. La configuration photo comprend deux capteurs de 200 MP (principal et téléobjectif) et un ultra‑grand‑angle de 50 MP, complétés par un mode Confidentialité qui masque l'affichage pour les observateurs. Parmi les points négatifs, on note un prix élevé (environ 1 600 €), un bouton IA non paramétrable et une efficacité limitée du mode Privacy Display.",
+        "url": "",
+        "caption": ""
+      },
+      {
+        "type": "heading",
+        "value": "RedMagic 12 Pro : le smartphone dédié au gaming",
+        "url": "",
+        "caption": ""
+      },
+      {
+        "type": "text",
+        "value": "Conçu pour les joueurs, le RedMagic 12 Pro arbore un design sobre avec un dos en verre plat et un bouton rouge dédié à l'interface de jeu. Il partage le même processeur Snapdragon 8 Elite Extreme Gen 6 que le Xiaomi, mais se démarque par une batterie de 8 500 mAh, la plus grande des trois, et un écran OLED de 185 Hz, idéal pour les titres à haute fréquence d'images. Le refroidissement actif combine liquide et ventilateur, maintenant les températures sous contrôle même en charge maximale. En revanche, la photographie reste moyenne avec deux capteurs de 50 MP, et le système d'exploitation intègre des applications préinstallées publicitaires.",
+        "url": "",
+        "caption": ""
+      },
+      {
+        "type": "heading",
+        "value": "Conclusion",
+        "url": "",
+        "caption": ""
+      },
+      {
+        "type": "text",
+        "value": "Frandroid propose trois options très différentes pour les acheteurs de fin d'année : un pliable premium d'Apple pour les adeptes d'innovation design, un appareil haut de gamme de Xiaomi pour ceux qui recherchent puissance photo et affichage original, et un RedMagic 12 Pro pour les passionnés de jeux mobiles. Le choix dépendra du budget, des priorités (pliabilité, photographie ou gaming) et de la tolérance aux compromis identifiés dans chaque modèle.",
+        "url": "",
+        "caption": ""
+      },
+      {
+        "type": "video",
+        "value": "",
+        "url": "https://www.youtube.com/watch?v=mTUYJWsddTo",
+        "caption": "iPhone Duo : Le test complet de l’iPhone pliable d’Apple (Frandroid)"
+      },
+      {
+        "type": "text",
+        "url": "",
+        "caption": "",
+        "value": "Sources : Frandroid"
+      }
+    ],
+    "archiveAfterMonths": 6,
+    "archivedManually": false,
+    "keepActive": false,
+    "pinned": false
   }
 ]
