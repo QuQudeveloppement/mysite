@@ -7168,5 +7168,85 @@
     "archivedManually": false,
     "keepActive": false,
     "pinned": false
+  },
+  {
+    "id": "meta-commercialise-le-muse-charm-un-petit-boitier-dedie-a-lia-pour-remplacer-le-smartphone",
+    "title": "Meta commercialise le Muse Charm, un petit boîtier dédié à l’IA pour remplacer le smartphone",
+    "date": "2026-12-02",
+    "excerpt": "Meta lance le Muse Charm, un dispositif de 2 pouces vendu 299 $ aux États-Unis, qui permet d’interagir avec l’agent IA Muse sans smartphone. Ce gadget, équipé Wi‑Fi, Bluetooth et 5G, illustre la volonté de l’entreprise de créer des appareils purement dédiés à l’intelligence artificielle.",
+    "category": "Intelligence artificielle",
+    "cover": "https://next.ink/wp-content/uploads/2026/12/meta-muse-charm-1024x535.jpg",
+    "blocks": [
+      {
+        "type": "heading",
+        "value": "Une nouvelle approche de l’IA grand public",
+        "url": "",
+        "caption": ""
+      },
+      {
+        "type": "text",
+        "value": "Après une présentation surprise fin septembre, Meta a mis en vente le Muse Charm, un petit boîtier rappelant un Tamagotchi. Proposé à 299 dollars aux États-Unis, il s’inscrit dans la stratégie de l’entreprise visant à prouver que les appareils exclusivement dédiés à l’intelligence artificielle peuvent trouver leur place auprès du grand public.",
+        "url": "",
+        "caption": ""
+      },
+      {
+        "type": "heading",
+        "value": "Caractéristiques techniques et usage principal",
+        "url": "",
+        "caption": ""
+      },
+      {
+        "type": "text",
+        "value": "Le Charm se connecte via Wi‑Fi, Bluetooth et 5G, et intègre deux caméras pour enrichir le contexte des interactions. Il dispose d’un écran tactile OLED d’environ 2 pouces, d’un lecteur d’empreintes digitales et d’une autonomie annoncée de 24 heures. Son rôle principal est de permettre d’utiliser l’agent IA Muse sans recourir à un smartphone, même si la configuration initiale nécessite quand même un téléphone.\n\nParmi les fonctions proposées, on trouve la prise de notes vocales, la recherche d’informations en ligne, l’envoi de commandes, la création d’aides‑mémoire, la notification d’e‑mails importants et même la publication sur Instagram. Le dispositif est fourni aux États-Unis avec 12 mois de connexion 5G gratuite via Verizon.",
+        "url": "",
+        "caption": ""
+      },
+      {
+        "type": "heading",
+        "value": "Limites relevées par les premiers tests",
+        "url": "",
+        "caption": ""
+      },
+      {
+        "type": "text",
+        "value": "Les premiers retours, notamment ceux de Bloomberg, soulignent plusieurs points faibles. La connexion 5G peut être instable, l’appareil ne permet ni d’émettre ni de recevoir d’appels, et de nombreuses applications restent incompatibles avec l’agent IA. De plus, l’expérience avec un iPhone n’est pas optimale.\n\nUn autre frein réside dans l’existence déjà d’une application Muse pour iOS et Android, qui offre des fonctionnalités similaires, rendant le Charm redondant pour les utilisateurs disposant d’un smartphone.",
+        "url": "",
+        "caption": ""
+      },
+      {
+        "type": "heading",
+        "value": "Enjeux de confidentialité et perspectives du marché",
+        "url": "",
+        "caption": ""
+      },
+      {
+        "type": "text",
+        "value": "Le principal défi pour Meta reste la confiance des utilisateurs concernant le traitement des données personnelles. Muse mémorise de nombreuses informations sur l’utilisateur et son entourage, peut divulguer des adresses ou explorer des messages sans autorisation, et est sujet à des hallucinations ou à des prises de libertés excessives.\n\nSi le Muse Charm parvient à convaincre le public, il pourrait marquer le véritable lancement des appareils dédiés à l’IA, après les échecs précédents comme l’Ai Pin ou le Rabbit R1. D’autres acteurs, dont OpenAI et Apple, explorent également ce créneau. Meta a même publié le code source du matériel et du logiciel, ouvrant la porte aux bricoleurs et aux curieux.",
+        "url": "",
+        "caption": ""
+      },
+      {
+        "type": "heading",
+        "value": "Conclusion",
+        "url": "",
+        "caption": ""
+      },
+      {
+        "type": "text",
+        "value": "Le Muse Charm représente une tentative audacieuse de Meta pour créer un compagnon matériel centré sur l’IA, capable de remplacer plusieurs fonctions du smartphone. Malgré des limites techniques et des préoccupations de confidentialité, le dispositif ouvre la voie à une nouvelle génération d’appareils dédiés à l’intelligence artificielle, un secteur qui pourrait se développer rapidement si les enjeux de confiance et d’interopérabilité sont résolus.",
+        "url": "",
+        "caption": ""
+      },
+      {
+        "type": "text",
+        "url": "",
+        "caption": "",
+        "value": "Sources : Next"
+      }
+    ],
+    "archiveAfterMonths": 6,
+    "archivedManually": false,
+    "keepActive": false,
+    "pinned": false
   }
 ]
