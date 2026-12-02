@@ -7248,5 +7248,85 @@
     "archivedManually": false,
     "keepActive": false,
     "pinned": false
+  },
+  {
+    "id": "chargeur-ultracompact-45-w-de-belkin-a-moins-de-11-sur-amazon",
+    "title": "Chargeur ultra‑compact 45 W de Belkin à moins de 11 € sur Amazon",
+    "date": "2026-12-02",
+    "excerpt": "Le BoostCharge de Belkin, capable de délivrer 45 W, est proposé à 10,72 € sur Amazon, soit bien en dessous de son prix habituel. Compact, certifié USB‑IF et doté de protections de sécurité, il convient aux smartphones, tablettes et même consoles portables.",
+    "category": "Smartphones",
+    "cover": "https://img.frandroid.com/images.frandroid.com/wp-content/uploads/2026/12/untitled-design-3.png?resize=1600,900&key=219b21fb",
+    "blocks": [
+      {
+        "type": "heading",
+        "value": "Un chargeur puissant à prix cassé",
+        "url": "",
+        "caption": ""
+      },
+      {
+        "type": "text",
+        "value": "Belkin propose le BoostCharge, un adaptateur de 45 W qui permet de récupérer la moitié de l’autonomie d’un smartphone en une trentaine de minutes. Sur Amazon, il est affiché à 10,72 €, contre un tarif habituel de 29,99 €.",
+        "url": "",
+        "caption": ""
+      },
+      {
+        "type": "heading",
+        "value": "Des dimensions ultra‑compactes",
+        "url": "",
+        "caption": ""
+      },
+      {
+        "type": "text",
+        "value": "Le modèle noir mesure 77 mm de long pour moins de 35 mm d’épaisseur, ce qui le rend 60 % plus petit qu’un chargeur USB‑C classique. Cette taille réduit l’encombrement sur le bureau ou dans une poche.",
+        "url": "",
+        "caption": ""
+      },
+      {
+        "type": "heading",
+        "value": "Compatibilité et sécurité",
+        "url": "",
+        "caption": ""
+      },
+      {
+        "type": "text",
+        "value": "Certifié USB‑IF avec le protocole Power Delivery 3.1, le BoostCharge accepte un seul port USB‑C et fonctionne avec smartphones, tablettes, ordinateurs portables et consoles comme la Nintendo Switch. Il intègre la technologie Belkin SmartProtect, qui protège contre les surintensités, surtensions, courts‑circuits et contrôle régulièrement la température.",
+        "url": "",
+        "caption": ""
+      },
+      {
+        "type": "heading",
+        "value": "Performance de charge selon les appareils",
+        "url": "",
+        "caption": ""
+      },
+      {
+        "type": "text",
+        "value": "Avec 45 W, le chargeur peut recharger à 50 % la batterie d’un Samsung Galaxy S25 Ultra en 24 minutes. Un Chromebook atteint le même niveau en 37 minutes, démontrant la rapidité du dispositif pour divers appareils.",
+        "url": "",
+        "caption": ""
+      },
+      {
+        "type": "heading",
+        "value": "Conclusion",
+        "url": "",
+        "caption": ""
+      },
+      {
+        "type": "text",
+        "value": "Le BoostCharge de Belkin combine puissance, compacité et sécurité à un prix très attractif. Disponible en noir à moins de 11 €, il constitue une option économique pour quiconque cherche un chargeur rapide et fiable, que ce soit pour un smartphone, une tablette ou une console portable.",
+        "url": "",
+        "caption": ""
+      },
+      {
+        "type": "text",
+        "url": "",
+        "caption": "",
+        "value": "Sources : Frandroid"
+      }
+    ],
+    "archiveAfterMonths": 6,
+    "archivedManually": false,
+    "keepActive": false,
+    "pinned": false
   }
 ]
