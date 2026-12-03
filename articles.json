@@ -7420,5 +7420,85 @@
     "archivedManually": false,
     "keepActive": false,
     "pinned": false
+  },
+  {
+    "id": "tesla-abandonne-la-puce-ai4-5-quelles-consequences-pour-les-vehicules-autonomes",
+    "title": "Tesla abandonne la puce AI4.5 : quelles conséquences pour les véhicules autonomes",
+    "date": "2026-12-03",
+    "excerpt": "Tesla a suspendu le développement de la puce AI4.5 après des problèmes de bande passante mémoire, laissant les voitures actuelles sur l'AI4 et reportant l'arrivée de l'AI5. L'entreprise mise désormais sur l'optimisation logicielle pour tenir ses promesses.",
+    "category": "Ordinateurs",
+    "cover": "https://img.frandroid.com/images.frandroid.com/wp-content/uploads/2026/12/image-69.png?resize=1600,900&key=4be2e989",
+    "blocks": [
+      {
+        "type": "heading",
+        "value": "Contexte du projet AI4.5",
+        "url": "",
+        "caption": ""
+      },
+      {
+        "type": "text",
+        "value": "En avril, Tesla présentait l'AI4 Plus, une version censée augmenter de 10 % la puissance de calcul et doubler la mémoire par puce en passant de la mémoire graphique GDDR à la LPDDR5X, plus économique. Elon Musk avait d'ailleurs annoncé une réduction de la RAM de 32 à 24 Go, jugeant la capacité supplémentaire trop coûteuse.",
+        "url": "",
+        "caption": ""
+      },
+      {
+        "type": "heading",
+        "value": "Difficultés techniques rencontrées",
+        "url": "",
+        "caption": ""
+      },
+      {
+        "type": "text",
+        "value": "Selon The Information, les ingénieurs ont constaté un goulot d'étranglement de la bande passante mémoire, un problème critique pour les systèmes de conduite autonome qui doivent transférer en continu les flux vidéo des caméras vers leurs réseaux de neurones. Une mémoire plus lente rendait inutile l'augmentation de capacité, d'où la décision d'abandonner le projet.",
+        "url": "",
+        "caption": ""
+      },
+      {
+        "type": "heading",
+        "value": "Impact sur les futures puces AI5 et AI6",
+        "url": "",
+        "caption": ""
+      },
+      {
+        "type": "text",
+        "value": "Les puces AI5 et AI6, initialement prévues pour les voitures, sont désormais destinées aux robots Optimus et aux centres de données, car leur consommation électrique serait trop élevée pour les véhicules, où chaque watt compte pour l'autonomie. De plus, les réserves de capacité de TSMC jusqu'en 2027 ne permettraient pas d'équiper des millions de voitures.",
+        "url": "",
+        "caption": ""
+      },
+      {
+        "type": "heading",
+        "value": "Conséquences pour les modèles actuels et la stratégie logicielle",
+        "url": "",
+        "caption": ""
+      },
+      {
+        "type": "text",
+        "value": "Les véhicules équipés de l'AI4 devront continuer à fonctionner avec ce matériel, même si le logiciel FSD v15 pousse déjà la puce à ses limites. Face à l'absence de nouvelle puce, Tesla mise sur l'optimisation du code pour respecter ses engagements, notamment le lancement du FSD en Europe, dont la décision réglementaire est repoussée au 15 décembre.",
+        "url": "",
+        "caption": ""
+      },
+      {
+        "type": "heading",
+        "value": "Conclusion",
+        "url": "",
+        "caption": ""
+      },
+      {
+        "type": "text",
+        "value": "L'abandon de l'AI4.5 marque un revirement majeur dans la feuille de route matérielle de Tesla. Sans nouvelle puce adaptée, l'entreprise mise désormais sur des gains logiciels pour compenser les limites de l'AI4, tout en réservant les puces plus puissantes aux robots et aux data‑centers. Cette orientation souligne les défis techniques liés à la bande passante mémoire et à la consommation d’énergie dans les systèmes de conduite autonome.",
+        "url": "",
+        "caption": ""
+      },
+      {
+        "type": "text",
+        "url": "",
+        "caption": "",
+        "value": "Sources : Frandroid"
+      }
+    ],
+    "archiveAfterMonths": 6,
+    "archivedManually": false,
+    "keepActive": false,
+    "pinned": false
   }
 ]
