@@ -7328,5 +7328,97 @@
     "archivedManually": false,
     "keepActive": false,
     "pinned": false
+  },
+  {
+    "id": "quand-un-qr-code-dimprimante-xerox-mene-a-un-site-adulte-le-risque-des-liens-expires",
+    "title": "Quand un QR code d’imprimante Xerox mène à un site adulte : le risque des liens expirés",
+    "date": "2026-12-03",
+    "excerpt": "Des QR codes apposés sur des imprimantes Xerox au Royaume-Uni ont redirigé des salariés vers un site pornographique chinois après l’expiration d’un domaine de support. Xerox a lancé le remplacement des étiquettes pour éviter ce type de dérive.",
+    "category": "Informatique",
+    "cover": "https://next.ink/wp-content/uploads/2026/12/xerox-code-qr-1024x535.jpg",
+    "blocks": [
+      {
+        "type": "heading",
+        "value": "Introduction",
+        "url": "",
+        "caption": ""
+      },
+      {
+        "type": "text",
+        "value": "Des QR codes, souvent perçus comme de simples raccourcis vers de l’assistance technique, peuvent devenir des portes d’entrée vers du contenu inattendu. Un incident récent impliquant des imprimantes Xerox au Royaume-Uni a mis en lumière le danger des liens associés à des noms de domaine expirés.",
+        "url": "",
+        "caption": ""
+      },
+      {
+        "type": "heading",
+        "value": "Le problème détecté sur les imprimantes Xerox",
+        "url": "",
+        "caption": ""
+      },
+      {
+        "type": "text",
+        "value": "Dans une grande entreprise britannique, plusieurs centaines d’imprimantes Xerox étaient équipées d’étiquettes de maintenance comportant un QR code. Ce code devait normalement renvoyer les utilisateurs vers le site d’assistance du constructeur. En le scannant, des salariés ont été redirigés vers un site pornographique en chinois. Un ingénieur de Xerox a confirmé que le QR pointait vers un domaine autrefois utilisé par le service d’assistance britannique, désormais expiré et racheté par un tiers.",
+        "url": "",
+        "caption": ""
+      },
+      {
+        "type": "heading",
+        "value": "Origine du lien et mécanisme de détournement",
+        "url": "",
+        "caption": ""
+      },
+      {
+        "type": "text",
+        "value": "Le domaine concerné, arenagroupservice.net, était à l’origine exploité par Arena Group, filiale d’assistance acquise par Xerox en 2020. Après son expiration, il a été réenregistré le 12 octobre 2026 par un propriétaire inconnu. Le nouveau contenu, à caractère adulte, a alors été servi aux utilisateurs qui scannaient le QR code. Aucun signe de compromission interne aux systèmes Xerox n’a été détecté ; le problème provient uniquement de la réutilisation d’un nom de domaine expiré.",
+        "url": "",
+        "caption": ""
+      },
+      {
+        "type": "heading",
+        "value": "Réaction de Xerox et mesures préventives",
+        "url": "",
+        "caption": ""
+      },
+      {
+        "type": "text",
+        "value": "Xerox a immédiatement conseillé de ne plus scanner les QR codes incriminés et a lancé un programme de remplacement des étiquettes de maintenance. L’entreprise a souligné que l’incident ne résulte pas d’une intrusion dans ses infrastructures, mais d’une vulnérabilité liée à la gestion des liens externes. Le fabricant recommande aux organisations de vérifier régulièrement la validité des URLs associées à leurs QR codes et de privilégier des redirections internes contrôlées.",
+        "url": "",
+        "caption": ""
+      },
+      {
+        "type": "heading",
+        "value": "Leçons à retenir pour la sécurité des QR codes",
+        "url": "",
+        "caption": ""
+      },
+      {
+        "type": "text",
+        "value": "Cet épisode illustre plusieurs bonnes pratiques :\n• Vérifier la pérennité des domaines utilisés dans les QR codes, surtout lorsqu’ils pointent vers des services externes.\n• Mettre en place une surveillance des redirections afin d’alerter rapidement en cas de changement de destination.\n• Préférer des URL internes ou des services de redirection gérés par l’entreprise, limitant ainsi la dépendance à des tiers.\n• Sensibiliser les utilisateurs aux risques potentiels liés à la lecture de QR codes inconnus, même lorsqu’ils semblent provenir d’équipements de confiance.",
+        "url": "",
+        "caption": ""
+      },
+      {
+        "type": "heading",
+        "value": "Conclusion",
+        "url": "",
+        "caption": ""
+      },
+      {
+        "type": "text",
+        "value": "Le détournement d’un QR code d’imprimante Xerox vers un site pornographique montre que la sécurité ne se limite pas aux pare-feux et aux mots de passe. La gestion des liens externes, notamment ceux associés à des domaines expirés, constitue un vecteur de risque souvent négligé. En adoptant une surveillance proactive et en contrôlant les redirections, les organisations peuvent réduire l’exposition à ce type d’incident et garantir que leurs QR codes restent de véritables outils d’assistance, et non des portes ouvertes vers du contenu indésirable.",
+        "url": "",
+        "caption": ""
+      },
+      {
+        "type": "text",
+        "url": "",
+        "caption": "",
+        "value": "Sources : Next"
+      }
+    ],
+    "archiveAfterMonths": 6,
+    "archivedManually": false,
+    "keepActive": false,
+    "pinned": false
   }
 ]
