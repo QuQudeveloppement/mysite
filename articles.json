@@ -7500,5 +7500,85 @@
     "archivedManually": false,
     "keepActive": false,
     "pinned": false
+  },
+  {
+    "id": "comment-les-favoris-google-renforcent-la-visibilite-des-sites-tech-comme-clubic",
+    "title": "Comment les Favoris Google renforcent la visibilité des sites tech comme Clubic",
+    "date": "2026-12-04",
+    "excerpt": "Depuis le 1er décembre, Google permet de désigner ses médias préférés, un geste qui booste la présence de sites comme Clubic dans les résultats, Discover et les réponses IA. Découvrez pourquoi ce simple clic compte tant pour les éditeurs et les lecteurs.",
+    "category": "Internet & réseaux",
+    "cover": "https://pic.clubic.com/v1/images/2484091/raw",
+    "blocks": [
+      {
+        "type": "heading",
+        "value": "Introduction aux Favoris Google",
+        "url": "",
+        "caption": ""
+      },
+      {
+        "type": "text",
+        "value": "Google a introduit une fonction permettant aux utilisateurs de choisir leurs médias favoris. Cette sélection influence la visibilité des sites dans le carrousel « À la une », Discover et les réponses générées par l’IA, offrant ainsi un nouveau levier d’exposition pour les éditeurs tech.",
+        "url": "",
+        "caption": ""
+      },
+      {
+        "type": "heading",
+        "value": "Un signal direct pour le moteur de recherche",
+        "url": "",
+        "caption": ""
+      },
+      {
+        "type": "text",
+        "value": "Lorsque vous cochez un site comme Clubic parmi vos favoris, Google indique qu’il s’agit d’une source que vous souhaitez voir régulièrement. Le moteur de recherche ne précise pas le poids exact de ce signal, mais il affirme que les utilisateurs cliquent deux fois plus souvent sur les sources qu’ils ont désignées. Ainsi, chaque favori représente un vote explicite en faveur du site.",
+        "url": "",
+        "caption": ""
+      },
+      {
+        "type": "heading",
+        "value": "Impact sur Discover et les Aperçus IA",
+        "url": "",
+        "caption": ""
+      },
+      {
+        "type": "text",
+        "value": "Outre les résultats classiques, les Favoris sont mis en avant dans le fil Discover et les Aperçus IA. Les médias favoris y apparaissent avec une coche bleue, signalant leur statut privilégié. Cette visibilité supplémentaire aide les lecteurs à retrouver plus facilement leurs sites de référence, que ce soit sur smartphone ou ordinateur.",
+        "url": "",
+        "caption": ""
+      },
+      {
+        "type": "heading",
+        "value": "Comment ajouter Clubic à vos Favoris",
+        "url": "",
+        "caption": ""
+      },
+      {
+        "type": "text",
+        "value": "Le processus est très simple : depuis un article de Clubic, cliquez sur le bouton Favoris Google affiché sous le nom de l’auteur, ou utilisez le réglage dans votre compte Google. Le choix est synchronisé sur tous les appareils connectés, ce qui signifie que le geste ne nécessite qu’une dizaine de secondes mais reste effectif partout où vous utilisez Google.",
+        "url": "",
+        "caption": ""
+      },
+      {
+        "type": "heading",
+        "value": "Conclusion",
+        "url": "",
+        "caption": ""
+      },
+      {
+        "type": "text",
+        "value": "Les Favoris Google offrent aux lecteurs un moyen concret d’influencer la visibilité des sites qui les intéressent. Pour les éditeurs comme Clubic, chaque favori renforce la présence dans les résultats, Discover et les réponses IA, assurant ainsi une meilleure continuité de leur audience dans un environnement en constante évolution.",
+        "url": "",
+        "caption": ""
+      },
+      {
+        "type": "text",
+        "url": "",
+        "caption": "",
+        "value": "Sources : Clubic"
+      }
+    ],
+    "archiveAfterMonths": 6,
+    "archivedManually": false,
+    "keepActive": false,
+    "pinned": false
   }
 ]
