@@ -7740,5 +7740,85 @@
     "archivedManually": false,
     "keepActive": false,
     "pinned": false
+  },
+  {
+    "id": "logitech-g-pro-x3-superstrike-la-souris-gaming-aux-clics-haptiques-reglables-a-prix-reduit",
+    "title": "Logitech G Pro X3 Superstrike : la souris gaming aux clics haptiques réglables à prix réduit",
+    "date": "2026-12-05",
+    "excerpt": "La G Pro X3 Superstrike de Logitech propose des clics personnalisables grâce au système HITS, un capteur HERO 2 de 48 000 DPI et jusqu’à 135 heures d’autonomie, le tout à 119,99 €, soit une remise de 65 €. Un compromis intéressant entre performance et prix.",
+    "category": "Ordinateurs",
+    "cover": "https://img.frandroid.com/images.frandroid.com/wp-content/uploads/2026/12/logitech-g-pro-x3-superstrike.jpg?resize=1600,900&key=fc89ff1d",
+    "blocks": [
+      {
+        "type": "heading",
+        "value": "Une souris haut de gamme aux clics haptiques réglables",
+        "url": "",
+        "caption": ""
+      },
+      {
+        "type": "text",
+        "value": "Logitech mise sur l’innovation avec le système HITS (Haptic Inductive Trigger System) qui remplace les interrupteurs mécaniques classiques par des capteurs inductifs. Ces capteurs détectent la pression des deux boutons principaux et génèrent un retour haptique simulant le clic traditionnel. L’avantage majeur réside dans la possibilité de régler précisément le point d’activation : 10 niveaux de déclenchement et 5 niveaux de réinitialisation sont proposés, ainsi qu’une fonction Rapid Trigger qui réarme les boutons dès leur remontée.",
+        "url": "",
+        "caption": ""
+      },
+      {
+        "type": "heading",
+        "value": "Performances techniques et ergonomie",
+        "url": "",
+        "caption": ""
+      },
+      {
+        "type": "text",
+        "value": "Le capteur HERO 2 intégré atteint jusqu’à 48 000 DPI, avec une vitesse de suivi de 930 IPS et une accélération maximale de 90 G. Le taux de rapport passe à 8 000 Hz, disponible en connexion Lightspeed ou USB‑C, bien au‑delà des 1 000 Hz de la génération précédente. La souris pèse 61 g, ce qui la rend très maniable, et son design à cinq boutons s’adapte à plusieurs prises en main. La molette crantée est jugée précise, même si le revêtement donne un aspect légèrement moins premium.",
+        "url": "",
+        "caption": ""
+      },
+      {
+        "type": "heading",
+        "value": "Autonomie et recharge",
+        "url": "",
+        "caption": ""
+      },
+      {
+        "type": "text",
+        "value": "Logitech annonce jusqu’à 135 heures d’autonomie, une nette amélioration par rapport aux 90 heures de la version antérieure. La recharge se fait via USB‑C et nécessite environ 1 h 30 pour une charge complète, tout en permettant de continuer à jouer pendant la recharge.",
+        "url": "",
+        "caption": ""
+      },
+      {
+        "type": "heading",
+        "value": "Positionnement tarifaire et concurrence",
+        "url": "",
+        "caption": ""
+      },
+      {
+        "type": "text",
+        "value": "Lancée à 189,99 €, la G Pro X3 Superstrike bénéficie d’une promotion à 159,99 € chez Boulanger, à laquelle s’ajoute un bon de réduction de 40 € (ODR), portant le prix final à 119,99 €. Cette offre la rend plus abordable que la version précédente (X2) qui reste autour de 150 €. Face à la Razer DeathAdder V4 Pro, qui propose des interrupteurs optiques classiques à 179,99 €, la Logitech se démarque par ses clics réglables et son autonomie supérieure.",
+        "url": "",
+        "caption": ""
+      },
+      {
+        "type": "heading",
+        "value": "Conclusion",
+        "url": "",
+        "caption": ""
+      },
+      {
+        "type": "text",
+        "value": "La Logitech G Pro X3 Superstrike combine une technologie de clics haptique très personnalisable, des performances de capteur élevées et une autonomie remarquable, le tout à un prix attractif grâce à la promotion actuelle. Elle s’adresse surtout aux joueurs de FPS cherchant une réponse ultra‑rapide, mais reste une option solide pour tout gamer désireux d’investir dans un périphérique de qualité sans exploser son budget.",
+        "url": "",
+        "caption": ""
+      },
+      {
+        "type": "text",
+        "url": "",
+        "caption": "",
+        "value": "Sources : Frandroid"
+      }
+    ],
+    "archiveAfterMonths": 6,
+    "archivedManually": false,
+    "keepActive": false,
+    "pinned": false
   }
 ]
