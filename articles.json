@@ -7660,5 +7660,85 @@
     "archivedManually": false,
     "keepActive": false,
     "pinned": false
+  },
+  {
+    "id": "la-france-se-prepare-a-voter-pour-la-conduite-assistee-de-tesla-au-sein-de-l-ue",
+    "title": "La France se prépare à voter pour la conduite assistée de Tesla au sein de l'UE",
+    "date": "2026-12-05",
+    "excerpt": "Le ministre des Transports a annoncé que la France soutiendra le vote européen du 15 décembre concernant le système de conduite assistée de Tesla, après des essais et des ajustements techniques. Le feu vert dépendra d’un soutien supplémentaire au sein de l’Union.",
+    "category": "Informatique",
+    "cover": "https://pic.clubic.com/v1/images/2484445/raw",
+    "blocks": [
+      {
+        "type": "heading",
+        "value": "Contexte du vote européen",
+        "url": "",
+        "caption": ""
+      },
+      {
+        "type": "text",
+        "value": "Le 15 décembre, les représentants des États membres de l’Union européenne se réuniront au Comité technique pour les véhicules à moteur afin de statuer sur l’autorisation du système de conduite assistée de Tesla, anciennement appelé Full Self‑Driving. La France, qui représente 15,3 % de la population de l’UE, a annoncé son intention de voter en faveur du dispositif après un revirement du ministre des Transports, Philippe Tabarot, qui s’y était opposé en juillet.",
+        "url": "",
+        "caption": ""
+      },
+      {
+        "type": "heading",
+        "value": "Évolution du système et exigences européennes",
+        "url": "",
+        "caption": ""
+      },
+      {
+        "type": "text",
+        "value": "Depuis l’été, Tesla a modifié son logiciel suite à un accord avec les Pays‑Bas, réduisant le dépassement de vitesse autorisée de 50 % à 10 % et ajoutant des alertes précoces lorsqu’il détecte une perte d’attention du conducteur. Ces changements, validés par l’autorité néerlandaise (RDW) pour les véhicules équipés du matériel HW4 ou supérieur, visent à répondre aux exigences du règlement européen UNECE R171.01, qui encadre les fonctions de niveau 2 de conduite assistée.",
+        "url": "",
+        "caption": ""
+      },
+      {
+        "type": "heading",
+        "value": "Poids des soutiens et seuils à atteindre",
+        "url": "",
+        "caption": ""
+      },
+      {
+        "type": "text",
+        "value": "À ce jour, douze pays de l’UE ont déjà autorisé le système, représentant près de 44 % de la population européenne. Avec le soutien de la France et de l’Allemagne, le nombre d’États favorables passe à 14, couvrant 62,4 % des habitants de l’Union. Toutefois, l’approbation finale requiert le soutien d’au moins 15 pays et de 65 % de la population, soit un pays supplémentaire et le vote d’Espagne, le quatrième État le plus peuplé.",
+        "url": "",
+        "caption": ""
+      },
+      {
+        "type": "heading",
+        "value": "Implications pour les conducteurs français",
+        "url": "",
+        "caption": ""
+      },
+      {
+        "type": "text",
+        "value": "Si le vote est favorable, Tesla pourra proposer la mise à jour de conduite assistée en France, mais restera maître du calendrier de déploiement et du choix des modèles compatibles, estimés à 260 000 véhicules dans l’Hexagone. Le ministre rappelle que ce niveau 2 ne dispense pas le conducteur de rester vigilant et prêt à reprendre le contrôle à tout moment, le système incluant une surveillance du regard et des rappels sonores.",
+        "url": "",
+        "caption": ""
+      },
+      {
+        "type": "heading",
+        "value": "Conclusion",
+        "url": "",
+        "caption": ""
+      },
+      {
+        "type": "text",
+        "value": "Le vote du 15 décembre constitue une étape décisive pour la généralisation de la conduite assistée de Tesla en Europe. Les ajustements techniques récents et le soutien de plusieurs grands pays renforcent les chances d’une autorisation, mais le feu vert final dépendra de l’obtention du dernier soutien requis. En cas d’approbation, les conducteurs français devront s’adapter à un système qui, bien que plus sûr, reste sous leur responsabilité active.",
+        "url": "",
+        "caption": ""
+      },
+      {
+        "type": "text",
+        "url": "",
+        "caption": "",
+        "value": "Sources : Clubic, Next"
+      }
+    ],
+    "archiveAfterMonths": 6,
+    "archivedManually": false,
+    "keepActive": false,
+    "pinned": false
   }
 ]
