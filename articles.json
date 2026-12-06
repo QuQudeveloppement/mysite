@@ -7912,5 +7912,97 @@
     "archivedManually": false,
     "keepActive": false,
     "pinned": false
+  },
+  {
+    "id": "powera-advantage-une-manette-economique-et-fonctionnelle-pour-la-switch-2",
+    "title": "PowerA Advantage : une manette économique et fonctionnelle pour la Switch 2",
+    "date": "2026-12-06",
+    "excerpt": "La PowerA Advantage propose une alternative moins chère à la manette officielle, avec des sticks Hall Effect, un bouton C et une autonomie respectable, tout en sacrifiant certaines fonctions comme le HD Rumble et le NFC.",
+    "category": "Jeux vidéo",
+    "cover": "https://img.frandroid.com/images.frandroid.com/wp-content/uploads/2026/12/powera-advantage-switch-2.jpg?resize=1600,900&key=d7110836",
+    "blocks": [
+      {
+        "type": "heading",
+        "value": "Une option abordable pour compléter votre configuration",
+        "url": "",
+        "caption": ""
+      },
+      {
+        "type": "text",
+        "value": "La PowerA Advantage se positionne comme une seconde manette pour la Switch 2, surtout lorsqu’on souhaite éviter le prix de la version officielle. En promotion sur Amazon, elle passe de 59,99 € à 39,99 €, ce qui en fait une solution économique pour les joueurs réguliers.",
+        "url": "",
+        "caption": ""
+      },
+      {
+        "type": "heading",
+        "value": "Design proche de la manette Pro et prise en main ergonomique",
+        "url": "",
+        "caption": ""
+      },
+      {
+        "type": "text",
+        "value": "Visuellement, le modèle noir reprend la silhouette de la manette Pro de Nintendo, avec des poignées conçues pour rester confortables durant de longues sessions. Plusieurs déclinaisons décorées ou colorées existent, mais la version sobre reste la plus proche de l’original.",
+        "url": "",
+        "caption": ""
+      },
+      {
+        "type": "heading",
+        "value": "Technologies intégrées : sticks Hall Effect, gyroscope et LED",
+        "url": "",
+        "caption": ""
+      },
+      {
+        "type": "text",
+        "value": "Le vrai atout de cette manette réside dans ses sticks à effet Hall, qui utilisent des capteurs magnétiques sans contact, offrant une précision comparable à certains contrôleurs premium. Un gyroscope intégré permet la détection de mouvements, et deux boutons programmables sont accessibles sans quitter le jeu. Un petit indicateur LED s’allume lorsqu’elle est active, et le bouton C dédié à GameChat, introduit avec la Switch 2, est également présent.",
+        "url": "",
+        "caption": ""
+      },
+      {
+        "type": "heading",
+        "value": "Autonomie, recharge et compatibilité",
+        "url": "",
+        "caption": ""
+      },
+      {
+        "type": "text",
+        "value": "PowerA annonce jusqu’à 30 heures d’utilisation sur une charge complète, selon l’usage des fonctions. La recharge se fait via USB‑C grâce à un câble de trois mètres fourni dans la boîte. La manette fonctionne aussi bien avec la Switch 2 que les modèles antérieurs, y compris la Switch Lite.",
+        "url": "",
+        "caption": ""
+      },
+      {
+        "type": "heading",
+        "value": "Fonctions manquantes et limites d’usage",
+        "url": "",
+        "caption": ""
+      },
+      {
+        "type": "text",
+        "value": "Malgré son prix attractif, la manette ne propose pas le HD Rumble ni le NFC pour les figurines amiibo, et elle ne possède pas de caméra infrarouge. Certains jeux requièrent obligatoirement les Joy‑Con, ce qui exclut cette manette de ces titres. De plus, elle ne permet pas d’allumer la console et la disposition de quelques boutons (+, –, Home, Capture, C) diffère légèrement de la manette officielle, ce qui peut surprendre les habitués.",
+        "url": "",
+        "caption": ""
+      },
+      {
+        "type": "heading",
+        "value": "Conclusion",
+        "url": "",
+        "caption": ""
+      },
+      {
+        "type": "text",
+        "value": "En résumé, la PowerA Advantage constitue une alternative sérieuse pour les joueurs cherchant une seconde manette économique, grâce à ses sticks Hall Effect, son gyroscope et son autonomie décente. Elle convient particulièrement comme contrôleur secondaire, mais les utilisateurs attachés aux fonctions avancées de la manette officielle devront se tourner vers le modèle Nintendo.",
+        "url": "",
+        "caption": ""
+      },
+      {
+        "type": "text",
+        "url": "",
+        "caption": "",
+        "value": "Sources : Frandroid"
+      }
+    ],
+    "archiveAfterMonths": 6,
+    "archivedManually": false,
+    "keepActive": false,
+    "pinned": false
   }
 ]
