@@ -7820,5 +7820,97 @@
     "archivedManually": false,
     "keepActive": false,
     "pinned": false
+  },
+  {
+    "id": "cadeaux-hightech-a-moins-de-100-pour-noel-2026-selection-pratique-et-ludique",
+    "title": "Cadeaux high‑tech à moins de 100 € pour Noël 2026 : sélection pratique et ludique",
+    "date": "2026-12-06",
+    "excerpt": "Clubic propose 25 idées de cadeaux technologiques à moins de 100 €, allant des jeux vidéo aux objets connectés en passant par les accessoires audio. Voici une synthèse des meilleures options pour un Noël 2026 sans se ruiner.",
+    "category": "Informatique",
+    "cover": "https://pic.clubic.com/v1/images/2484379/raw",
+    "blocks": [
+      {
+        "type": "heading",
+        "value": "Introduction",
+        "url": "",
+        "caption": ""
+      },
+      {
+        "type": "text",
+        "value": "Les fêtes de fin d’année approchent et le budget reste souvent limité. Clubic a rassemblé une sélection de 25 produits high‑tech à moins de 100 €, testés par la rédaction ou issus de leurs listes d’envies. On y trouve des jeux, du matériel audio, des gadgets photo et des objets connectés, tous disponibles à prix promo début décembre.",
+        "url": "",
+        "caption": ""
+      },
+      {
+        "type": "heading",
+        "value": "Jeux vidéo et divertissement",
+        "url": "",
+        "caption": ""
+      },
+      {
+        "type": "text",
+        "value": "Parmi les incontournables, le nouveau titre GTA VI, disponible uniquement sur PS5 et Xbox Series X|S, se démarque comme le cadeau phare pour les joueurs adultes. Pour les nostalgiques, le kit Lego #40926 reproduit la console Mega Drive et ses manettes, un objet de collection à exposer. Les amateurs de jeux rétro apprécieront également la manette 8BitDo Ultimate 2 Bluetooth, qui utilise des capteurs à effet tunnel pour éviter l’usure des joysticks et propose des boutons programmables, le tout pour moins de 100 €.",
+        "url": "",
+        "caption": ""
+      },
+      {
+        "type": "heading",
+        "value": "Audio et musique",
+        "url": "",
+        "caption": ""
+      },
+      {
+        "type": "text",
+        "value": "Dans le domaine sonore, les écouteurs Nothing Ear (3a) offrent un design transparent et une réduction active du bruit, notés 8/10 par la rédaction, à moins de 80 €. La petite enceinte JBL Go 5, étanche et dotée d’une boucle de transport, reste une valeur sûre sous les 40 € grâce à son son ample et sa robustesse. Pour les trajets quotidiens, le casque Sony WH‑CH720N combine légèreté, confort et 35 heures d’autonomie avec réduction de bruit active, idéal pour le télétravail ou les déplacements.",
+        "url": "",
+        "caption": ""
+      },
+      {
+        "type": "heading",
+        "value": "Objets connectés et utilitaires",
+        "url": "",
+        "caption": ""
+      },
+      {
+        "type": "text",
+        "value": "Les gadgets pratiques ne manquent pas. La lampe Govee Table Lamp 2, compatible Matter, se contrôle d’un geste ou via smartphone et change de couleur selon l’humeur, à environ 42 € en promotion. Les traceurs Apple AirTag (2ᵉ génération) et Xiaomi Smart Tag offrent une localisation fiable, le second étant compatible Android et iOS pour moins de 15 €. Le chargeur GaN d’Ugreen, avec trois ports USB et 65 W de puissance, remplace plusieurs adaptateurs et se décline en version robotisée à 30 € environ.",
+        "url": "",
+        "caption": ""
+      },
+      {
+        "type": "heading",
+        "value": "Photo, sport et santé",
+        "url": "",
+        "caption": ""
+      },
+      {
+        "type": "text",
+        "value": "Pour immortaliser les moments, l’Instax mini 13 propose des tirages instantanés au format carte de crédit pour environ 80 €, cartouche de 10 poses incluse. Le petit appareil numérique Kodak Charmera, vendu en boîte surprise, séduit les collectionneurs de rétro‑photo. Côté sport, le Smart Band 11 de Xiaomi, avec écran AMOLED et notifications, constitue une entrée de gamme fiable, tandis que l’Amazfit Bip 6 ajoute un GPS intégré et une autonomie de 14 jours, idéal pour la randonnée.",
+        "url": "",
+        "caption": ""
+      },
+      {
+        "type": "heading",
+        "value": "Conclusion",
+        "url": "",
+        "caption": ""
+      },
+      {
+        "type": "text",
+        "value": "Clubic montre qu’il est possible de faire plaisir sans dépasser les 100 € en choisissant des produits testés et souvent en promotion. Jeux vidéo, audio, objets connectés ou accessoires de sport, chaque catégorie propose une option adaptée aux goûts et aux besoins du destinataire. En comparant les offres en ligne avant Noël, on maximise le rapport qualité‑prix et on évite les mauvaises surprises au moment de remplir la hotte.",
+        "url": "",
+        "caption": ""
+      },
+      {
+        "type": "text",
+        "url": "",
+        "caption": "",
+        "value": "Sources : Clubic"
+      }
+    ],
+    "archiveAfterMonths": 6,
+    "archivedManually": false,
+    "keepActive": false,
+    "pinned": false
   }
 ]
