@@ -8004,5 +8004,85 @@
     "archivedManually": false,
     "keepActive": false,
     "pinned": false
+  },
+  {
+    "id": "google-publie-le-code-source-d-android-17-qpr2-une-avancee-pour-les-roms-alternatives",
+    "title": "Google publie le code source d'Android 17 QPR2, une avancée pour les ROMs alternatives",
+    "date": "2026-12-07",
+    "excerpt": "Google a rendu public le code source d'Android 17 QPR2, permettant aux projets de ROMs dégooglés d’accéder aux nouvelles fonctionnalités et améliorations de sécurité, tout en soulignant un changement de cadence de publication du code source.",
+    "category": "Smartphones",
+    "cover": "https://img.frandroid.com/images.frandroid.com/wp-content/uploads/2026/10/img-0761.jpeg?resize=1600,900&key=17747303",
+    "blocks": [
+      {
+        "type": "heading",
+        "value": "Une première depuis le lancement d'Android 17",
+        "url": "",
+        "caption": ""
+      },
+      {
+        "type": "text",
+        "value": "Après le déploiement d'Android 17 en juin 2026, Google a annoncé le 3 décembre la mise à disposition du code source d'Android 17 QPR2 dans l'AOSP. Cette publication marque la première fois que le code complet d’une mise à jour majeure est rendu public depuis la sortie initiale du système.",
+        "url": "",
+        "caption": ""
+      },
+      {
+        "type": "heading",
+        "value": "Pourquoi cette mise à disposition est importante pour les ROMs dégooglées",
+        "url": "",
+        "caption": ""
+      },
+      {
+        "type": "text",
+        "value": "L’accès au code source ouvre la porte aux développeurs de ROMs alternatives pour intégrer les dernières options de personnalisation, le mode image‑dans‑image amélioré et les améliorations de sécurité lors des appels. Certaines communautés, comme GrapheneOS, avaient déjà intégré ces fonctions grâce à du travail de rétro‑ingénierie, mais la publication officielle simplifie et accélère leur adoption.",
+        "url": "",
+        "caption": ""
+      },
+      {
+        "type": "heading",
+        "value": "Conséquences d’une cadence de publication réduite",
+        "url": "",
+        "caption": ""
+      },
+      {
+        "type": "text",
+        "value": "Depuis janvier 2026, Google ne publie le code d’Android que deux fois par an, contre quatre auparavant. Cette réduction ralentit les projets basés sur Android, qui accusent désormais un retard notable par rapport aux nouveautés présentes sur les appareils Pixel. La prochaine mise à jour du code source ne devrait donc pas arriver avant Android 18, prévue pour juin 2027.",
+        "url": "",
+        "caption": ""
+      },
+      {
+        "type": "heading",
+        "value": "Impact sur l’écosystème et les développeurs",
+        "url": "",
+        "caption": ""
+      },
+      {
+        "type": "text",
+        "value": "Google souligne que la transparence du code permet aux développeurs, fabricants et à la communauté Android d’inspecter le fonctionnement du système, de déboguer des cas limites et de créer des expériences innovantes dans un cadre ouvert. Toutefois, la limitation du nombre de publications et la complexité accrue de l’installation d’APK sont perçues par certains comme un éloignement de la philosophie initialement ouverte du système.",
+        "url": "",
+        "caption": ""
+      },
+      {
+        "type": "heading",
+        "value": "Conclusion",
+        "url": "",
+        "caption": ""
+      },
+      {
+        "type": "text",
+        "value": "La mise à disposition du code source d'Android 17 QPR2 représente une avancée notable pour les ROMs dégooglées, offrant un accès officiel aux dernières fonctionnalités et renforçant la sécurité. En même temps, la réduction de la fréquence de publication du code source rappelle que l’ouverture d’Android évolue, imposant de nouveaux défis aux projets communautaires qui devront s’adapter aux délais plus longs avant chaque nouvelle version.",
+        "url": "",
+        "caption": ""
+      },
+      {
+        "type": "text",
+        "url": "",
+        "caption": "",
+        "value": "Sources : Frandroid"
+      }
+    ],
+    "archiveAfterMonths": 6,
+    "archivedManually": false,
+    "keepActive": false,
+    "pinned": false
   }
 ]
