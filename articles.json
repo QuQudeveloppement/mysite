@@ -8084,5 +8084,85 @@
     "archivedManually": false,
     "keepActive": false,
     "pinned": false
+  },
+  {
+    "id": "station-de-charge-3-en-1-spigen-essential-magfit-a-moins-de-50",
+    "title": "Station de charge 3-en-1 Spigen Essential MagFit à moins de 50 €",
+    "date": "2026-12-07",
+    "excerpt": "La Spigen Essential MagFit regroupe la charge de l’iPhone, de l’Apple Watch et des AirPods sur un seul socle motorisé, disponible sur Amazon pour moins de 47 €. Un bon compromis entre praticité et prix pour les utilisateurs d’appareils Apple.",
+    "category": "Ordinateurs",
+    "cover": "https://img.frandroid.com/images.frandroid.com/wp-content/uploads/2026/12/station-de-charge-spigen-essential-magfit.jpg?resize=1600,900&key=0de92de3",
+    "blocks": [
+      {
+        "type": "heading",
+        "value": "Une solution tout‑en‑un pour les appareils Apple",
+        "url": "",
+        "caption": ""
+      },
+      {
+        "type": "text",
+        "value": "La Spigen Essential MagFit combine trois espaces de charge : un module magnétique dédié à l’iPhone, un support pour le boîtier des AirPods et un chargeur pour l’Apple Watch. Conçue pour les iPhone 12 et modèles ultérieurs, elle se vend habituellement à 54,99 €, mais le prix chute à 46,74 € sur Amazon, soit une remise de 15 %.",
+        "url": "",
+        "caption": ""
+      },
+      {
+        "type": "heading",
+        "value": "Un support motorisé pour l’iPhone",
+        "url": "",
+        "caption": ""
+      },
+      {
+        "type": "text",
+        "value": "Contrairement aux stations fixes classiques, le socle de l’iPhone possède un mécanisme motorisé qui bascule automatiquement l’appareil du mode portrait au mode paysage dès qu’on le touche. Cette fonction facilite le visionnage de vidéos ou l’utilisation du mode StandBy d’iOS, qui affiche l’heure et les widgets tant que le téléphone repose sur le socle.",
+        "url": "",
+        "caption": ""
+      },
+      {
+        "type": "heading",
+        "value": "Gestion de l’espace et accessoires fournis",
+        "url": "",
+        "caption": ""
+      },
+      {
+        "type": "text",
+        "value": "Les supports pour l’Apple Watch et les AirPods se déploient par simple pression sur un bouton latéral, puis se replient pour libérer de la place sur la table de chevet. Un câble USB‑C vers USB‑C de 1,5 mètre, capable de délivrer 60 W, accompagne la station. Spigen recommande toutefois d’utiliser une coque MagSafe fine, car une coque trop épaisse peut affaiblir l’attraction magnétique et faire glisser l’iPhone en mode paysage.",
+        "url": "",
+        "caption": ""
+      },
+      {
+        "type": "heading",
+        "value": "Performances de charge et exigences d’alimentation",
+        "url": "",
+        "caption": ""
+      },
+      {
+        "type": "text",
+        "value": "Le socle utilise le standard Qi2 à 15 W pour l’iPhone, ce qui permet de récupérer près de 50 % d’autonomie en 30 minutes sur un iPhone 16, selon le fabricant. Les AirPods et l’Apple Watch sont rechargés plus lentement, respectivement à 5 W et 2,5 W, suffisants pour une charge nocturne. Un petit ventilateur intégré limite la chaleur. Aucun adaptateur secteur n’est inclus ; Spigen conseille un bloc d’alimentation USB‑C d’au moins 30 W pour exploiter pleinement les capacités de la station.",
+        "url": "",
+        "caption": ""
+      },
+      {
+        "type": "heading",
+        "value": "Conclusion",
+        "url": "",
+        "caption": ""
+      },
+      {
+        "type": "text",
+        "value": "La Spigen Essential MagFit offre une solution pratique pour regrouper la charge de trois appareils Apple sur un même socle, avec un support motorisé innovant et un prix inférieur à 50 €. Bien que la puissance de charge soit inégale entre les appareils, le design compact et le prix attractif en font un choix intéressant pour les utilisateurs d’iPhone, d’Apple Watch et d’AirPods.",
+        "url": "",
+        "caption": ""
+      },
+      {
+        "type": "text",
+        "url": "",
+        "caption": "",
+        "value": "Sources : Frandroid"
+      }
+    ],
+    "archiveAfterMonths": 6,
+    "archivedManually": false,
+    "keepActive": false,
+    "pinned": false
   }
 ]
