@@ -8244,5 +8244,85 @@
     "archivedManually": false,
     "keepActive": false,
     "pinned": false
+  },
+  {
+    "id": "detournement-de-serveurs-nvidia-vers-la-chine-un-reseau-de-contrebande-de-2-5-milliards-de",
+    "title": "Détournement de serveurs NVIDIA vers la Chine : un réseau de contrebande de 2,5 milliards de dollars",
+    "date": "2026-12-08",
+    "excerpt": "Trois hommes, dont deux liés à Supermicro, sont accusés d’avoir organisé la fraude douanière et la contrebande de serveurs équipés de puces d’IA NVIDIA vers la Chine, en masquant les machines réelles avec des répliques factices.",
+    "category": "Informatique",
+    "cover": "https://pic.clubic.com/v1/images/2484478/raw",
+    "blocks": [
+      {
+        "type": "heading",
+        "value": "Une affaire qui éclaire les failles du contrôle des exportations",
+        "url": "",
+        "caption": ""
+      },
+      {
+        "type": "text",
+        "value": "Le parquet de Manhattan a présenté un nouvel acte d’accusation contre trois individus soupçonnés d’avoir détourné des serveurs contenant les puces d’intelligence artificielle B200 et H200 de NVIDIA. Le montage financier atteint environ 2,5 milliards de dollars, malgré les restrictions américaines visant à limiter l’accès de la Chine à ces technologies.",
+        "url": "",
+        "caption": ""
+      },
+      {
+        "type": "heading",
+        "value": "Les protagonistes et leurs rôles dans le schéma",
+        "url": "",
+        "caption": ""
+      },
+      {
+        "type": "text",
+        "value": "Les accusés sont Yih‑Shyan Liaw, cofondateur de Supermicro, Ruei‑Tsang Chang, responsable commercial à Taïwan pour le même fabricant, et Shuwei Shao, ressortissant chinois. Liaw et Chang travaillaient déjà pour Supermicro, tandis que Shao aurait financé les achats pour le compte de Megaspeed, une société intermédiaire qui a fourni les serveurs aux clients chinois. Selon le parquet, les sociétés de Shao ont servi de façade pour dissimuler l’identité des véritables acheteurs.",
+        "url": "",
+        "caption": ""
+      },
+      {
+        "type": "heading",
+        "value": "Méthodes de fraude et contournement du contrôle",
+        "url": "",
+        "caption": ""
+      },
+      {
+        "type": "text",
+        "value": "Pour tromper les inspecteurs du Département du Commerce, les accusés auraient installé des serveurs factices dans un entrepôt, puis utilisé un sèche‑cheveux pour décoller et recoller étiquettes et numéros de série sur les machines réelles. Les vraies unités, déjà expédiées en Chine, étaient ainsi présentées comme restant sur place. En février 2025, Supermicro avait bloqué les transactions avec Megaspeed, mais Lia aurait aidé Shao à contourner cette interdiction en faisant passer les commandes par d’autres sociétés.",
+        "url": "",
+        "caption": ""
+      },
+      {
+        "type": "heading",
+        "value": "Conséquences juridiques et réactions du secteur",
+        "url": "",
+        "caption": ""
+      },
+      {
+        "type": "text",
+        "value": "Les trois hommes sont poursuivis pour violation de l’Export Control Reform Act, contrebande de marchandises et fraude. Liaw attend son procès, tandis que Shao et Chang sont toujours recherchés. NVIDIA n’est pas directement mis en cause, mais le directeur de l’entreprise, Jensen Huang, a reconnu lors d’auditions au Congrès que des ordinateurs équipés de ses puces avaient circulé illicitement. Le FBI a présenté l’affaire comme un exemple des efforts de la Chine pour acquérir des technologies américaines avancées, soulignant les risques pour la sécurité nationale.",
+        "url": "",
+        "caption": ""
+      },
+      {
+        "type": "heading",
+        "value": "Conclusion",
+        "url": "",
+        "caption": ""
+      },
+      {
+        "type": "text",
+        "value": "Cette affaire met en lumière les limites des mécanismes de contrôle des exportations lorsqu’elles sont contournées par des réseaux bien organisés. Elle rappelle également la vigilance nécessaire des fabricants et des autorités pour empêcher la diffusion non autorisée de technologies critiques, notamment les puces d’IA, dont la valeur stratégique ne cesse de croître.",
+        "url": "",
+        "caption": ""
+      },
+      {
+        "type": "text",
+        "url": "",
+        "caption": "",
+        "value": "Sources : Clubic"
+      }
+    ],
+    "archiveAfterMonths": 6,
+    "archivedManually": false,
+    "keepActive": false,
+    "pinned": false
   }
 ]
