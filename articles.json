@@ -8164,5 +8164,85 @@
     "archivedManually": false,
     "keepActive": false,
     "pinned": false
+  },
+  {
+    "id": "reddit-impose-la-verification-dage-mondiale-enjeux-et-limites-techniques",
+    "title": "Reddit impose la vérification d’âge mondiale : enjeux et limites techniques",
+    "date": "2026-12-08",
+    "excerpt": "Reddit prévoit de restreindre l’accès à certaines sections de son site aux mineurs en utilisant des méthodes de vérification d’âge basées sur les comptes, le magasin d’applications et, en dernier recours, l’envoi de selfie ou de pièce d’identité, soulevant des questions de fiabilité et de protection des données.",
+    "category": "Cybersécurité",
+    "cover": "https://img.frandroid.com/images.frandroid.com/wp-content/uploads/2026/12/reddit-stock.jpg?resize=1600,900&key=c0fc346d",
+    "blocks": [
+      {
+        "type": "heading",
+        "value": "Contexte de la nouvelle mesure",
+        "url": "",
+        "caption": ""
+      },
+      {
+        "type": "text",
+        "value": "Face aux pressions législatives et aux attentes croissantes en matière de protection des jeunes internautes, Reddit a annoncé qu’il allait appliquer une vérification d’âge à l’échelle mondiale. L’objectif affiché est de limiter l’accès à certaines parties du site aux utilisateurs mineurs, tout en rassurant la majorité adulte de la communauté que son expérience ne sera pas impactée.",
+        "url": "",
+        "caption": ""
+      },
+      {
+        "type": "heading",
+        "value": "Méthodes de vérification proposées",
+        "url": "",
+        "caption": ""
+      },
+      {
+        "type": "text",
+        "value": "La plateforme s’appuie d’abord sur les informations déjà présentes dans le compte utilisateur : adresse e‑mail, données de connexion et historique d’activité. Si ces éléments ne permettent pas d’établir clairement l’âge, Reddit oriente l’utilisateur vers le magasin d’applications installé sur son smartphone pour une validation supplémentaire. En dernier recours, l’utilisateur doit fournir un selfie ou une copie d’une pièce d’identité, processus confié à Persona, le même prestataire utilisé par Discord et Roblox.",
+        "url": "",
+        "caption": ""
+      },
+      {
+        "type": "heading",
+        "value": "Risques liés à la collecte et au traitement des données",
+        "url": "",
+        "caption": ""
+      },
+      {
+        "type": "text",
+        "value": "Même si Persona affirme supprimer les données dès leur traitement et que Reddit ne reçoit pas directement les informations, la chaîne de traitement implique plusieurs acteurs et expose les données sensibles à des risques de fuite. Les incidents précédents, comme le piratage de Discord, montrent que des pièces d’identité peuvent être compromises, entraînant la divulgation d’e‑mail, d’adresse IP et d’autres informations personnelles. De plus, la dépendance à des documents officiels peut créer des discriminations pour les personnes sans papiers.",
+        "url": "",
+        "caption": ""
+      },
+      {
+        "type": "heading",
+        "value": "Fiabilité et biais des solutions automatisées",
+        "url": "",
+        "caption": ""
+      },
+      {
+        "type": "text",
+        "value": "La vérification par selfie, bien que présentée comme une alternative pratique, reste vulnérable aux contournements à l’aide d’outils gratuits ou de captures d’écran. Les algorithmes de reconnaissance faciale peuvent également reproduire des biais sexistes ou racistes, rendant difficile l’évaluation correcte de l’âge pour les individus qui ne correspondent pas aux profils d’entraînement des modèles.",
+        "url": "",
+        "caption": ""
+      },
+      {
+        "type": "heading",
+        "value": "Conclusion",
+        "url": "",
+        "caption": ""
+      },
+      {
+        "type": "text",
+        "value": "Reddit s’engage dans une démarche de contrôle d’âge qui combine données de compte, validation via le magasin d’applications et vérification d’identité manuelle. Si l’intention de protéger les mineurs est louable, les méthodes proposées soulèvent des questions de sécurité, de confidentialité et d’équité. Les utilisateurs et les régulateurs devront suivre de près la mise en œuvre de ces solutions pour s’assurer qu’elles ne compromettent pas davantage la vie privée tout en respectant les exigences du Digital Services Act.",
+        "url": "",
+        "caption": ""
+      },
+      {
+        "type": "text",
+        "url": "",
+        "caption": "",
+        "value": "Sources : Frandroid"
+      }
+    ],
+    "archiveAfterMonths": 6,
+    "archivedManually": false,
+    "keepActive": false,
+    "pinned": false
   }
 ]
