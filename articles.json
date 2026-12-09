@@ -8404,5 +8404,85 @@
     "archivedManually": false,
     "keepActive": false,
     "pinned": false
+  },
+  {
+    "id": "le-bitcoin-rebondit-et-repasse-au-dessus-de-50-000-apres-une-chute-brutale",
+    "title": "Le Bitcoin rebondit et repasse au-dessus de 50 000 $ après une chute brutale",
+    "date": "2026-12-09",
+    "excerpt": "Après une chute rapide de 60 000 à 40 000 $, le Bitcoin a retrouvé le cap des 50 000 $ grâce à des initiatives post‑quantique et au regain d'intérêt des particuliers.",
+    "category": "Informatique",
+    "cover": "https://pic.clubic.com/v1/images/2264870/raw",
+    "blocks": [
+      {
+        "type": "heading",
+        "value": "Un rebond inattendu après une chute historique",
+        "url": "",
+        "caption": ""
+      },
+      {
+        "type": "text",
+        "value": "Au cours des trois derniers jours, le Bitcoin a connu une chute très rapide, passant d'environ 60 000 $ à 40 000 $. Cette chute, la plus violente depuis plusieurs années, avait alimenté des craintes quant à la viabilité de la cryptomonnaie. Cependant, le marché a rapidement réagi, et le cours a repris, franchissant à nouveau la barre des 50 000 $.",
+        "url": "",
+        "caption": ""
+      },
+      {
+        "type": "heading",
+        "value": "Les inquiétudes liées à l’intelligence artificielle et au chiffrement",
+        "url": "",
+        "caption": ""
+      },
+      {
+        "type": "text",
+        "value": "Des rumeurs circulaient selon lesquelles les avancées de l’intelligence artificielle pourraient permettre de casser le chiffrement du Bitcoin, ouvrant la porte à d’éventuels vols. Cette perspective a provoqué une forte volatilité, mais les craintes n’ont pas perduré, le marché se stabilisant dès que des réponses techniques sont apparues.",
+        "url": "",
+        "caption": ""
+      },
+      {
+        "type": "heading",
+        "value": "Initiatives post‑quantique pour rassurer le marché",
+        "url": "",
+        "caption": ""
+      },
+      {
+        "type": "text",
+        "value": "Face à ces appréhensions, Binance a annoncé la création d’un fonds de 10 millions de dollars destiné à soutenir le développement post‑quantique, notamment le financement des développeurs de Bitcoin Core. Par ailleurs, la société Expresso Systems, avec le soutien de chercheurs de Yale et de NYU, a publié en open source un protocole capable de réaliser des transactions résistantes aux attaques quantiques, sans alourdir le réseau. Ces actions ont contribué à apaiser les inquiétudes des investisseurs.",
+        "url": "",
+        "caption": ""
+      },
+      {
+        "type": "heading",
+        "value": "Comportement différencié des acteurs du marché",
+        "url": "",
+        "caption": ""
+      },
+      {
+        "type": "text",
+        "value": "Le retournement du cours s’est accompagné d’un contraste entre les acteurs institutionnels et les particuliers. Les fonds ETF et les investisseurs institutionnels ont continué à se désengager, tandis que les particuliers ont profité du creux pour racheter du Bitcoin, renforçant ainsi le plancher du prix.",
+        "url": "",
+        "caption": ""
+      },
+      {
+        "type": "heading",
+        "value": "Conclusion",
+        "url": "",
+        "caption": ""
+      },
+      {
+        "type": "text",
+        "value": "Le rebond du Bitcoin au-dessus de 50 000 $ montre que le marché reste sensible aux innovations techniques et aux réponses aux menaces perçues. Les initiatives post‑quantique et le regain de confiance des particuliers ont permis de stabiliser le cours, même si les acteurs institutionnels restent prudents.",
+        "url": "",
+        "caption": ""
+      },
+      {
+        "type": "text",
+        "url": "",
+        "caption": "",
+        "value": "Sources : Clubic"
+      }
+    ],
+    "archiveAfterMonths": 6,
+    "archivedManually": false,
+    "keepActive": false,
+    "pinned": false
   }
 ]
