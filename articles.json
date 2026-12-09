@@ -8324,5 +8324,85 @@
     "archivedManually": false,
     "keepActive": false,
     "pinned": false
+  },
+  {
+    "id": "nothing-ear-note-des-ecouteurs-qui-enregistrent-transcrivent-et-resument-vos-reunions",
+    "title": "Nothing Ear (note) : des écouteurs qui enregistrent, transcrivent et résument vos réunions",
+    "date": "2026-12-09",
+    "excerpt": "Nothing lance les Ear (note), des écouteurs sans fil capables d’enregistrer les conversations, de les transcrire en texte et de générer des résumés grâce à l’application Essential et à des agents IA intégrés.",
+    "category": "Smartphones",
+    "cover": "https://img.frandroid.com/images.frandroid.com/wp-content/uploads/2026/12/nothing-ear-note.jpeg?resize=1600,900&key=d2ac2cf3",
+    "blocks": [
+      {
+        "type": "heading",
+        "value": "Une nouvelle approche des écouteurs professionnels",
+        "url": "",
+        "caption": ""
+      },
+      {
+        "type": "text",
+        "value": "Nothing a présenté les Ear (note), une paire d’écouteurs sans fil qui intègre directement un dispositif d’enregistrement de réunions. Le tout se gère via le boîtier de charge, équipé d’un bouton dédié. Un appui long déclenche le « Super Mic », un double micro capable de capter les voix jusqu’à cinq mètres.",
+        "url": "",
+        "caption": ""
+      },
+      {
+        "type": "heading",
+        "value": "Enregistrement, transcription et résumé automatisés",
+        "url": "",
+        "caption": ""
+      },
+      {
+        "type": "text",
+        "value": "Lors d’une réunion, les Ear (note) captent les deux parties de la conversation. L’application Essential, disponible sur le web, transforme les enregistrements en texte, génère un résumé et crée une liste de tâches, le tout dans plus de 90 langues, dont le français. Un assistant vocal, Ask Essential, permet d’interroger les comptes‑rendus précédents.",
+        "url": "",
+        "caption": ""
+      },
+      {
+        "type": "heading",
+        "value": "Intégration d’agents IA et d’outils tiers",
+        "url": "",
+        "caption": ""
+      },
+      {
+        "type": "text",
+        "value": "Essential propose des ponts avec des services externes : l’application de prise de notes Granola ainsi que les agents IA Claude Code d’Anthropic et Codex d’OpenAI. Ces agents se synchronisent automatiquement avec Essential, évitant ainsi le copier‑coller manuel des comptes‑rendus. Le visuel de lancement montre également le logo de Muse, l’agent IA de Meta, soulignant la volonté de Nothing d’élargir l’écosystème IA.",
+        "url": "",
+        "caption": ""
+      },
+      {
+        "type": "heading",
+        "value": "Tarifs, abonnement et concurrence",
+        "url": "",
+        "caption": ""
+      },
+      {
+        "type": "text",
+        "value": "Le pack britannique inclut douze mois d’Essential Unlimited pour 229 £ (≈274 €) et est proposé à 199 £ (≈238 €) lors du lancement. L’abonnement se renouvelle automatiquement chaque année, les tarifs étant affichés uniquement lors de la souscription. La version gratuite d’Essential offre cinq heures de transcription mensuelle, la formule Pro donne vingt heures pour 8,99 £ (≈11 €) et Unlimited supprime la limite pour 14,99 £ (≈18 €). Comparés aux enregistreurs dédiés comme le NotePin S de Plaud (179 € + abonnement Unlimited 224,99 €), les Ear (note) restent compétitifs grâce à leurs fonctions audio complètes, une réduction de bruit annoncée à 45 dB, le codec LDAC et une autonomie de six heures en mode actif.",
+        "url": "",
+        "caption": ""
+      },
+      {
+        "type": "heading",
+        "value": "Conclusion",
+        "url": "",
+        "caption": ""
+      },
+      {
+        "type": "text",
+        "value": "Nothing propose avec les Ear (note) une combinaison originale d’écouteurs haut de gamme et d’outils de productivité basés sur l’IA. En misant sur la transcription en ligne et l’intégration d’agents externes, la marque ouvre la voie à des réunions plus efficaces, tout en imposant un modèle d’abonnement récurrent. Le défi reste de convaincre les utilisateurs de confier leurs données de réunion à plusieurs services cloud, mais l’offre se démarque clairement sur le marché des écouteurs orientés travail.",
+        "url": "",
+        "caption": ""
+      },
+      {
+        "type": "text",
+        "url": "",
+        "caption": "",
+        "value": "Sources : Frandroid"
+      }
+    ],
+    "archiveAfterMonths": 6,
+    "archivedManually": false,
+    "keepActive": false,
+    "pinned": false
   }
 ]
