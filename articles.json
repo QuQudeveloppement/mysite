@@ -8576,5 +8576,97 @@
     "archivedManually": false,
     "keepActive": false,
     "pinned": false
+  },
+  {
+    "id": "fin-de-l-application-playstation-plus-sur-pc-comment-sauvegarder-vos-parties-avant-la-coup",
+    "title": "Fin de l'application PlayStation Plus sur PC : comment sauvegarder vos parties avant la coupure",
+    "date": "2026-12-10",
+    "excerpt": "Sony met fin à l'application Windows de PlayStation Plus Premium le 10 décembre. Découvrez pourquoi ce service disparaît et les étapes à suivre pour transférer vos sauvegardes vers le cloud avant la fermeture.",
+    "category": "Jeux vidéo",
+    "cover": "https://img.frandroid.com/images.frandroid.com/wp-content/uploads/2026/12/playstation-games-on-pc-featured-image-01-en-16apr24.jpg?resize=1600,900&key=1369082b",
+    "blocks": [
+      {
+        "type": "heading",
+        "value": "Contexte de la fermeture",
+        "url": "",
+        "caption": ""
+      },
+      {
+        "type": "text",
+        "value": "Depuis 2022, le niveau Premium de l'abonnement PlayStation Plus est le plus cher des trois offres proposées par Sony, et il reste le seul à proposer le streaming de jeux depuis les serveurs du constructeur. Sur PC, ce streaming était accessible via une application Windows permettant de lancer des titres PS3 et PS4 sans posséder de console. Sony a annoncé la fin de ce service le 10 novembre sur son blog officiel, avec une date de coupure fixée au jeudi 10 décembre. Les abonnés n'ont ainsi que quelques heures pour agir.",
+        "url": "",
+        "caption": ""
+      },
+      {
+        "type": "heading",
+        "value": "Motifs invoqués par Sony",
+        "url": "",
+        "caption": ""
+      },
+      {
+        "type": "text",
+        "value": "L'entreprise justifie la décision par une utilisation très faible de l'application : moins de 0,4 % des abonnés Premium éligibles l'utilisaient. Aucun chiffre global d'abonnés ni de période de mesure n'a été communiqué. De plus, l'application n'offrait jamais le streaming des jeux PS5, qui reste disponible sur console et sur le dispositif PlayStation Portal. Les retours des joueurs mentionnaient également l'absence de fonction de recherche, des problèmes de connexion et une prise en charge limitée des manettes.",
+        "url": "",
+        "caption": ""
+      },
+      {
+        "type": "heading",
+        "value": "Sauvegarder vos parties avant la fermeture",
+        "url": "",
+        "caption": ""
+      },
+      {
+        "type": "text",
+        "value": "Les parties jouées en streaming sont enregistrées sur les serveurs de PlayStation. Elles restent accessibles si vous reprenez le même jeu en streaming sur une console compatible, mais elles ne se synchronisent pas automatiquement avec une version téléchargée du jeu. Tant que l'application fonctionne, il faut copier les sauvegardes vers le stockage en ligne du PlayStation Plus.\n\nSur PS5, les fichiers sauvegardés peuvent être récupérés dans les paramètres des données sauvegardées, puis téléchargés depuis le stockage en ligne vers la console. Cette manipulation doit être effectuée avant la date de coupure pour éviter toute perte de progression.",
+        "url": "",
+        "caption": ""
+      },
+      {
+        "type": "heading",
+        "value": "Alternatives disponibles sur PC",
+        "url": "",
+        "caption": ""
+      },
+      {
+        "type": "text",
+        "value": "L'application PS Remote Play reste accessible sur Windows, mais elle ne propose pas le même service de cloud gaming. Remote Play se contente de diffuser l'image de votre propre PS5 ou PS4, qui doit rester allumée et connectée à votre réseau domestique. Il s'agit donc d'un streaming local, sans stockage serveur ni possibilité de jouer sans console.",
+        "url": "",
+        "caption": ""
+      },
+      {
+        "type": "heading",
+        "value": "Perspectives pour le futur du cloud gaming de Sony",
+        "url": "",
+        "caption": ""
+      },
+      {
+        "type": "text",
+        "value": "La fermeture de l'application PC s'inscrit dans un retrait plus large de Sony sur la plateforme Windows. Cette année, le constructeur a confirmé l'arrêt des portages de ses grandes exclusivités sur PC, comme Ghost of Yōtei et Marvel’s Wolverine, qui ne bénéficieront pas du traitement réservé à God of War Ragnarök ou Ghost of Tsushima. Le streaming continue toutefois sur les consoles PS5, PS4 et le PlayStation Portal, où un abonnement Premium suffit, par exemple, pour jouer à GTA 6 sans posséder de console.",
+        "url": "",
+        "caption": ""
+      },
+      {
+        "type": "heading",
+        "value": "Conclusion",
+        "url": "",
+        "caption": ""
+      },
+      {
+        "type": "text",
+        "value": "Sony met fin à l'application Windows de PlayStation Plus Premium le 10 décembre, invoquant une utilisation très limitée. Les joueurs doivent donc transférer leurs sauvegardes vers le cloud avant cette date, en suivant les étapes décrites pour PS5. En attendant, l'outil PS Remote Play reste une alternative locale, mais ne remplace pas le service de cloud gaming. Cette décision reflète la stratégie de Sony de concentrer ses efforts de streaming sur les consoles et le dispositif Portal, tout en réduisant son offre sur PC.",
+        "url": "",
+        "caption": ""
+      },
+      {
+        "type": "text",
+        "url": "",
+        "caption": "",
+        "value": "Sources : Frandroid"
+      }
+    ],
+    "archiveAfterMonths": 6,
+    "archivedManually": false,
+    "keepActive": false,
+    "pinned": false
   }
 ]
