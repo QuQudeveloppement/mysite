@@ -8484,5 +8484,97 @@
     "archivedManually": false,
     "keepActive": false,
     "pinned": false
+  },
+  {
+    "id": "lia-au-service-de-la-pedocriminalite-lalerte-de-la-fondation-pour-lenfance",
+    "title": "L’IA au service de la pédocriminalité : l’alerte de la Fondation pour l’enfance",
+    "date": "2026-12-10",
+    "excerpt": "La Fondation pour l’enfance dénonce une hausse fulgurante des contenus pédocriminels générés par l’intelligence artificielle et appelle à des mesures européennes pour protéger les mineurs en ligne.",
+    "category": "Informatique",
+    "cover": "https://img.frandroid.com/images.frandroid.com/wp-content/uploads/2026/12/pexels-rumeysa-akbas-169328981-13199134-edited.jpg?resize=1600,900&key=1860f711",
+    "blocks": [
+      {
+        "type": "heading",
+        "value": "Introduction",
+        "url": "",
+        "caption": ""
+      },
+      {
+        "type": "text",
+        "value": "Face à l’essor rapide des outils d’intelligence artificielle, la Fondation pour l’enfance tire la sonnette d’alarme. Son dernier rapport montre une multiplication des contenus pédocriminels créés par IA et insiste sur l’urgence d’une réponse législative et technique.",
+        "url": "",
+        "caption": ""
+      },
+      {
+        "type": "heading",
+        "value": "Une explosion des signalements",
+        "url": "",
+        "caption": ""
+      },
+      {
+        "type": "text",
+        "value": "Les données compilées par la fondation indiquent que les signalements de contenus pédocriminels générés par IA ont presque triplé (multiplication par 28,8) entre 2025 et le premier semestre 2026. Cette hausse ne résulte pas uniquement d’un meilleur système de signalement ; elle reflète une réelle augmentation de la production de ces contenus. En parallèle, les vidéos synthétiques suspectes ont connu une croissance encore plus spectaculaire, avec un facteur 260 entre 2024 et 2025.",
+        "url": "",
+        "caption": ""
+      },
+      {
+        "type": "heading",
+        "value": "Des contenus de plus en plus réalistes et violents",
+        "url": "",
+        "caption": ""
+      },
+      {
+        "type": "text",
+        "value": "Les créations IA se caractérisent aujourd’hui par une précision accrue et, souvent, par une violence explicite. Le rapport souligne l’émergence du clonage vocal et de la transformation d’audios existants, ainsi que des scénarios impliquant inceste, relations toxiques et violences physiques. Ces productions, bien que synthétiques, participent à la banalisation des abus sexuels et alimentent les mécanismes de prédation, augmentant le risque de passage à l’acte.",
+        "url": "",
+        "caption": ""
+      },
+      {
+        "type": "heading",
+        "value": "Un système économique alimenté par l’IA",
+        "url": "",
+        "caption": ""
+      },
+      {
+        "type": "text",
+        "value": "L’enquête de la fondation révèle l’existence d’un véritable marché de la cyberpédocriminalité, où l’intelligence artificielle joue un rôle central. Les acteurs malveillants exploitent les failles technologiques pour créer, stocker et diffuser ces contenus, sans que la protection des mineurs ne soit intégrée dès la conception des outils.",
+        "url": "",
+        "caption": ""
+      },
+      {
+        "type": "heading",
+        "value": "Propositions d’action",
+        "url": "",
+        "caption": ""
+      },
+      {
+        "type": "text",
+        "value": "Pour contrer ce phénomène, la fondation recommande :\n• L’harmonisation des règles de protection des mineurs au niveau de l’Union européenne ;\n• La criminalisation explicite de la création, de la détention et de la diffusion de contenus pédocriminels générés par IA ;\n• Le développement d’outils capables de différencier les contenus synthétiques des contenus réels ;\n• Des campagnes de sensibilisation massive du public aux risques liés à la pédocriminalité en ligne.",
+        "url": "",
+        "caption": ""
+      },
+      {
+        "type": "heading",
+        "value": "Conclusion",
+        "url": "",
+        "caption": ""
+      },
+      {
+        "type": "text",
+        "value": "Le rapport de la Fondation pour l’enfance montre que l’IA, loin d’être neutre, peut devenir un vecteur de violences graves contre les enfants. Face à une escalade rapide des contenus illicites, les autorités, les plateformes et les chercheurs doivent agir de concert pour instaurer des garde-fous techniques et législatifs, afin de protéger les plus vulnérables.",
+        "url": "",
+        "caption": ""
+      },
+      {
+        "type": "text",
+        "url": "",
+        "caption": "",
+        "value": "Sources : Frandroid"
+      }
+    ],
+    "archiveAfterMonths": 6,
+    "archivedManually": false,
+    "keepActive": false,
+    "pinned": false
   }
 ]
