@@ -8668,5 +8668,85 @@
     "archivedManually": false,
     "keepActive": false,
     "pinned": false
+  },
+  {
+    "id": "bose-lifestyle-ultra-une-enceinte-compacte-a-20-sur-amazon",
+    "title": "Bose Lifestyle Ultra : une enceinte compacte à -20 % sur Amazon",
+    "date": "2026-12-12",
+    "excerpt": "Amazon propose la Bose Lifestyle Ultra à 279,99 €, soit 20 % de réduction. Décortiquons son design, ses performances sonores et ses options de connexion pour comprendre si elle mérite sa place dans un home‑cinéma ou en solo.",
+    "category": "Domotique",
+    "cover": "https://img.frandroid.com/images.frandroid.com/wp-content/uploads/2026/05/bose-enceinte-lifestyle-ultra-ecoute-2.jpg?resize=1600,900&key=8346c067",
+    "blocks": [
+      {
+        "type": "heading",
+        "value": "Introduction",
+        "url": "",
+        "caption": ""
+      },
+      {
+        "type": "text",
+        "value": "Bose commercialise la Lifestyle Ultra comme enceinte arrière de sa barre de son, mais elle peut également fonctionner seule ou en paire stéréo. Amazon la propose actuellement à 279,99 €, soit une remise de 20 % sur le prix d’origine de 349,95 €.",
+        "url": "",
+        "caption": ""
+      },
+      {
+        "type": "heading",
+        "value": "Design et dimensions",
+        "url": "",
+        "caption": ""
+      },
+      {
+        "type": "text",
+        "value": "L’appareil reprend l’esthétique de la barre Lifestyle Ultra : une façade en tissu acoustique tendue sur un châssis aux bords arrondis. Avec 18 × 12 × 17 cm et un poids d’environ 1,6 kg, elle reste plus imposante qu’une Sonos Play, mais reste adaptée à une installation fixe, nécessitant une prise secteur à proximité.",
+        "url": "",
+        "caption": ""
+      },
+      {
+        "type": "heading",
+        "value": "Qualité sonore",
+        "url": "",
+        "caption": ""
+      },
+      {
+        "type": "text",
+        "value": "Malgré son format compact, la Lifestyle Ultra embarque trois transducteurs, dont un orienté vers le haut, ce qui renforce la perception de hauteur et d’aération. Le rendu est puissant, avec des basses solides et bien contrôlées, même à volume élevé. En mode paire, l’effet de scène s’amplifie, offrant une expérience proche d’un vrai home‑cinéma.",
+        "url": "",
+        "caption": ""
+      },
+      {
+        "type": "heading",
+        "value": "Connectivité et utilisation",
+        "url": "",
+        "caption": ""
+      },
+      {
+        "type": "text",
+        "value": "L’enceinte se pilote via une application dédiée, compatible avec AirPlay 2, Google Cast, Spotify Connect et Alexa. La première activation requiert un réseau Wi‑Fi avec accès Internet, et le jumelage Bluetooth se fait exclusivement depuis l’application. Ces exigences sont peu contraignantes pour une enceinte destinée au salon.",
+        "url": "",
+        "caption": ""
+      },
+      {
+        "type": "heading",
+        "value": "Conclusion",
+        "url": "",
+        "caption": ""
+      },
+      {
+        "type": "text",
+        "value": "La Bose Lifestyle Ultra combine un design élégant, une sonorité riche et une connectivité moderne, le tout à un prix réduit grâce à l’offre Amazon. Son absence de batterie la destine à un usage fixe, mais elle s’intègre parfaitement dans un système home‑cinéma ou comme enceinte autonome de haute qualité.",
+        "url": "",
+        "caption": ""
+      },
+      {
+        "type": "text",
+        "url": "",
+        "caption": "",
+        "value": "Sources : Frandroid"
+      }
+    ],
+    "archiveAfterMonths": 6,
+    "archivedManually": false,
+    "keepActive": false,
+    "pinned": false
   }
 ]
