@@ -8748,5 +8748,85 @@
     "archivedManually": false,
     "keepActive": false,
     "pinned": false
+  },
+  {
+    "id": "refroidir-un-ssd-m-2-avec-des-pads-thermiques-lexperience-dun-redditor",
+    "title": "Refroidir un SSD M.2 avec des pads thermiques : l’expérience d’un Redditor",
+    "date": "2026-12-13",
+    "excerpt": "Un utilisateur a empilé quatorze pads thermiques sur son SSD M.2 2230, faisant chuter la température de repos de 60 °C à 37 °C. L’article décrit le montage, les résultats et les limites de cette approche insolite.",
+    "category": "Ordinateurs",
+    "cover": "https://pic.clubic.com/v1/images/2486740/raw",
+    "blocks": [
+      {
+        "type": "heading",
+        "value": "Un montage original pour un SSD trop chaud",
+        "url": "",
+        "caption": ""
+      },
+      {
+        "type": "text",
+        "value": "Sur un forum Reddit, un passionné a partagé une astuce peu conventionnelle pour abaisser la température de son SSD M.2 NVMe. Le disque, de format 2230 – le plus petit disponible pour les PC modernes – était installé à l’arrière de la carte mère, ce qui limitait le flux d’air. En l’absence de tout système de refroidissement, il affichait déjà 60 °C au repos et pouvait atteindre 80 °C sous charge, un niveau susceptible de provoquer du throttling.",
+        "url": "",
+        "caption": ""
+      },
+      {
+        "type": "heading",
+        "value": "Comment les pads ont été empilés",
+        "url": "",
+        "caption": ""
+      },
+      {
+        "type": "text",
+        "value": "L’utilisateur a découpé et placé quatorze petits pads thermiques le long de la surface du SSD, couvrant les puces et les zones chaudes. Chaque pad a été collé directement sur le composant, créant une pile qui, visuellement, ressemble à un petit « coussin » épais. Aucun ventilateur ni dissipateur traditionnel n’a été ajouté ; l’idée était simplement d’augmenter la surface de contact thermique entre le SSD et le châssis du boîtier.",
+        "url": "",
+        "caption": ""
+      },
+      {
+        "type": "heading",
+        "value": "Résultats obtenus",
+        "url": "",
+        "caption": ""
+      },
+      {
+        "type": "text",
+        "value": "Après l’installation, le disque aurait baissé à 37 °C au repos et ne dépasserait plus 44 °C en pleine charge, soit une différence de 23 °C à 56 °C selon les affirmations de l’auteur. Aucun graphique ou capture d’écran n’a été fourni, mais les chiffres indiquent une amélioration notable par rapport aux températures initiales. Cette réduction devrait limiter le risque de throttling et prolonger la durée de vie du SSD.",
+        "url": "",
+        "caption": ""
+      },
+      {
+        "type": "heading",
+        "value": "Points à considérer avant de reproduire le montage",
+        "url": "",
+        "caption": ""
+      },
+      {
+        "type": "text",
+        "value": "• Le coût des pads thermiques peut dépasser celui d’un petit dissipateur dédié, ce qui rend l’approche moins économique.\n• L’esthétique du montage est loin d’être élégante et peut poser des problèmes de stabilité, notamment si le boîtier est orienté verticalement.\n• Aucun détail n’est donné sur la méthode de fixation, ce qui laisse incertain la durabilité du montage sur le long terme.\n• Un flux d’air adéquat ou l’ajout d’un ventilateur restent des solutions plus classiques et souvent plus simples à mettre en œuvre.",
+        "url": "",
+        "caption": ""
+      },
+      {
+        "type": "heading",
+        "value": "Conclusion",
+        "url": "",
+        "caption": ""
+      },
+      {
+        "type": "text",
+        "value": "Empiler des pads thermiques sur un SSD M.2 peut effectivement faire chuter les températures de façon significative, comme le montre cette expérience Reddit. Cependant, le gain thermique doit être mis en balance avec le coût, la complexité d’installation et l’esthétique. Pour la plupart des utilisateurs, un dissipateur dédié ou une meilleure circulation d’air reste la solution la plus pratique, tandis que l’empilement de pads constitue une curiosité technique réservée aux amateurs qui aiment expérimenter.",
+        "url": "",
+        "caption": ""
+      },
+      {
+        "type": "text",
+        "url": "",
+        "caption": "",
+        "value": "Sources : Clubic"
+      }
+    ],
+    "archiveAfterMonths": 6,
+    "archivedManually": false,
+    "keepActive": false,
+    "pinned": false
   }
 ]
