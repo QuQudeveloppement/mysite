@@ -9000,5 +9000,85 @@
     "archivedManually": false,
     "keepActive": false,
     "pinned": false
+  },
+  {
+    "id": "ikea-devoile-trois-nouvelles-gammes-de-luminaires-connectes-bases-sur-matter-over-thread",
+    "title": "IKEA dévoile trois nouvelles gammes de luminaires connectés basés sur Matter over Thread",
+    "date": "2026-12-14",
+    "excerpt": "IKEA prépare trois collections de lampes connectées, incluant des tubes Bauhaus, un ruban néon et un plafonnier, toutes certifiées Matter over Thread et alimentées par batterie rechargeable, visant à concurrencer Philips Hue et Nanoleaf.",
+    "category": "Domotique",
+    "cover": "https://img.frandroid.com/images.frandroid.com/wp-content/uploads/2026/12/image-211.png?resize=1600,900&key=828bbe88",
+    "blocks": [
+      {
+        "type": "heading",
+        "value": "Une première vague de fuites et de certifications",
+        "url": "",
+        "caption": ""
+      },
+      {
+        "type": "text",
+        "value": "Début décembre, des images publiées sur X par le compte Ringo_Tech ont révélé les premiers prototypes de luminaires IKEA. Les modèles présentés comprennent des tubes lumineux posés sur une table, un ruban flexible à mode « fête » et un plafonnier en verre dépoli. Bien qu’aucune annonce officielle n’ait encore été faite, plusieurs références sont déjà enregistrées auprès de la FCC, ce qui confirme que les produits sont assemblés et testés.",
+        "url": "",
+        "caption": ""
+      },
+      {
+        "type": "heading",
+        "value": "Les trois gammes présentées",
+        "url": "",
+        "caption": ""
+      },
+      {
+        "type": "text",
+        "value": "La gamme **Spegelblankt** regroupe des tubes d’inspiration Bauhaus alimentés par une batterie amovible de 2600 mAh rechargeable en USB‑C, ainsi que des appliques rondes de 36 cm et 61 cm avec éclairage frontal et halo arrière séparés. La gamme **Klolanke** propose un ruban néon d’environ 1 050 lumens, équivalent à une ampoule de 75 W, disponible en blanc chaud ou en couleur. Enfin, la gamme **Undersegel** introduit un plafonnier décliné en deux diamètres, 23 cm et 46 cm.",
+        "url": "",
+        "caption": ""
+      },
+      {
+        "type": "heading",
+        "value": "Matter et Thread au cœur de la stratégie IKEA",
+        "url": "",
+        "caption": ""
+      },
+      {
+        "type": "text",
+        "value": "IKEA a récemment adopté les standards Matter et Thread, permettant de contrôler les luminaires via Apple Home, Google Home, Alexa ou SmartThings sans passer par l’application propriétaire. Thread crée un maillage radio basse consommation qui libère le Wi‑Fi domestique. Cette évolution ouvre la voie à des produits décoratifs connectés, un segment jusque‑là dominé par des solutions plus onéreuses comme Philips Hue.",
+        "url": "",
+        "caption": ""
+      },
+      {
+        "type": "heading",
+        "value": "Enjeux et limites à surveiller",
+        "url": "",
+        "caption": ""
+      },
+      {
+        "type": "text",
+        "value": "Les nouvelles lampes offrent une installation sans câblage, mais l’autonomie dépendra de la batterie de 2600 mAh, comparable à la moitié de la capacité d’un smartphone moderne. De plus, l’utilisation de Matter over Thread nécessite un routeur Thread compatible (Apple TV 4K, HomePod mini, Nest Hub 2e génération, etc.), sans quoi la commande se limite à un bouton physique. Enfin, IKEA doit encore résoudre quelques problèmes logiciels, comme les difficultés rencontrées par certains utilisateurs pour ajouter la lampe donut hors de l’application IKEA.",
+        "url": "",
+        "caption": ""
+      },
+      {
+        "type": "heading",
+        "value": "Conclusion",
+        "url": "",
+        "caption": ""
+      },
+      {
+        "type": "text",
+        "value": "IKEA s’apprête à élargir son offre de maison connectée avec trois nouvelles collections de luminaires certifiés Matter over Thread. En misant sur la compatibilité multi‑écosystèmes et une installation simplifiée, la marque vise à challenger les acteurs établis du marché. Reste à voir si le prix, la puissance lumineuse et la robustesse logicielle seront suffisants pour séduire les consommateurs habitués aux solutions premium de Philips Hue ou Nanoleaf.",
+        "url": "",
+        "caption": ""
+      },
+      {
+        "type": "text",
+        "url": "",
+        "caption": "",
+        "value": "Sources : Frandroid"
+      }
+    ],
+    "archiveAfterMonths": 6,
+    "archivedManually": false,
+    "keepActive": false,
+    "pinned": false
   }
 ]
