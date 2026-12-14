@@ -8920,5 +8920,85 @@
     "archivedManually": false,
     "keepActive": false,
     "pinned": false
+  },
+  {
+    "id": "ios-28-apple-prepare-une-refonte-du-multitache-pour-les-futurs-iphone-a-grand-ecran",
+    "title": "iOS 28 : Apple prépare une refonte du multitâche pour les futurs iPhone à grand écran",
+    "date": "2026-12-14",
+    "excerpt": "Selon les fuites de Mark Gurman, iOS 28, prévu pour 2027, introduira un nouveau mode multitâche destiné aux iPhone Duo et aux prochains iPhone Pro aux écrans plus larges, avec des fonctions inspirées d’iPadOS comme le glisser‑déposer d’applications et le mode image‑dans‑image.",
+    "category": "Informatique",
+    "cover": "https://pic.clubic.com/v1/images/2474344/raw",
+    "blocks": [
+      {
+        "type": "heading",
+        "value": "Une refonte du multitâche attendue pour iOS 28",
+        "url": "",
+        "caption": ""
+      },
+      {
+        "type": "text",
+        "value": "Des informations provenant du journaliste Bloomberg, relayées par Mark Gurman, indiquent qu’Apple travaille sur une révision majeure du système multitâche pour iOS 28, qui devrait être présenté à la WWDC de juin 2027. L’objectif serait d’adapter le logiciel aux nouveaux formats d’écran, notamment le pliable iPhone Duo et les iPhone Pro aux dalles plus grandes.",
+        "url": "",
+        "caption": ""
+      },
+      {
+        "type": "heading",
+        "value": "Le modèle iPhone Duo comme première vitrine",
+        "url": "",
+        "caption": ""
+      },
+      {
+        "type": "text",
+        "value": "L’iPhone Duo, déjà commercialisé, propose un affichage horizontal où l’écran se comporte comme deux iPhone côte à côte, chacun disposant de son propre écran d’accueil et de son sélecteur d’applications. Lors du test du dispositif, la fonction Split View affichait les deux moitiés de l’écran sans permettre de redimensionner les fenêtres, ce qui reste loin du fenêtrage fluide d’iPadOS.",
+        "url": "",
+        "caption": ""
+      },
+      {
+        "type": "heading",
+        "value": "Fonctionnalités envisagées pour le nouveau multitâche",
+        "url": "",
+        "caption": ""
+      },
+      {
+        "type": "text",
+        "value": "Les rumeurs évoquent plusieurs améliorations : un mode image‑dans‑image plus abouti, la possibilité de glisser une seconde application depuis le bord de l’écran (inspiré du Slide Over d’iPadOS), un sélecteur d’applications revisité et même des fenêtres flottantes. Ces ajouts viseraient à rendre la transition d’une application à l’autre plus fluide, notamment sur les écrans larges des futurs iPhone Pro, parfois désignés comme iPhone 20 Pro à verre incurvé.",
+        "url": "",
+        "caption": ""
+      },
+      {
+        "type": "heading",
+        "value": "Calendrier de déploiement et impact sur iPadOS",
+        "url": "",
+        "caption": ""
+      },
+      {
+        "type": "text",
+        "value": "Apple prévoit de dévoiler les premières démonstrations d’iOS 28 à la WWDC 2027, suivies d’une phase bêta d’environ deux mois. La version finale devrait être disponible en septembre, conformément au cycle habituel de l’entreprise. Les améliorations multitâches pourraient également être transposées à iPadOS, offrant ainsi une expérience cohérente entre les appareils.",
+        "url": "",
+        "caption": ""
+      },
+      {
+        "type": "heading",
+        "value": "Conclusion",
+        "url": "",
+        "caption": ""
+      },
+      {
+        "type": "text",
+        "value": "Si les projets d’Apple se concrétisent, iOS 28 marquera une étape importante pour le multitâche sur iPhone, en rapprochant l’expérience des tablettes et en tirant parti des écrans plus grands et pliables. Les utilisateurs pourront ainsi profiter d’une gestion plus souple des applications, tout en attendant la confirmation officielle d’Apple lors de la WWDC 2027.",
+        "url": "",
+        "caption": ""
+      },
+      {
+        "type": "text",
+        "url": "",
+        "caption": "",
+        "value": "Sources : Clubic"
+      }
+    ],
+    "archiveAfterMonths": 6,
+    "archivedManually": false,
+    "keepActive": false,
+    "pinned": false
   }
 ]
