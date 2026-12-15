@@ -9160,5 +9160,97 @@
     "archivedManually": false,
     "keepActive": false,
     "pinned": false
+  },
+  {
+    "id": "lue-veut-interdire-lanalyse-cerebrale-des-salaries-par-les-outils-de-gestion-algorithmique",
+    "title": "L’UE veut interdire l’analyse cérébrale des salariés par les outils de gestion algorithmique",
+    "date": "2026-12-15",
+    "excerpt": "La Commission européenne prépare une directive qui prohibera l’usage des logiciels de gestion pour exploiter les données cérébrales des employés, tout en prévoyant des exceptions strictes liées à la sécurité et à la santé.",
+    "category": "Intelligence artificielle",
+    "cover": "https://pic.clubic.com/v1/images/2487481/raw",
+    "blocks": [
+      {
+        "type": "heading",
+        "value": "Contexte législatif et objectifs",
+        "url": "",
+        "caption": ""
+      },
+      {
+        "type": "text",
+        "value": "La Commission européenne a présenté, ce mardi, une proposition de directive dans le cadre de la loi sur les emplois de qualité. L’objectif principal est d’interdire aux employeurs l’utilisation d’outils de gestion algorithmique capables d’analyser ou de deviner les données cérébrales des salariés. Cette mesure s’inscrit dans la continuité du AI Act, qui, depuis février 2025, prohibe les systèmes d’IA visant à déduire les émotions au travail, sauf raisons médicales ou de sécurité.",
+        "url": "",
+        "caption": ""
+      },
+      {
+        "type": "heading",
+        "value": "Ne plus exploiter les données cérébrales au travail",
+        "url": "",
+        "caption": ""
+      },
+      {
+        "type": "text",
+        "value": "Dans certaines entreprises, des casques équipés de capteurs permettent de mesurer l’activité cérébrale des employés, puis d’analyser ces signaux à l’aide d’intelligence artificielle. Ces pratiques, déjà observées dans le secteur minier pour prévenir la fatigue, seraient désormais illégales si la directive est adoptée. Les employeurs ne pourraient plus recourir à ces technologies pour prédire le comportement des salariés, ni pour anticiper l’exercice de leurs droits.",
+        "url": "",
+        "caption": ""
+      },
+      {
+        "type": "heading",
+        "value": "Exceptions limitées pour la sécurité",
+        "url": "",
+        "caption": ""
+      },
+      {
+        "type": "text",
+        "value": "La proposition prévoit toutefois des dérogations lorsqu’il s’agit de garantir la sécurité physique. Par exemple, la vérification de la vigilance d’un pilote d’avion ou d’un opérateur d’équipement dangereux serait autorisée. La Commission mentionne également une exception pour la vérification biométrique d’identité, à condition qu’elle serve à protéger la santé, la sécurité ou les locaux et les données de l’entreprise, avec des mesures de protection adéquates.",
+        "url": "",
+        "caption": ""
+      },
+      {
+        "type": "heading",
+        "value": "Renforcement du contrôle humain",
+        "url": "",
+        "caption": ""
+      },
+      {
+        "type": "text",
+        "value": "Selon la Commission, 22 % des travailleurs de l’Union européenne sont soumis à une gestion algorithmique. La nouvelle règle impose qu’un être humain prenne les décisions majeures liées à l’emploi, comme le licenciement, le renouvellement de contrat ou les sanctions disciplinaires. Les salariés pourront demander des explications sur les décisions prises par un algorithme et exiger qu’un humain les revoie. En cas de plaintes répétées, les représentants du personnel pourront même demander l’examen complet du système concerné.",
+        "url": "",
+        "caption": ""
+      },
+      {
+        "type": "heading",
+        "value": "Droit à la déconnexion et santé au travail",
+        "url": "",
+        "caption": ""
+      },
+      {
+        "type": "text",
+        "value": "Le texte introduit également un droit à la déconnexion valable dans toute l’Union, rappelant la législation française de 2016. Ce droit permet aux salariés d’ignorer les appels, messages et courriels professionnels en dehors de leurs horaires. Les nouvelles règles de santé et de sécurité s’étendent au télétravail et aux équipements mobiles, comme les ordinateurs portables et les tablettes, afin d’assurer une protection globale des travailleurs.",
+        "url": "",
+        "caption": ""
+      },
+      {
+        "type": "heading",
+        "value": "Conclusion",
+        "url": "",
+        "caption": ""
+      },
+      {
+        "type": "text",
+        "value": "Si la directive est adoptée, les employeurs européens seront contraints de cesser toute exploitation des données cérébrales via des logiciels de gestion, à l’exception de cas très encadrés de sécurité. Cette initiative renforce le rôle du contrôle humain dans les décisions professionnelles et consolide le droit à la déconnexion, tout en posant un cadre strict pour l’usage des neurotechnologies au travail.",
+        "url": "",
+        "caption": ""
+      },
+      {
+        "type": "text",
+        "url": "",
+        "caption": "",
+        "value": "Sources : Clubic"
+      }
+    ],
+    "archiveAfterMonths": 6,
+    "archivedManually": false,
+    "keepActive": false,
+    "pinned": false
   }
 ]
