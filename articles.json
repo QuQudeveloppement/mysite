@@ -9252,5 +9252,97 @@
     "archivedManually": false,
     "keepActive": false,
     "pinned": false
+  },
+  {
+    "id": "lue-veut-encadrer-le-management-algorithmique-et-proteger-les-salaries",
+    "title": "L’UE veut encadrer le management algorithmique et protéger les salariés",
+    "date": "2026-12-16",
+    "excerpt": "La Commission européenne prépare un texte visant à interdire les décisions d’emploi prises uniquement par l’IA et à instaurer un droit à la déconnexion européen, tout en garantissant transparence et contrôle humain.",
+    "category": "Informatique",
+    "cover": "https://img.frandroid.com/images.frandroid.com/wp-content/uploads/2025/11/union-europeenne-1200x783-1.jpg?resize=1600,900&key=de511a9a",
+    "blocks": [
+      {
+        "type": "heading",
+        "value": "Contexte législatif européen",
+        "url": "",
+        "caption": ""
+      },
+      {
+        "type": "text",
+        "value": "Face à la montée des outils d’intelligence artificielle dans les ressources humaines, la Commission européenne a présenté un projet de règlement. L’objectif affiché est d’assurer une utilisation transparente, équitable et sûre des systèmes automatisés de surveillance et de prise de décision sur le lieu de travail. Ce texte s’inscrit dans une dynamique plus large visant à anticiper les risques liés au management algorithmique.",
+        "url": "",
+        "caption": ""
+      },
+      {
+        "type": "heading",
+        "value": "Interdiction des décisions d’emploi automatisées",
+        "url": "",
+        "caption": ""
+      },
+      {
+        "type": "text",
+        "value": "Le cœur du projet consiste à prohiber les décisions d’embauche, de licenciement, de renouvellement de contrat, de modification de salaire ou de sanction disciplinaire qui seraient prises exclusivement par une IA. Le texte impose toutefois que ces questions fassent l’objet d’un examen humain avant toute décision finale. En pratique, un employé ne pourra pas être licencié directement par une machine, mais un responsable pourra s’appuyer sur les recommandations de l’algorithme, à condition de justifier son choix.",
+        "url": "",
+        "caption": ""
+      },
+      {
+        "type": "heading",
+        "value": "Droits d’information et recours des salariés",
+        "url": "",
+        "caption": ""
+      },
+      {
+        "type": "text",
+        "value": "Le règlement prévoit que les travailleurs puissent demander des explications détaillées sur les décisions soutenues par des systèmes d’IA. Un mécanisme d’appel doit être mis en place pour les salariés qui estiment que leurs droits ont été violés. De plus, le Parlement européen insiste sur la consultation des employés chaque fois que l’IA intervient dans l’évaluation, la rémunération, l’attribution des tâches ou le suivi du temps de travail, afin de prévenir tout impact négatif sur la santé physique ou mentale.",
+        "url": "",
+        "caption": ""
+      },
+      {
+        "type": "heading",
+        "value": "Protection des données sensibles",
+        "url": "",
+        "caption": ""
+      },
+      {
+        "type": "text",
+        "value": "Le texte vise également à interdire le traitement automatisé de données relatives à l’état émotionnel, psychologique ou neurologique des salariés. Les données cérébrales, utilisées pour prédire des comportements, seraient limitées aux seules professions à haut risque. Cette mesure cherche à éviter une surveillance intrusive et à protéger la vie privée des travailleurs.",
+        "url": "",
+        "caption": ""
+      },
+      {
+        "type": "heading",
+        "value": "Droit à la déconnexion à l’échelle européenne",
+        "url": "",
+        "caption": ""
+      },
+      {
+        "type": "text",
+        "value": "En parallèle, le projet introduit un droit à la déconnexion applicable dans tous les États membres, tout en laissant à chaque pays la liberté de définir les modalités concrètes. La France, qui a intégré ce principe dans son Code du travail depuis 2017, se trouve ainsi en avance sur la mise en œuvre de cette protection.",
+        "url": "",
+        "caption": ""
+      },
+      {
+        "type": "heading",
+        "value": "Conclusion",
+        "url": "",
+        "caption": ""
+      },
+      {
+        "type": "text",
+        "value": "Le projet européen représente une première tentative ambitieuse de réguler le management algorithmique. En combinant interdiction des décisions purement automatisées, exigences de transparence, droits d’explication et protection des données sensibles, il cherche à rétablir un équilibre entre innovation technologique et respect des droits des salariés. Si adopté, ce cadre pourrait devenir une référence mondiale pour encadrer l’usage de l’IA dans les ressources humaines.",
+        "url": "",
+        "caption": ""
+      },
+      {
+        "type": "text",
+        "url": "",
+        "caption": "",
+        "value": "Sources : Frandroid"
+      }
+    ],
+    "archiveAfterMonths": 6,
+    "archivedManually": false,
+    "keepActive": false,
+    "pinned": false
   }
 ]
