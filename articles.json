@@ -9344,5 +9344,85 @@
     "archivedManually": false,
     "keepActive": false,
     "pinned": false
+  },
+  {
+    "id": "samsung-55s99h-designe-meilleur-tv-oled-2026-par-les-frandroid-awards",
+    "title": "Samsung 55S99H désigné meilleur TV OLED 2026 par les Frandroid Awards",
+    "date": "2026-12-16",
+    "excerpt": "Le Samsung 55S99H obtient la note parfaite de 10/10 et devient la référence OLED de 2026 grâce à sa dalle QD‑OLED, son traitement antireflet et son design mural. Un examen de ses points forts et limites.",
+    "category": "Informatique",
+    "cover": "https://img.frandroid.com/images.frandroid.com/wp-content/uploads/2026/12/meilleur-tv-oled-frandroid-awards-2026-avec-navimow.png?resize=1600,900&key=9d82d8a8",
+    "blocks": [
+      {
+        "type": "heading",
+        "value": "Introduction",
+        "url": "",
+        "caption": ""
+      },
+      {
+        "type": "text",
+        "value": "Les Frandroid Awards 2026 ont couronné le Samsung 55S99H comme le meilleur téléviseur OLED de l'année. Ce modèle, présenté comme la version la plus ambitieuse de la gamme Samsung, se distingue par des performances d'image exceptionnelles et un design pensé pour le home cinéma.",
+        "url": "",
+        "caption": ""
+      },
+      {
+        "type": "heading",
+        "value": "Une dalle QD‑OLED au rendu spectaculaire",
+        "url": "",
+        "caption": ""
+      },
+      {
+        "type": "text",
+        "value": "Le cœur du 55S99H repose sur une dalle QD‑OLED fournie par Samsung Display. Cette technologie délivre un contraste quasi infini, des couleurs d’une pureté remarquable et une large couverture du volume colorimétrique. En HDR, la luminosité atteint des niveaux très élevés, ce qui rend les scènes très lumineuses aussi nettes que les zones d’ombre, même dans les contenus les plus exigeants.",
+        "url": "",
+        "caption": ""
+      },
+      {
+        "type": "heading",
+        "value": "Traitement antireflet et confort d’utilisation",
+        "url": "",
+        "caption": ""
+      },
+      {
+        "type": "text",
+        "value": "Le traitement antireflet, déjà présent sur les modèles précédents, a été amélioré et figure parmi les meilleurs du marché. Associé à la haute luminosité, il permet une utilisation confortable dans des pièces très éclairées, où d’autres OLED peuvent montrer des traces de reflet. Le téléviseur intègre également quatre entrées HDMI 2.1, un input lag très faible et une interface Tizen fluide, offrant ainsi une expérience optimale pour le jeu vidéo.",
+        "url": "",
+        "caption": ""
+      },
+      {
+        "type": "heading",
+        "value": "Design mural et connectivité étendue",
+        "url": "",
+        "caption": ""
+      },
+      {
+        "type": "text",
+        "value": "Le Samsung 55S99H se caractérise par un cadre métallique qui encadre l’écran, le rendant adapté à une installation murale. En option, le boîtier One Connect sans fil supprime les câbles visibles, augmentant la propreté de l’installation. Parmi les points faibles, l’appareil ne supporte pas Dolby Vision ni les formats DTS, ce qui laisse la place à des concurrents comme LG ou Panasonic pour les formats HDR avancés.",
+        "url": "",
+        "caption": ""
+      },
+      {
+        "type": "heading",
+        "value": "Conclusion",
+        "url": "",
+        "caption": ""
+      },
+      {
+        "type": "text",
+        "value": "En combinant une dalle QD‑OLED de pointe, un traitement antireflet performant, une connectique complète et un design pensé pour le salon, le Samsung 55S99H s’impose comme la référence OLED de 2026 selon les Frandroid Awards. Malgré l’absence de certains formats HDR, il offre une expérience visuelle parmi les meilleures du marché actuel.",
+        "url": "",
+        "caption": ""
+      },
+      {
+        "type": "text",
+        "url": "",
+        "caption": "",
+        "value": "Sources : Frandroid"
+      }
+    ],
+    "archiveAfterMonths": 6,
+    "archivedManually": false,
+    "keepActive": false,
+    "pinned": false
   }
 ]
