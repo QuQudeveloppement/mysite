@@ -9424,5 +9424,85 @@
     "archivedManually": false,
     "keepActive": false,
     "pinned": false
+  },
+  {
+    "id": "quatre-etats-americains-demandent-la-suspension-du-developpement-des-ia-a-haut-risque",
+    "title": "Quatre États américains demandent la suspension du développement des IA à haut risque",
+    "date": "2026-12-17",
+    "excerpt": "Une coalition de procureurs généraux de quatre États a intenté une action en justice contre plusieurs géants de l’IA, réclamant l’arrêt temporaire de leurs modèles les plus dangereux jusqu’à l’instauration de garde‑fous contraignants.",
+    "category": "Intelligence artificielle",
+    "cover": "https://next.ink/wp-content/uploads/2025/11/Gloubiboulgia-1024x496.webp",
+    "blocks": [
+      {
+        "type": "heading",
+        "value": "Contexte de la démarche judiciaire",
+        "url": "",
+        "caption": ""
+      },
+      {
+        "type": "text",
+        "value": "Face aux avertissements récurrents des grandes entreprises d’intelligence artificielle concernant les risques de leurs technologies, quatre États des États‑Unis ont choisi d’agir concrètement. Le Nouveau‑Mexique, le Rhode Island, le Kentucky et le New Hampshire, représentés par deux procureurs généraux démocrates et deux républicains, ont déposé une plainte collective devant les tribunaux. Leur objectif : obtenir une injonction préliminaire nationale qui suspendrait le développement des modèles d’IA jugés à haut risque tant que des mesures de sécurité strictes ne seraient pas mises en place.",
+        "url": "",
+        "caption": ""
+      },
+      {
+        "type": "heading",
+        "value": "Les entreprises visées et les accusations",
+        "url": "",
+        "caption": ""
+      },
+      {
+        "type": "text",
+        "value": "La plainte cible cinq acteurs majeurs du secteur : OpenAI, Meta, Anthropic, Google et SpaceX. Elle inclut également quatre sociétés chinoises – DeepSeek, Alibaba, Moonshot AI et Z.ai – accusées d’exercer une activité « anormalement dangereuse ». Les procureurs soutiennent que ces entreprises « jouent à la roulette russe avec la vie des habitants » et qu’elles ne prennent pas les mesures nécessaires pour protéger les utilisateurs, notamment les enfants de moins de 13 ans, en violation de la loi fédérale sur la protection de la vie privée des mineurs.",
+        "url": "",
+        "caption": ""
+      },
+      {
+        "type": "heading",
+        "value": "Arguments des procureurs généraux",
+        "url": "",
+        "caption": ""
+      },
+      {
+        "type": "text",
+        "value": "Selon les autorités, les risques de dommages catastrophiques liés aux IA à haut risque surpassent largement les bénéfices potentiels pour la société. Elles demandent que le rythme de développement soit contrôlé par le juge, avec l’obligation de respecter des normes de sécurité vérifiées par des organismes indépendants. Cette approche vise à garantir que la sécurité des utilisateurs prime sur les intérêts financiers des entreprises.",
+        "url": "",
+        "caption": ""
+      },
+      {
+        "type": "heading",
+        "value": "Réaction du secteur et enjeux futurs",
+        "url": "",
+        "caption": ""
+      },
+      {
+        "type": "text",
+        "value": "Les dirigeants des géants de l’IA ont régulièrement publié des mises en garde publiques et appelé à des régulations, mais ils restent favorables à l’autorégulation, comme l’a souligné l’ancien président Donald Trump. La plainte des États constitue un premier pas juridique majeur, qui pourrait forcer le secteur à adopter des garde‑fous plus contraignants et à renforcer la protection des données des mineurs. Le résultat de cette action pourrait également influencer les débats législatifs à l’échelle nationale sur la gouvernance de l’intelligence artificielle.",
+        "url": "",
+        "caption": ""
+      },
+      {
+        "type": "heading",
+        "value": "Conclusion",
+        "url": "",
+        "caption": ""
+      },
+      {
+        "type": "text",
+        "value": "En réunissant des procureurs généraux de partis différents autour d’une même cause, les États du Nouveau‑Mexique, du Rhode Island, du Kentucky et du New Hampshire montrent une volonté commune de placer la sécurité publique avant les ambitions technologiques. Leur plainte, qui vise à suspendre temporairement le développement des IA les plus dangereuses, pourrait marquer une étape décisive dans la régulation de l’intelligence artificielle aux États‑Unis, en imposant des standards de sécurité plus rigoureux et en rappelant aux acteurs du secteur leurs responsabilités envers les utilisateurs.",
+        "url": "",
+        "caption": ""
+      },
+      {
+        "type": "text",
+        "url": "",
+        "caption": "",
+        "value": "Sources : Next"
+      }
+    ],
+    "archiveAfterMonths": 6,
+    "archivedManually": false,
+    "keepActive": false,
+    "pinned": false
   }
 ]
