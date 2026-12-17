@@ -9504,5 +9504,85 @@
     "archivedManually": false,
     "keepActive": false,
     "pinned": false
+  },
+  {
+    "id": "iphone-17-switch-oled-et-airtag-2-bons-plans-avant-noel",
+    "title": "iPhone 17, Switch OLED et AirTag 2 : bons plans avant Noël",
+    "date": "2026-12-17",
+    "excerpt": "Joybuy propose des réductions importantes sur trois produits phares : l’iPhone 17 à 899 €, la Switch OLED à 249 € et le lot de quatre AirTag 2 à 69 €. Des offres limitées pour être équipé avant le 25 décembre.",
+    "category": "Smartphones",
+    "cover": "https://img.frandroid.com/images.frandroid.com/wp-content/uploads/2026/12/selec-noel.jpeg?resize=1600,900&key=f0d1b53c",
+    "blocks": [
+      {
+        "type": "heading",
+        "value": "Des offres limitées pour les fêtes",
+        "url": "",
+        "caption": ""
+      },
+      {
+        "type": "text",
+        "value": "Joybuy met en avant trois promotions valables jusqu’au 17 décembre 2026, avec la garantie de livrer les articles avant le jour de Noël. Les stocks sont restreints, ce qui impose de se décider rapidement pour profiter des prix attractifs.",
+        "url": "",
+        "caption": ""
+      },
+      {
+        "type": "heading",
+        "value": "iPhone 17 : performance et écran ProMotion à prix réduit",
+        "url": "",
+        "caption": ""
+      },
+      {
+        "type": "text",
+        "value": "Le nouveau iPhone 17, affiché à 1 119 € chez Apple, est proposé à 899 € chez Joybuy, soit une économie de 220 €. Il intègre un écran OLED de 6,3 pouces capable d’ajuster le taux de rafraîchissement de 1 à 120 Hz, améliorant fluidité et autonomie. La puce A19 gravée en 3 nm assure des performances solides, et le double capteur de 48 MP offre une nette amélioration photographique par rapport à la génération précédente. Malgré l’absence de téléobjectif et quelques limites de gestion thermique, le modèle standard se montre très compétitif.",
+        "url": "",
+        "caption": ""
+      },
+      {
+        "type": "heading",
+        "value": "Nintendo Switch OLED : une console portable à prix cassé",
+        "url": "",
+        "caption": ""
+      },
+      {
+        "type": "text",
+        "value": "La Switch OLED, vendue habituellement à 349 €, est disponible chez Joybuy pour 249 €, soit une remise de 100 €. Elle conserve l’écran OLED aux noirs profonds, une autonomie correcte et un taux de rafraîchissement de 120 Hz. Bien que la Switch 2 soit déjà sortie à un prix plus élevé, la version OLED reste le meilleur rapport qualité‑prix pour le jeu vidéo nomade, surtout grâce à un large catalogue de titres accessibles en occasion ou en promotion.",
+        "url": "",
+        "caption": ""
+      },
+      {
+        "type": "heading",
+        "value": "AirTag 2 : localisation améliorée à petit prix",
+        "url": "",
+        "caption": ""
+      },
+      {
+        "type": "text",
+        "value": "Le pack de quatre AirTag de deuxième génération, habituellement à 119 €, est proposé à 69 € chez Joybuy, économisant 50 €. Ces traceurs bénéficient d’une puce Ultra‑Wideband 2 × plus performante, augmentant la portée de localisation précise de 50 %. Un haut‑parleur renforcé de 50 % permet de retrouver plus facilement les objets même lorsqu’ils sont cachés sous un meuble.",
+        "url": "",
+        "caption": ""
+      },
+      {
+        "type": "heading",
+        "value": "Conclusion",
+        "url": "",
+        "caption": ""
+      },
+      {
+        "type": "text",
+        "value": "Ces trois bons plans offrent des économies substantielles sur des produits phares du moment. Que ce soit pour renouveler son smartphone, s’équiper d’une console portable ou sécuriser ses effets personnels, Joybuy propose des tarifs attractifs à condition de commander rapidement avant la date limite.",
+        "url": "",
+        "caption": ""
+      },
+      {
+        "type": "text",
+        "url": "",
+        "caption": "",
+        "value": "Sources : Frandroid"
+      }
+    ],
+    "archiveAfterMonths": 6,
+    "archivedManually": false,
+    "keepActive": false,
+    "pinned": false
   }
 ]
