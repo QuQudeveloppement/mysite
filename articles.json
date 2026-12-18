@@ -9676,5 +9676,85 @@
     "archivedManually": false,
     "keepActive": false,
     "pinned": false
+  },
+  {
+    "id": "amazon-lance-la-livraison-le-jour-meme-de-produits-frais-en-ile-de-france",
+    "title": "Amazon lance la livraison le jour même de produits frais en Île-de-France",
+    "date": "2026-12-18",
+    "excerpt": "Amazon propose désormais aux clients franciliens éligibles de commander fruits, légumes, viande, poisson, produits laitiers, œufs et surgelés et de les recevoir le jour même, avec livraison gratuite dès 35 € pour les abonnés Prime.",
+    "category": "Internet & réseaux",
+    "cover": "https://pic.clubic.com/v1/images/2488327/raw",
+    "blocks": [
+      {
+        "type": "heading",
+        "value": "Un nouveau service de courses fraîches en ligne",
+        "url": "",
+        "caption": ""
+      },
+      {
+        "type": "text",
+        "value": "Depuis le 1 er décembre, Amazon a remplacé les boutiques Monoprix et Chronodrive fermées sur sa plateforme par une épicerie fraîche. Les produits périssables sont intégrés aux millions d'articles déjà présents sur le site et peuvent être ajoutés au même panier que les biens non alimentaires.",
+        "url": "",
+        "caption": ""
+      },
+      {
+        "type": "heading",
+        "value": "Conditions de livraison et tarifs",
+        "url": "",
+        "caption": ""
+      },
+      {
+        "type": "text",
+        "value": "Le service est limité aux codes postaux éligibles de l'Île-de-France, à l'exception de la Seine-et-Marne. Les clients choisissent un créneau de deux ou quatre heures, compris entre 11 h et 22 h ; une commande passée avant 16 h 30 peut être livrée entre 18 h et 22 h. Pour les abonnés Prime, la livraison est gratuite dès 35 € d'achats, même pour les produits frais. Sans Prime, le coût est de 9,99 € quel que soit le montant du panier.",
+        "url": "",
+        "caption": ""
+      },
+      {
+        "type": "heading",
+        "value": "Gestion de la chaîne du froid",
+        "url": "",
+        "caption": ""
+      },
+      {
+        "type": "text",
+        "value": "Amazon a adapté ses entrepôts à la manipulation de denrées périssables. Les équipes de Villeneuve‑la‑Garenne ont mis en place des zones de stockage à température contrôlée, des contrôles qualité à chaque étape et l'utilisation de sacs isothermes pour le transport. Une garantie de fraîcheur est proposée, les conditions étant précisées avant la première commande.",
+        "url": "",
+        "caption": ""
+      },
+      {
+        "type": "heading",
+        "value": "Enjeux logistiques et perspectives",
+        "url": "",
+        "caption": ""
+      },
+      {
+        "type": "text",
+        "value": "Regrouper produits frais, surgelés et articles classiques implique la synchronisation des stocks, la prise en compte des dates de péremption et l'optimisation des tournées de livraison. Amazon ne détaille pas les technologies utilisées, mais le service s’appuie sur l’expérience américaine, où plus de 3 000 villes bénéficient déjà de la même offre. En France, d’autres grandes villes devraient être ajoutées en 2027.",
+        "url": "",
+        "caption": ""
+      },
+      {
+        "type": "heading",
+        "value": "Conclusion",
+        "url": "",
+        "caption": ""
+      },
+      {
+        "type": "text",
+        "value": "Ce lancement marque une étape importante dans la stratégie alimentaire d'Amazon en France, en offrant aux consommateurs franciliens la possibilité de faire leurs courses fraîches en ligne et de les recevoir le jour même. Le modèle combine praticité, rapidité et promesse de qualité, tout en posant de nouveaux défis logistiques liés à la conservation des produits périssables.",
+        "url": "",
+        "caption": ""
+      },
+      {
+        "type": "text",
+        "url": "",
+        "caption": "",
+        "value": "Sources : Clubic, LeMondeInformatique"
+      }
+    ],
+    "archiveAfterMonths": 6,
+    "archivedManually": false,
+    "keepActive": false,
+    "pinned": false
   }
 ]
