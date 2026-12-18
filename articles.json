@@ -9584,5 +9584,97 @@
     "archivedManually": false,
     "keepActive": false,
     "pinned": false
+  },
+  {
+    "id": "quand-une-mise-a-jour-bloque-windows-11-comment-reinstaller-sans-perdre-ses-donnees",
+    "title": "Quand une mise à jour bloque Windows 11 : comment réinstaller sans perdre ses données",
+    "date": "2026-12-18",
+    "excerpt": "Une mise à jour de décembre 2023 peut bloquer l’installation de Windows 11 à 99 %. L’article explique comment utiliser la fonction de réinstallation intégrée pour restaurer le système sans toucher aux applications, fichiers et paramètres.",
+    "category": "Informatique",
+    "cover": "https://next.ink/wp-content/uploads/2026/12/Sans-titre-2-1024x745.webp",
+    "blocks": [
+      {
+        "type": "heading",
+        "value": "Introduction",
+        "url": "",
+        "caption": ""
+      },
+      {
+        "type": "text",
+        "value": "Le Patch Tuesday du 8 décembre a rencontré un problème rare mais gênant : l’installation de la mise à jour échoue sur certains appareils sous Windows 11, laissant le pourcentage de progression bloqué à 99 % et affichant l’erreur 0x800f081f. Microsoft a reconnu le dysfonctionnement le 11 décembre et propose une solution de réinstallation légère qui préserve les données de l’utilisateur.",
+        "url": "",
+        "caption": ""
+      },
+      {
+        "type": "heading",
+        "value": "Symptômes et causes du blocage",
+        "url": "",
+        "caption": ""
+      },
+      {
+        "type": "text",
+        "value": "Les utilisateurs concernés voient le processus de mise à jour s’arrêter juste avant la fin, sans possibilité de redémarrer le PC pour relancer l’opération. Un simple redémarrage ne débloque pas la situation. Le code d’erreur 0x800f081f indique généralement un problème de composant système manquant ou corrompu, ce qui empêche le correctif de s’appliquer correctement.",
+        "url": "",
+        "caption": ""
+      },
+      {
+        "type": "heading",
+        "value": "Première tentative : l’outil de réparation de Windows Update",
+        "url": "",
+        "caption": ""
+      },
+      {
+        "type": "text",
+        "value": "Microsoft recommande d’abord d’utiliser l’utilitaire de résolution des problèmes intégré. On le trouve dans : Paramètres → Système → Résolution des problèmes → Autres utilitaires de résolution des problèmes. Il suffit de sélectionner « Windows Update » puis de cliquer sur « Exécuter ». Cette action tente automatiquement de réparer les fichiers défectueux et de relancer la mise à jour.",
+        "url": "",
+        "caption": ""
+      },
+      {
+        "type": "heading",
+        "value": "Solution avancée : réinstaller Windows via la récupération",
+        "url": "",
+        "caption": ""
+      },
+      {
+        "type": "text",
+        "value": "Si la réparation automatique ne résout rien, il faut passer à la réinstallation via Windows Update. Cette option ne constitue pas une réinstallation complète du système ; elle réinstalle la version actuelle de Windows tout en conservant les applications, les fichiers personnels et les paramètres. La procédure est la suivante :\n• Ouvrir le menu Démarrer, puis Paramètres.\n• Aller dans Système → Récupération.\n• Sous la section « Résoudre les problèmes avec Windows Update », choisir « Réinstaller maintenant ».\nLe processus télécharge les composants nécessaires, les réinstalle et restaure la base du système. La durée dépend de la vitesse de connexion internet et des performances matérielles du PC.",
+        "url": "",
+        "caption": ""
+      },
+      {
+        "type": "heading",
+        "value": "Perspectives et précautions",
+        "url": "",
+        "caption": ""
+      },
+      {
+        "type": "text",
+        "value": "Microsoft a indiqué qu’une future mise à jour corrigerait le problème, sans préciser de date. En attendant, les utilisateurs doivent être conscients de l’existence de ces outils de récupération, souvent méconnus. Il est recommandé de sauvegarder régulièrement ses données, même si la réinstallation ne les efface pas, afin de prévenir toute perte imprévue.",
+        "url": "",
+        "caption": ""
+      },
+      {
+        "type": "heading",
+        "value": "Conclusion",
+        "url": "",
+        "caption": ""
+      },
+      {
+        "type": "text",
+        "value": "Un bug de mise à jour peut rendre Windows 11 inutilisable pour un petit nombre d’utilisateurs, mais la solution de réinstallation légère proposée par Microsoft permet de restaurer le système sans toucher aux applications, fichiers et paramètres. En suivant les étapes de réparation puis, si nécessaire, de réinstallation via les paramètres de récupération, il est possible de contourner le blocage jusqu’à ce qu’une mise à jour corrective soit disponible.",
+        "url": "",
+        "caption": ""
+      },
+      {
+        "type": "text",
+        "url": "",
+        "caption": "",
+        "value": "Sources : Next"
+      }
+    ],
+    "archiveAfterMonths": 6,
+    "archivedManually": false,
+    "keepActive": false,
+    "pinned": false
   }
 ]
