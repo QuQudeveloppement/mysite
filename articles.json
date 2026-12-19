@@ -9848,5 +9848,85 @@
     "archivedManually": false,
     "keepActive": false,
     "pinned": false
+  },
+  {
+    "id": "amazon-propose-le-vivobook-s16-d-asus-a-250-de-remise-un-portable-oled-sous-snapdragon-x2",
+    "title": "Amazon propose le Vivobook S16 d'Asus à 250 € de remise, un portable OLED sous Snapdragon X2 Elite",
+    "date": "2026-12-19",
+    "excerpt": "Le Asus Vivobook S16, PC Windows ARM doté d'un écran OLED 16 pouces et d'un processeur Snapdragon X2 Elite, voit son prix baisser à 1 249,99 € sur Amazon jusqu'au 20 décembre 2026, rendant son rapport qualité‑prix plus attractif.",
+    "category": "Ordinateurs",
+    "cover": "https://img.frandroid.com/images.frandroid.com/wp-content/uploads/2026/12/asus-vivobook-s16.jpg?resize=1600,900&key=6b1ad255",
+    "blocks": [
+      {
+        "type": "heading",
+        "value": "Un prix revu à la baisse pour un portable haut de gamme",
+        "url": "",
+        "caption": ""
+      },
+      {
+        "type": "text",
+        "value": "Le Vivobook S16, positionné entre les modèles Vivobook classiques et les Zenbook premium, était initialement vendu 1 499,99 €. Amazon le propose désormais à 1 249,99 € jusqu'au 20 décembre 2026, soit une remise de 250 €, ce qui améliore sensiblement son attractivité commerciale.",
+        "url": "",
+        "caption": ""
+      },
+      {
+        "type": "heading",
+        "value": "Écran OLED de 16 pouces et ergonomie",
+        "url": "",
+        "caption": ""
+      },
+      {
+        "type": "text",
+        "value": "L’appareil arbore une dalle OLED de 16 pouces au format 16 :10, affichant une résolution de 1920 × 1200 px. Le contraste est élevé grâce aux noirs profonds, et la couverture colorimétrique atteint 95 % du DCI‑P3. La luminosité annoncée est de 300 nits, ce qui limite toutefois la lisibilité en extérieur très lumineux. Le châssis mesure 1,59 cm d’épaisseur et pèse 1,67 kg, un compromis raisonnable pour un écran de cette taille. Le clavier rétroéclairé, la webcam 1080 p avec obturateur physique et la caméra infrarouge pour Windows Hello complètent le dispositif, idéal pour le télétravail.",
+        "url": "",
+        "caption": ""
+      },
+      {
+        "type": "heading",
+        "value": "Processeur Snapdragon X2 Elite et performances ARM",
+        "url": "",
+        "caption": ""
+      },
+      {
+        "type": "text",
+        "value": "Sous le capot, le Vivobook S16 intègre le Snapdragon X2 Elite, un SoC à 18 cœurs dont un cœur peut atteindre 4,7 GHz (les autres fonctionnent à 4 GHz). Il combine le GPU Adreno, un NPU Hexagon de 80 TOPS pour l’IA locale, 16 Go de RAM et un SSD NVMe PCIe 4.0 de 1 To. Cette configuration assure une fluidité suffisante pour la bureautique, le multitâche et la retouche photo légère. La limitation principale provient de l’architecture ARM : certaines applications Windows nécessitent l’émulation, ce qui peut entraîner des incompatibilités, notamment avec des logiciels très spécifiques ou des jeux anti‑triche.",
+        "url": "",
+        "caption": ""
+      },
+      {
+        "type": "heading",
+        "value": "Connectivité, autonomie et garanties",
+        "url": "",
+        "caption": ""
+      },
+      {
+        "type": "text",
+        "value": "Le Vivobook S16 propose une connectique généreuse : deux ports USB‑A (Gen 1 et Gen 2), deux ports USB‑4 Type‑C, un HDMI 2.1 et une prise jack 3,5 mm. Le Wi‑Fi 7 et le Bluetooth 5.4 assurent des liaisons sans fil modernes. La batterie de 70 Wh promet une bonne autonomie ; la version précédente affichait près de 20 heures en test, bien que les mesures exactes ne soient pas disponibles. Asus offre une garantie constructeur de trois ans, dont deux ans pour la batterie.",
+        "url": "",
+        "caption": ""
+      },
+      {
+        "type": "heading",
+        "value": "Conclusion",
+        "url": "",
+        "caption": ""
+      },
+      {
+        "type": "text",
+        "value": "En combinant un écran OLED de qualité, un processeur Snapdragon X2 Elite performant et une connectique riche, le Asus Vivobook S16 se présente comme une option solide dans la catégorie des ultraportables ARM. La remise de 250 € sur Amazon rend ce modèle plus accessible, même si la luminosité de l’écran et la dépendance à l’émulation restent des points à considérer selon les usages.",
+        "url": "",
+        "caption": ""
+      },
+      {
+        "type": "text",
+        "url": "",
+        "caption": "",
+        "value": "Sources : Frandroid"
+      }
+    ],
+    "archiveAfterMonths": 6,
+    "archivedManually": false,
+    "keepActive": false,
+    "pinned": false
   }
 ]
