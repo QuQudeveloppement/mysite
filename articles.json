@@ -9756,5 +9756,97 @@
     "archivedManually": false,
     "keepActive": false,
     "pinned": false
+  },
+  {
+    "id": "origami-studio-devient-open-source-un-outil-de-prototypage-macos-uniquement",
+    "title": "Origami Studio devient open source : un outil de prototypage macOS uniquement",
+    "date": "2026-12-19",
+    "excerpt": "Meta publie le code d'Origami Studio sous licence Apache 2.0, mais la compilation reste limitée à macOS Apple silicon avec Xcode. Aucun port Linux ou Windows n'est fourni pour l’instant.",
+    "category": "Logiciels",
+    "cover": "https://korben.info/origami-studio-open-source/origami-studio-open-source-1_hu_5569adec6e65bc0b.jpg",
+    "blocks": [
+      {
+        "type": "heading",
+        "value": "Introduction",
+        "url": "",
+        "caption": ""
+      },
+      {
+        "type": "text",
+        "value": "Meta a récemment rendu le code source d’Origami Studio disponible sous licence Apache 2.0. Ce logiciel, destiné à créer des prototypes d’interfaces interactives grâce à un éditeur de patchs et à des animations en temps réel, reste toutefois limité à l’écosystème macOS.",
+        "url": "",
+        "caption": ""
+      },
+      {
+        "type": "heading",
+        "value": "Ce que contient le dépôt open source",
+        "url": "",
+        "caption": ""
+      },
+      {
+        "type": "text",
+        "value": "Le dépôt publié comprend l’éditeur macOS, un moteur écrit en C++, ainsi qu’Origami Viewer, l’application iOS qui permet de visualiser les prototypes directement sur iPhone ou iPad via USB. L’ensemble s’appuie sur les frameworks propriétaires d’Apple : AppKit pour l’interface et Core Animation pour le rendu des animations.",
+        "url": "",
+        "caption": ""
+      },
+      {
+        "type": "heading",
+        "value": "Conditions de compilation sur macOS",
+        "url": "",
+        "caption": ""
+      },
+      {
+        "type": "text",
+        "value": "Pour compiler le projet, il faut un Mac équipé d’un processeur Apple silicon et la version la plus récente de Xcode. Un script `./build.sh --build` télécharge automatiquement près d’un gigaoctet de dépendances dans le répertoire du dépôt, sans recourir à Homebrew ou à d’autres installations système. La première compilation dure environ quinze minutes sur un Mac M1 ou M2.",
+        "url": "",
+        "caption": ""
+      },
+      {
+        "type": "heading",
+        "value": "Absence de support Linux et Windows",
+        "url": "",
+        "caption": ""
+      },
+      {
+        "type": "text",
+        "value": "Le dépôt ne propose aucune procédure de compilation pour les systèmes Linux ou Windows. Bien que le moteur C++ soit théoriquement multiplateforme, l’éditeur dépend fortement d’AppKit et de Core Animation, deux bibliothèques exclusives à macOS. Un portage nécessiterait donc de remplacer ces composants par des alternatives compatibles, ce qui représente un défi technique non négligeable.",
+        "url": "",
+        "caption": ""
+      },
+      {
+        "type": "heading",
+        "value": "Perspectives et communauté",
+        "url": "",
+        "caption": ""
+      },
+      {
+        "type": "text",
+        "value": "Meta n’a pas encore indiqué ses projets futurs pour Origami Studio. L’ouverture du code pourrait toutefois encourager la communauté à créer des forks ou des adaptations, notamment pour d’autres plateformes. Le logiciel reste téléchargeable gratuitement depuis le site officiel, mais son utilisation reste confinée à l’environnement Apple tant que des solutions de compilation alternatives n’apparaissent pas.",
+        "url": "",
+        "caption": ""
+      },
+      {
+        "type": "heading",
+        "value": "Conclusion",
+        "url": "",
+        "caption": ""
+      },
+      {
+        "type": "text",
+        "value": "Origami Studio est désormais open source, offrant aux développeurs et designers un accès complet à son code. Cependant, la dépendance aux technologies propres à Apple limite son déploiement aux seuls Mac Apple silicon. Sans procédure de compilation pour Linux ou Windows, l’outil reste cantonné à l’écosystème macOS, en attendant que la communauté ou Meta ne propose des solutions de portage.",
+        "url": "",
+        "caption": ""
+      },
+      {
+        "type": "text",
+        "url": "",
+        "caption": "",
+        "value": "Sources : Korben"
+      }
+    ],
+    "archiveAfterMonths": 6,
+    "archivedManually": false,
+    "keepActive": false,
+    "pinned": false
   }
 ]
