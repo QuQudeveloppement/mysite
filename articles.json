@@ -10008,5 +10008,85 @@
     "archivedManually": false,
     "keepActive": false,
     "pinned": false
+  },
+  {
+    "id": "pack-de-3-ampoules-philips-hue-essential-a-moins-de-35-une-solution-simple-pour-eclairer-n",
+    "title": "Pack de 3 ampoules Philips Hue Essential à moins de 35 € : une solution simple pour éclairer Noël",
+    "date": "2026-12-20",
+    "excerpt": "Le pack de trois Philips Hue Essential, proposé à 34,99 € chez Boulanger, offre une installation ultra‑simple, 16 M de couleurs et une connectivité Bluetooth ou Zigbee, idéal pour créer une ambiance chaleureuse pendant les fêtes.",
+    "category": "Domotique",
+    "cover": "https://img.frandroid.com/images.frandroid.com/wp-content/uploads/2026/08/pack-philips-hue-essential.jpg?resize=1600,900&key=5892930d",
+    "blocks": [
+      {
+        "type": "heading",
+        "value": "Introduction",
+        "url": "",
+        "caption": ""
+      },
+      {
+        "type": "text",
+        "value": "Les ampoules Philips Hue Essential se positionnent comme une entrée abordable dans l’univers de l’éclairage connecté. En promotion chez Boulanger, le trio est vendu à 34,99 €, soit une réduction de 15 € sur le prix habituel de 49,99 €. Cette offre constitue un cadeau pratique à glisser sous le sapin tout en modernisant le décor de votre maison.",
+        "url": "",
+        "caption": ""
+      },
+      {
+        "type": "heading",
+        "value": "Installation et prix",
+        "url": "",
+        "caption": ""
+      },
+      {
+        "type": "text",
+        "value": "Le principal atout de ces ampoules réside dans leur mise en place quasi instantanée. Elles remplacent les lampes classiques grâce à un culot E27 au format A60, très répandu dans les foyers. Il suffit de les visser, de les associer via l’application Hue ou le Bluetooth, et le tour est joué. Le pack de trois unités permet d’équiper plusieurs luminaires d’un seul coup, ce qui simplifie la configuration initiale. Leur durée de vie annoncée de 25 000 heures évite les remplacements fréquents, même si la classe énergétique F les rend moins sobres que d’autres LED.",
+        "url": "",
+        "caption": ""
+      },
+      {
+        "type": "heading",
+        "value": "Fonctionnalités lumineuses",
+        "url": "",
+        "caption": ""
+      },
+      {
+        "type": "text",
+        "value": "Chaque ampoule Hue Essential délivre 806 lumens, suffisants pour un usage quotidien dans des pièces de taille moyenne. Elles offrent jusqu’à 16 millions de couleurs et une température de blanc réglable entre 2 200 K et 6 500 K, permettant de passer d’une lumière chaude et tamisée à un éclairage plus froid pour le travail. L’intensité est ajustable jusqu’à environ 2 % du maximum, offrant une grande flexibilité pour créer des ambiances, que ce soit pour un film, une soirée jeux ou un dîner de Noël.",
+        "url": "",
+        "caption": ""
+      },
+      {
+        "type": "heading",
+        "value": "Connectivité et écosystème",
+        "url": "",
+        "caption": ""
+      },
+      {
+        "type": "text",
+        "value": "Ces ampoules fonctionnent sans pont dédié grâce au Bluetooth intégré, ce qui suffit pour un contrôle de proximité via smartphone. Elles supportent également le protocole Zigbee, ouvrant la voie à une intégration plus poussée avec le Hue Bridge. Ce pont permet de piloter les lumières à distance, de créer des automatisations et d’étendre le contrôle à d’autres appareils compatibles. La compatibilité HomeKit est annoncée, bien que certaines commandes vocales nécessitent un hub ou un équipement supplémentaire. Ainsi, les Hue Essential s’intègrent aisément aux assistants vocaux Alexa et Google Assistant.",
+        "url": "",
+        "caption": ""
+      },
+      {
+        "type": "heading",
+        "value": "Conclusion",
+        "url": "",
+        "caption": ""
+      },
+      {
+        "type": "text",
+        "value": "Le pack de trois Philips Hue Essential à moins de 35 € représente une option économique pour qui veut débuter avec l’éclairage connecté. Malgré une puissance lumineuse limitée pour les grands espaces et une classe énergétique modeste, ces ampoules offrent une large palette de couleurs, une installation sans effort et une compatibilité avec les principaux écosystèmes domotiques. Elles constituent donc un bon point de départ pour personnaliser l’ambiance de votre intérieur pendant les fêtes et au-delà.",
+        "url": "",
+        "caption": ""
+      },
+      {
+        "type": "text",
+        "url": "",
+        "caption": "",
+        "value": "Sources : Frandroid"
+      }
+    ],
+    "archiveAfterMonths": 6,
+    "archivedManually": false,
+    "keepActive": false,
+    "pinned": false
   }
 ]
