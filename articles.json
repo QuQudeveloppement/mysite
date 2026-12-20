@@ -9928,5 +9928,85 @@
     "archivedManually": false,
     "keepActive": false,
     "pinned": false
+  },
+  {
+    "id": "cyberattaque-sur-la-carte-de-fidelite-d-e-leclerc-donnees-personnelles-exposees",
+    "title": "Cyberattaque sur la carte de fidélité d'E.Leclerc : données personnelles exposées",
+    "date": "2026-12-20",
+    "excerpt": "E.Leclerc a confirmé une intrusion dans la base de sa carte de fidélité, révélant noms, adresses, téléphones et dates de naissance de ses clients. L'enseigne a réagi, bloqué l'accès et averti les usagers des bonnes pratiques.",
+    "category": "Cybersécurité",
+    "cover": "https://pic.clubic.com/v1/images/2488387/raw",
+    "blocks": [
+      {
+        "type": "heading",
+        "value": "Une intrusion détectée dans la base de la carte de fidélité",
+        "url": "",
+        "caption": ""
+      },
+      {
+        "type": "text",
+        "value": "L'enseigne a découvert, à la suite d'un e‑mail envoyé aux titulaires, qu'un acteur non autorisé avait accédé à la base contenant les informations d'identification des clients. Les données compromises comprennent le nom, le prénom, la date de naissance, l'adresse postale, le numéro de téléphone, l'adresse e‑mail et le numéro de la carte de fidélité. Les informations bancaires, le code secret de la carte et le mot de passe du compte n’ont pas été touchés.",
+        "url": "",
+        "caption": ""
+      },
+      {
+        "type": "heading",
+        "value": "Réaction immédiate d'E.Leclerc et démarches légales",
+        "url": "",
+        "caption": ""
+      },
+      {
+        "type": "text",
+        "value": "Après la découverte, l’entreprise a immédiatement bloqué les accès et déclaré l’incident comme maîtrisé. Elle a informé la Commission nationale de l’informatique et des libertés (CNIL) conformément au RGPD, qui impose une notification dans les 72 heures suivant la découverte d’une violation. Aucun chiffre exact n’a été communiqué sur le nombre de clients affectés, ni sur la méthode d’intrusion.",
+        "url": "",
+        "caption": ""
+      },
+      {
+        "type": "heading",
+        "value": "Risques d’usurpation d’identité et bonnes pratiques à adopter",
+        "url": "",
+        "caption": ""
+      },
+      {
+        "type": "text",
+        "value": "Les fraudeurs pourraient exploiter les données pour se faire passer pour les victimes, que ce soit auprès de la banque, du service client d’E.Leclerc ou d’autres interlocuteurs. L’enseigne recommande de ne jamais communiquer le code de la carte, les mots de passe ou les codes reçus par SMS, quel que soit le demandeur. En cas de doute, il faut raccrocher, rappeler le numéro officiel du service client (09 69 32 42 52) et vérifier les informations via le site ou l’application officielle.\n\nIl est également conseillé de signaler les SMS suspects au 33700 et, si une arnaque a eu lieu, de se tourner vers Cybermalveillance.gouv.fr pour obtenir les démarches à suivre.",
+        "url": "",
+        "caption": ""
+      },
+      {
+        "type": "heading",
+        "value": "Contexte et précédents liés aux prestataires d'E.Leclerc",
+        "url": "",
+        "caption": ""
+      },
+      {
+        "type": "text",
+        "value": "Fin août, l’entreprise avait déjà alerté ses clients à la suite d’une fuite chez LCommerce, le prestataire du service client Allo E.Leclerc. Aucun lien n’a été établi entre cet incident et la récente intrusion dans la base de la carte de fidélité, mais il souligne la vigilance nécessaire face aux partenaires externes qui manipulent des données sensibles.",
+        "url": "",
+        "caption": ""
+      },
+      {
+        "type": "heading",
+        "value": "Conclusion",
+        "url": "",
+        "caption": ""
+      },
+      {
+        "type": "text",
+        "value": "L’incident montre que même les grands distributeurs peuvent être ciblés par des cybercriminels. En limitant l’accès aux informations critiques, en réagissant rapidement et en informant les usagers des comportements à adopter, E.Leclerc tente de contenir les conséquences. Les clients restent invités à rester vigilants, à vérifier l’authenticité des communications et à signaler toute activité suspecte afin de réduire les risques d’usurpation d’identité.",
+        "url": "",
+        "caption": ""
+      },
+      {
+        "type": "text",
+        "url": "",
+        "caption": "",
+        "value": "Sources : Clubic"
+      }
+    ],
+    "archiveAfterMonths": 6,
+    "archivedManually": false,
+    "keepActive": false,
+    "pinned": false
   }
 ]
