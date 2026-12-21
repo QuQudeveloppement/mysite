@@ -10180,5 +10180,85 @@
     "archivedManually": false,
     "keepActive": false,
     "pinned": false
+  },
+  {
+    "id": "fuite-massive-de-donnees-de-la-commission-de-la-carte-de-presse-risques-de-doxing-et-d-usu",
+    "title": "Fuite massive de données de la Commission de la carte de presse : risques de doxing et d'usurpation d'identité pour les journalistes",
+    "date": "2026-12-21",
+    "excerpt": "Une fuite de plus de 150 000 enregistrements provenant de la Commission de la carte de presse a exposé adresses, photos, pseudonymes et numéros de carte de presse de dizaines de milliers de journalistes, ouvrant la porte à du doxing et à des usurpations d'identité.",
+    "category": "Cybersécurité",
+    "cover": "https://pic.clubic.com/v1/images/2488867/raw",
+    "blocks": [
+      {
+        "type": "heading",
+        "value": "Une fuite de données sans précédent",
+        "url": "",
+        "caption": ""
+      },
+      {
+        "type": "text",
+        "value": "Le 21 décembre, un compte nommé Hanot1 a annoncé sur un forum de cybercriminels avoir extrait plus de 156 000 lignes du système de la Commission de la carte d’identité des journalistes professionnels (CCIJP). Le fichier, d’une taille de 6,01 Go, contiendrait 87 378 adresses e‑mail, 103 461 photos et 138 769 numéros de carte de presse différents, couvrant des journalistes actifs depuis 1945.",
+        "url": "",
+        "caption": ""
+      },
+      {
+        "type": "heading",
+        "value": "Contenu détaillé du fichier compromis",
+        "url": "",
+        "caption": ""
+      },
+      {
+        "type": "text",
+        "value": "L’analyse réalisée par le site FrenchBreaches a confirmé la présence de nombreuses informations sensibles : dates de naissance (plus de 144 000 fiches), adresses postales (près de 80 % des enregistrements), numéros de téléphone (113 618), ainsi que des pseudonymes dans 11 457 dossiers. Certaines fiches comportaient même des données liées à des titres de séjour ou à des diplômes. Les photos étaient stockées en base64, ce qui les rend directement exploitables même si la CCIJP les retire de ses serveurs.",
+        "url": "",
+        "caption": ""
+      },
+      {
+        "type": "heading",
+        "value": "Conséquences potentielles pour les journalistes",
+        "url": "",
+        "caption": ""
+      },
+      {
+        "type": "text",
+        "value": "Au-delà du spam habituel, la combinaison d’un vrai nom, d’une adresse et d’une photo derrière un pseudonyme facilite le doxing : la diffusion publique d’informations personnelles pour harceler ou menacer. Les journalistes qui utilisent un nom d’emprunt pour protéger leur identité, notamment lorsqu’ils enquêtent sur le crime organisé ou des mouvements extrémistes, sont particulièrement exposés. De plus, les informations contenues dans le fichier permettent d’usurper l’identité d’un journaliste ; un nom, une date de naissance et un numéro de carte suffisent pour obtenir des accréditations lors de salons ou pour se faire passer pour un professionnel auprès d’une source.",
+        "url": "",
+        "caption": ""
+      },
+      {
+        "type": "heading",
+        "value": "Réactions des autorités et mesures d’atténuation",
+        "url": "",
+        "caption": ""
+      },
+      {
+        "type": "text",
+        "value": "Le parquet de Paris a ouvert une enquête pour « atteinte à un système de traitement automatisé de données », confiée à la brigade de lutte contre la cybercriminalité. La CCIJP a mis son site en maintenance en pleine campagne de renouvellement des cartes 2027 et a indiqué être en lien avec les équipes techniques du site. Les journalistes concernés sont invités à rester vigilants face aux e‑mails ou SMS faisant référence à leurs dossiers de carte 2027, qui pourraient être des tentatives d’hameçonnage. La CNIL rappelle les bons réflexes : ne pas ouvrir les pièces jointes inattendues, ne pas cliquer sur les liens contenus dans des messages suspects et signaler toute tentative d’usurpation aux forces de l’ordre.",
+        "url": "",
+        "caption": ""
+      },
+      {
+        "type": "heading",
+        "value": "Conclusion",
+        "url": "",
+        "caption": ""
+      },
+      {
+        "type": "text",
+        "value": "Cette fuite montre à quel point les bases de données professionnelles peuvent devenir des armes de pression lorsqu’elles sont compromises. Les journalistes, déjà exposés par la nature de leur métier, doivent désormais renforcer leurs pratiques de sécurité et rester attentifs aux tentatives de doxing. Les autorités poursuivent leurs investigations, mais la diffusion du fichier sur un forum de cybercriminels laisse présager que les données resteront accessibles et potentiellement exploitées tant que des mesures de suppression ou de sécurisation ne seront pas mises en place.",
+        "url": "",
+        "caption": ""
+      },
+      {
+        "type": "text",
+        "url": "",
+        "caption": "",
+        "value": "Sources : Clubic, Next, Korben"
+      }
+    ],
+    "archiveAfterMonths": 6,
+    "archivedManually": false,
+    "keepActive": false,
+    "pinned": false
   }
 ]
