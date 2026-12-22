@@ -10352,5 +10352,97 @@
     "archivedManually": false,
     "keepActive": false,
     "pinned": false
+  },
+  {
+    "id": "phishing-dhl-sur-smartphone-471-sites-frauduleux-en-25-jours-pour-voler-des-cartes-bancair",
+    "title": "Phishing DHL sur smartphone : 471 sites frauduleux en 25 jours pour voler des cartes bancaires",
+    "date": "2026-12-22",
+    "excerpt": "Des escrocs exploitent des SMS prétendant provenir de DHL pour piéger les utilisateurs de smartphones. En moins d’un mois, ils ont mis en ligne 471 adresses frauduleuses, détournant les données de paiement et le code de validation bancaire.",
+    "category": "Cybersécurité",
+    "cover": "https://pic.clubic.com/v1/images/2489068/raw",
+    "blocks": [
+      {
+        "type": "heading",
+        "value": "Une campagne de phishing ciblant les livraisons DHL",
+        "url": "",
+        "caption": ""
+      },
+      {
+        "type": "text",
+        "value": "En Europe, des fraudeurs envoient des SMS qui imitent les notifications de DHL, indiquant qu’un colis n’a pas pu être livré et demandant à la victime de corriger son adresse. Le message incite à cliquer sur un lien qui ne fonctionne que sur smartphone, où il ouvre une copie du site du transporteur.",
+        "url": "",
+        "caption": ""
+      },
+      {
+        "type": "heading",
+        "value": "Un mécanisme de contournement des filtres",
+        "url": "",
+        "caption": ""
+      },
+      {
+        "type": "text",
+        "value": "Le lien conduit d’abord à une page de vérification « Je ne suis pas un robot », ce qui empêche les outils automatisés de bloquer l’URL. Une fois la case cochée, la fausse page DHL s’affiche et invite l’utilisateur à saisir ses coordonnées bancaires pour payer une nouvelle livraison.",
+        "url": "",
+        "caption": ""
+      },
+      {
+        "type": "heading",
+        "value": "Exploitation du code de validation bancaire",
+        "url": "",
+        "caption": ""
+      },
+      {
+        "type": "text",
+        "value": "Après la saisie du numéro de carte, les escrocs interceptent les informations et attendent que la banque envoie le code de validation à usage limité. Ils demandent à la victime de le communiquer, voire le code PIN ou une validation via l’application bancaire, afin de finaliser le vol. Dans certains cas, ils simulent un refus de paiement pour obtenir une seconde carte.",
+        "url": "",
+        "caption": ""
+      },
+      {
+        "type": "heading",
+        "value": "Une infrastructure dynamique et difficile à bloquer",
+        "url": "",
+        "caption": ""
+      },
+      {
+        "type": "text",
+        "value": "Selon la société de sécurité mobile Zimperium, le kit de phishing nommé Kylin, déjà repéré en Bulgarie et en Suède, alimente cette campagne. Entre le 23 novembre et le 17 décembre, 471 adresses différentes ont été identifiées sur un même serveur. Dès que les sites sont fermés, les fraudeurs basculent vers de nouvelles adresses, souvent en .bond, rendant les listes de blocage rapidement obsolètes.",
+        "url": "",
+        "caption": ""
+      },
+      {
+        "type": "heading",
+        "value": "Recommandations pour se protéger",
+        "url": "",
+        "caption": ""
+      },
+      {
+        "type": "text",
+        "value": "• Vérifier systématiquement l’URL : les vrais liens DHL se terminent par dhl.com ou un sous‑domaine du groupe.\n• Ne jamais effectuer de paiement par SMS ; les transporteurs ne demandent jamais de frais de livraison de cette façon.\n• Sur iPhone, ignorer les réponses « Y » ou « D » qui activent les liens d’expéditeurs inconnus.\n• En cas de doute, contacter directement le transporteur via le suivi officiel et signaler le SMS au 33700.\n• Si les coordonnées bancaires ont été communiquées, faire opposition immédiatement et déclarer la fraude auprès de sa banque.",
+        "url": "",
+        "caption": ""
+      },
+      {
+        "type": "heading",
+        "value": "Conclusion",
+        "url": "",
+        "caption": ""
+      },
+      {
+        "type": "text",
+        "value": "Le phishing DHL montre comment les cybercriminels adaptent leurs techniques aux appareils mobiles, contournant les filtres classiques et exploitant la confiance des utilisateurs envers les services de livraison. La vigilance reste le meilleur rempart : contrôler l’adresse du site, refuser tout paiement par SMS et signaler rapidement les tentatives suspectes.",
+        "url": "",
+        "caption": ""
+      },
+      {
+        "type": "text",
+        "url": "",
+        "caption": "",
+        "value": "Sources : Clubic"
+      }
+    ],
+    "archiveAfterMonths": 6,
+    "archivedManually": false,
+    "keepActive": false,
+    "pinned": false
   }
 ]
