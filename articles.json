@@ -10260,5 +10260,97 @@
     "archivedManually": false,
     "keepActive": false,
     "pinned": false
+  },
+  {
+    "id": "spacex-recupere-le-premier-etage-de-starship-vers-la-premiere-fusee-entierement-reutilisab",
+    "title": "SpaceX récupère le premier étage de Starship : vers la première fusée entièrement réutilisable",
+    "date": "2026-12-22",
+    "excerpt": "SpaceX a réussi à récupérer le booster Super Heavy du vol 16 de Starship, marquant une avancée majeure vers la réutilisation totale des lanceurs. Un ajustement de quelques secondes dans la séquence de combustion a suffi à économiser du carburant et à assurer l’atterrissage.",
+    "category": "Ordinateurs",
+    "cover": "https://pic.clubic.com/v1/images/2488915/raw",
+    "blocks": [
+      {
+        "type": "heading",
+        "value": "Une première récupération depuis 2025",
+        "url": "",
+        "caption": ""
+      },
+      {
+        "type": "text",
+        "value": "Le 16ᵉ essai de Starship a vu le booster Super Heavy, long de 72 mètres, revenir sur le pas de tir environ six minutes après le décollage. C’est la première fois depuis le début de 2025 que ce premier étage est capturé, et la première fois avec la version V3 du vaisseau.",
+        "url": "",
+        "caption": ""
+      },
+      {
+        "type": "heading",
+        "value": "Quel ajustement a permis le succès ?",
+        "url": "",
+        "caption": ""
+      },
+      {
+        "type": "text",
+        "value": "Lors du vol précédent, les moteurs du booster ont brûlé trop longtemps, ce qui a entraîné un manque de carburant pour la manoeuvre de retour. Pour le vol 16, SpaceX a simplement interrompu la combustion une seconde plus tôt. Chaque moteur Raptor consomme près de 25 tonnes de carburant par seconde ; ce gain de temps a laissé suffisamment de réserve pour le freinage et l’atterrissage.",
+        "url": "",
+        "caption": ""
+      },
+      {
+        "type": "heading",
+        "value": "Gestion de la charge utile et des réserves",
+        "url": "",
+        "caption": ""
+      },
+      {
+        "type": "text",
+        "value": "Le second étage, appelé « Ship », transportait 24 satellites Starlink au lieu de 26, réduisant ainsi le poids total. Cette allègement a contribué à économiser du carburant, indispensable pour la phase de décélération. Malgré la défaillance d’un des trois moteurs centraux lors de l’atterrissage, le booster a pu compenser grâce aux deux moteurs restants.",
+        "url": "",
+        "caption": ""
+      },
+      {
+        "type": "heading",
+        "value": "Vers une réutilisation à grande échelle",
+        "url": "",
+        "caption": ""
+      },
+      {
+        "type": "text",
+        "value": "SpaceX possède déjà trois boosters de première génération récupérés, dont certains ont déjà été relancés. L’objectif actuel est de reproduire la récupération du Super Heavy de façon régulière, condition indispensable pour réduire les coûts de lancement et augmenter le cadence des missions. Le Ship, quant à lui, poursuit son orbite, a libéré sa charge et devrait amorcer sa descente après 22 tours de la Terre, avec une possible capture prévue aux alentours de 20 h 45, heure de Paris.",
+        "url": "",
+        "caption": ""
+      },
+      {
+        "type": "heading",
+        "value": "Perspectives pour les prochains vols",
+        "url": "",
+        "caption": ""
+      },
+      {
+        "type": "text",
+        "value": "Le prochain lancement est prévu pour le début de 2027 depuis le pas de tir 39A à Cap Canaveral, où un nouveau booster est déjà installé. Cette étape devrait accélérer le programme Artemis et permettre à SpaceX de proposer des lancements plus fréquents, grâce à la capacité de récupérer et réutiliser rapidement les deux étages d’une fusée orbitale.",
+        "url": "",
+        "caption": ""
+      },
+      {
+        "type": "heading",
+        "value": "Conclusion",
+        "url": "",
+        "caption": ""
+      },
+      {
+        "type": "text",
+        "value": "La récupération du premier étage de Starship représente une étape décisive vers la première fusée entièrement réutilisable. En ajustant simplement la durée de combustion et en optimisant la charge utile, SpaceX a démontré que la réutilisation massive des lanceurs est désormais à portée de main, ouvrant la voie à des coûts réduits et à une cadence de lancement sans précédent.",
+        "url": "",
+        "caption": ""
+      },
+      {
+        "type": "text",
+        "url": "",
+        "caption": "",
+        "value": "Sources : Clubic"
+      }
+    ],
+    "archiveAfterMonths": 6,
+    "archivedManually": false,
+    "keepActive": false,
+    "pinned": false
   }
 ]
