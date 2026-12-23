@@ -10616,5 +10616,85 @@
     "archivedManually": false,
     "keepActive": false,
     "pinned": false
+  },
+  {
+    "id": "le-super-humanoid-un-robot-industriel-de-2-tonnes-capable-de-soulever-600-kg",
+    "title": "Le Super Humanoid : un robot industriel de 2 tonnes capable de soulever 600 kg",
+    "date": "2026-12-23",
+    "excerpt": "KNR Systems dévoile un prototype humanoïde de 2,9 mètre, pesant deux tonnes, destiné à remplacer les ouvriers sur les chantiers navals et les aciéries. Chaque bras peut porter 300 kg et le contrôle à distance est prévu pour 2026, suivi d’une version autonome.",
+    "category": "Intelligence artificielle",
+    "cover": "https://pic.clubic.com/v1/images/2489287/raw",
+    "blocks": [
+      {
+        "type": "heading",
+        "value": "Introduction",
+        "url": "",
+        "caption": ""
+      },
+      {
+        "type": "text",
+        "value": "KNR Systems, fabricant sud‑coréen de robots industriels, a présenté le Super Humanoid, un prototype humanoïde de 2,9 mètre de haut et deux tonnes. Conçu pour manipuler des charges lourdes sur les chantiers navals et les aciéries, il doit pouvoir soulever jusqu’à 600 kg, soit 300 kg par bras, en remplacement des ouvriers.",
+        "url": "",
+        "caption": ""
+      },
+      {
+        "type": "heading",
+        "value": "Des capacités de levage inégalées",
+        "url": "",
+        "caption": ""
+      },
+      {
+        "type": "text",
+        "value": "Les robots humanoïdes actuellement commercialisés supportent généralement entre 20 et 50 kg. Le Super Humanoid dépasse largement ces limites, avec une charge maximale annoncée de 600 kg. Sur le papier, le poids total du robot chargé serait de 2,6 tonne, restant en dessous de la limite de trois tonnes fixée par le constructeur. Les jambes, déjà testées en novembre, ont montré une marge de manœuvre suffisante pour supporter ces charges.",
+        "url": "",
+        "caption": ""
+      },
+      {
+        "type": "heading",
+        "value": "Contrôle à distance et futur autonome",
+        "url": "",
+        "caption": ""
+      },
+      {
+        "type": "text",
+        "value": "Le premier déploiement du robot se fera via une télé‑opération. Un opérateur, placé à distance, pourra piloter le Super Humanoid grâce à un système de commande reproduisant en temps réel les gestes et la force appliquée. KNR Systems prévoit de proposer, fin 2026, une version avec un pilote à bord, puis d’introduire des fonctions de conduite autonome basées sur l’IA à partir de 2027. Cette approche vise notamment les environnements dangereux, comme le démantèlement de centrales nucléaires, où la distance de sécurité est primordiale.",
+        "url": "",
+        "caption": ""
+      },
+      {
+        "type": "heading",
+        "value": "Modularité et perspectives d’utilisation",
+        "url": "",
+        "caption": ""
+      },
+      {
+        "type": "text",
+        "value": "KNR Systems envisage de commercialiser séparément les bras, les mains et les actionneurs du Super Humanoid, permettant à d’autres industriels d’intégrer ces composants à leurs propres machines. Les mains, finalisées en juillet, peuvent exercer une force de 300 kg‑force tout en conservant une dextérité suffisante pour manipuler des objets fragiles, comme un œuf, grâce à un contrôle précis. En plus de la version bipède, des variantes à roues ou à chenilles sont prévues pour les terrains où la marche serait difficile.",
+        "url": "",
+        "caption": ""
+      },
+      {
+        "type": "heading",
+        "value": "Conclusion",
+        "url": "",
+        "caption": ""
+      },
+      {
+        "type": "text",
+        "value": "Le Super Humanoid représente une avancée majeure dans le domaine de la robotique industrielle, combinant une capacité de levage exceptionnelle, un contrôle à distance sécurisé et une modularité adaptée aux besoins des usines. Si les essais à venir confirment les performances annoncées, ce robot pourrait transformer les pratiques de manutention lourde, réduire les risques pour les travailleurs et ouvrir la voie à des applications encore plus autonomes dans les environnements industriels les plus exigeants.",
+        "url": "",
+        "caption": ""
+      },
+      {
+        "type": "text",
+        "url": "",
+        "caption": "",
+        "value": "Sources : Clubic"
+      }
+    ],
+    "archiveAfterMonths": 6,
+    "archivedManually": false,
+    "keepActive": false,
+    "pinned": false
   }
 ]
