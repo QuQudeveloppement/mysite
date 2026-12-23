@@ -10536,5 +10536,85 @@
     "archivedManually": false,
     "keepActive": false,
     "pinned": false
+  },
+  {
+    "id": "acquisition-de-hugging-face-par-nvidia-soumise-a-lexamen-de-la-commission-europeenne",
+    "title": "Acquisition de Hugging Face par NVIDIA soumise à l’examen de la Commission européenne",
+    "date": "2026-12-23",
+    "excerpt": "La transaction de 12,9 milliards de dollars entre NVIDIA et Hugging Face devra être notifiée à la Commission européenne, qui lancera une enquête afin d’éviter des procédures concurrentielles nationales en Allemagne, Italie et Irlande.",
+    "category": "Informatique",
+    "cover": "https://next.ink/wp-content/uploads/2026/09/Nvidia-laisse-794x1024.webp",
+    "blocks": [
+      {
+        "type": "heading",
+        "value": "Contexte de l’opération",
+        "url": "",
+        "caption": ""
+      },
+      {
+        "type": "text",
+        "value": "NVIDIA a annoncé son intention d’acquérir la plateforme d’intelligence artificielle Hugging Face pour un montant de 12,9 milliards de dollars. Bien que le montant ne dépasse pas les seuils de notification prévus par le règlement européen sur les concentrations, la transaction pourrait tout de même être examinée par les autorités de concurrence de plusieurs États membres.",
+        "url": "",
+        "caption": ""
+      },
+      {
+        "type": "heading",
+        "value": "Demande d’un guichet unique européen",
+        "url": "",
+        "caption": ""
+      },
+      {
+        "type": "text",
+        "value": "Pour éviter le déclenchement de trois procédures nationales distinctes – en Allemagne, en Italie et en Irlande – NVIDIA a sollicité l’intervention de la Commission européenne afin d’obtenir une décision unique au niveau continental. La Commission a accepté cette requête, ce qui implique que NVIDIA doit désormais notifier officiellement l’opération à Bruxelles, déclenchant ainsi le lancement d’une enquête européenne.",
+        "url": "",
+        "caption": ""
+      },
+      {
+        "type": "heading",
+        "value": "Implications pour le marché de l’IA",
+        "url": "",
+        "caption": ""
+      },
+      {
+        "type": "text",
+        "value": "Les législateurs américains expriment également leurs réserves. Quatre sénateurs démocrates ont demandé au ministère de la Justice d’examiner l’opération et de l’interdire si elle contrevenait aux règles de concurrence. Ils redoutent que NVIDIA, en contrôlant à la fois une place de marché d’IA et un fabricant de puces, favorise ses propres modèles et impose ses GPU comme solution par défaut, ce qui pourrait nuire à la diversité technologique et augmenter les coûts pour les utilisateurs.",
+        "url": "",
+        "caption": ""
+      },
+      {
+        "type": "heading",
+        "value": "Prochaine étape du processus",
+        "url": "",
+        "caption": ""
+      },
+      {
+        "type": "text",
+        "value": "Après la notification à la Commission européenne, l’enquête devra être menée avant que la transaction ne puisse être finalisée. Cette procédure s’ajoute aux pressions déjà exercées aux États‑Unis, où le contexte politique autour de NVIDIA reste sensible, notamment en raison des relations du PDG Jensen Huang avec le Congrès.",
+        "url": "",
+        "caption": ""
+      },
+      {
+        "type": "heading",
+        "value": "Conclusion",
+        "url": "",
+        "caption": ""
+      },
+      {
+        "type": "text",
+        "value": "L’acquisition de Hugging Face par NVIDIA se heurte désormais à un double contrôle, européen et américain, qui pourrait retarder voire bloquer la transaction. Cette situation illustre la vigilance accrue des autorités face aux concentrations dans le secteur de l’intelligence artificielle, où la maîtrise des plateformes et des infrastructures matérielles soulève d’importantes questions de concurrence.",
+        "url": "",
+        "caption": ""
+      },
+      {
+        "type": "text",
+        "url": "",
+        "caption": "",
+        "value": "Sources : Next"
+      }
+    ],
+    "archiveAfterMonths": 6,
+    "archivedManually": false,
+    "keepActive": false,
+    "pinned": false
   }
 ]
