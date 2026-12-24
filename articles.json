@@ -10696,5 +10696,103 @@
     "archivedManually": false,
     "keepActive": false,
     "pinned": false
+  },
+  {
+    "id": "samsung-devoile-les-noms-tvi-pro-tvi-ultra-et-tvi-cam-pour-ses-televiseurs-2027",
+    "title": "Samsung dévoile les noms TVi Pro, TVi Ultra et TVi Cam pour ses téléviseurs 2027",
+    "date": "2026-12-24",
+    "excerpt": "Un communiqué australien révèle les nouvelles appellations TVi Pro, TVi Ultra et TVi Cam, ainsi la fonction Adaptive Sweet Spot réservée aux modèles haut de gamme, avant la présentation officielle lors du First Look 2027.",
+    "category": "Informatique",
+    "cover": "https://img.frandroid.com/images.frandroid.com/wp-content/uploads/2026/12/samsung-first-look-ces-2027.jpg?resize=1600,900&key=8b735b18",
+    "blocks": [
+      {
+        "type": "heading",
+        "value": "Introduction",
+        "url": "",
+        "caption": ""
+      },
+      {
+        "type": "text",
+        "value": "Samsung a laissé filtrer, via un communiqué australien, les désignations de sa future gamme de téléviseurs 2027. Les appellations TVi Pro, TVi Ultra et TVi Cam apparaissent pour la première fois, accompagnées d’indices sur de nouvelles fonctions audio‑visuelles.",
+        "url": "",
+        "caption": ""
+      },
+      {
+        "type": "heading",
+        "value": "Des noms révélés avant le First Look",
+        "url": "",
+        "caption": ""
+      },
+      {
+        "type": "text",
+        "value": "Le 22 décembre 2026, Samsung Australie a publié un communiqué concernant les barres de son 2027, dont la HW‑Q1000J. Ce document mentionne explicitement les désignations TVi Pro, TVi Ultra et TVi Cam, ainsi que la fonction « Adaptive Sweet Spot », qui ajuste le rendu sonore en fonction de la position de l’auditeur. La même information a été repérée par le site SammyGuru le 23 décembre, marquant la première confirmation officielle des noms.",
+        "url": "",
+        "caption": ""
+      },
+      {
+        "type": "heading",
+        "value": "Rôle de la TVi Cam et conformité en Corée",
+        "url": "",
+        "caption": ""
+      },
+      {
+        "type": "text",
+        "value": "Dans le communiqué, la TVi Cam apparaît uniquement comme un accessoire dédié au son. Selon l’agence sud‑coréenne NewsPim, une référence TVi CAM (VG‑STCJU4K) a reçu le 9 décembre son enregistrement de conformité auprès de l’Agence nationale de recherche radio, ce qui lui permet de être commercialisée en Corée du Sud dès que la date de lancement sera fixée.",
+        "url": "",
+        "caption": ""
+      },
+      {
+        "type": "heading",
+        "value": "Contexte concurrentiel et attentes",
+        "url": "",
+        "caption": ""
+      },
+      {
+        "type": "text",
+        "value": "Le concept d’une télévision capable d’ajuster image et son en fonction de la présence ou de la position du spectateur n’est pas inédit. Sony propose depuis 2022 la Bravia Cam, qui adapte l’affichage et le volume selon la position des utilisateurs, tandis que LG mise sur la reconnaissance vocale avec Voice ID. Samsung n’a pas encore détaillé les implications sur la vie privée liées à la TVi Cam.",
+        "url": "",
+        "caption": ""
+      },
+      {
+        "type": "heading",
+        "value": "Perspectives pour la gamme 2027",
+        "url": "",
+        "caption": ""
+      },
+      {
+        "type": "text",
+        "value": "Des rumeurs circulent sur un téléviseur capable de mettre en pause la lecture lorsqu’aucun spectateur n’est présent, puis de reprendre automatiquement. Samsung prévoit de présenter ces nouveautés lors du First Look 2027 à Las Vegas, le 5 janvier 2027 (heure de Paris 4 janvier 2027). Les réponses officielles sur la structuration de la gamme et les technologies d’écran (Mini LED, QD‑OLED, etc.) sont attendues le 4 janvier 2027.",
+        "url": "",
+        "caption": ""
+      },
+      {
+        "type": "heading",
+        "value": "Conclusion",
+        "url": "",
+        "caption": ""
+      },
+      {
+        "type": "text",
+        "value": "Le communiqué australien a offert un premier aperçu des futures désignations TVi Pro, TVi Ultra et TVi Cam, ainsi d’une fonction audio adaptative réservée aux modèles premium. Alors que les concurrents développent déjà des solutions similaires, Samsung prépare son lancement officiel au First Look 2027, où les détails techniques et la structure de la gamme seront révélés.",
+        "url": "",
+        "caption": ""
+      },
+      {
+        "type": "video",
+        "value": "",
+        "url": "https://www.youtube.com/watch?v=PIBDEbDd2to",
+        "caption": "The First Look 2027 | Teaser | Samsung (Samsung UK)"
+      },
+      {
+        "type": "text",
+        "url": "",
+        "caption": "",
+        "value": "Sources : Frandroid"
+      }
+    ],
+    "archiveAfterMonths": 6,
+    "archivedManually": false,
+    "keepActive": false,
+    "pinned": false
   }
 ]
