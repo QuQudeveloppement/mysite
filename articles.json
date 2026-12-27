@@ -10874,5 +10874,97 @@
     "archivedManually": false,
     "keepActive": false,
     "pinned": false
+  },
+  {
+    "id": "renault-trucks-t-780-un-camion-electrique-de-625-ch-660-km-dautonomie-et-un-confort-haut-d",
+    "title": "Renault Trucks T 780 : un camion électrique de 625 ch, 660 km d’autonomie et un confort haut de gamme",
+    "date": "2026-12-27",
+    "excerpt": "Le T 780 dresse un tableau prometteur pour les poids lourds électriques : 780 kWh de batteries, jusqu’à 660 km d’autonomie, recharge ultra‑rapide MCS et un habitacle aussi confortable qu’une Rolls‑Royce.",
+    "category": "Ordinateurs",
+    "cover": "https://img.frandroid.com/images.frandroid.com/wp-content/uploads/2026/12/img-2045.jpg?resize=1600,900&key=c6090726",
+    "blocks": [
+      {
+        "type": "heading",
+        "value": "Un design qui rappelle le diesel tout en intégrant l’électrique",
+        "url": "",
+        "caption": ""
+      },
+      {
+        "type": "text",
+        "value": "Visuellement, le T 780 garde les lignes d’un camion diesel classique, à quelques différences près : une calandre légèrement saillante qui sert d’appendice aérodynamique et un empattement de 4,10 m, soit 30 cm de plus qu’un tracteur 4×2 standard. Cette rallonge permet d’accueillir davantage de batteries sans sacrifier la charge utile, qui reste à 27 tonnes malgré le poids des packs.",
+        "url": "",
+        "caption": ""
+      },
+      {
+        "type": "heading",
+        "value": "Batterie et motorisation : puissance et densité énergétique",
+        "url": "",
+        "caption": ""
+      },
+      {
+        "type": "text",
+        "value": "Le nom « 780 » désigne la capacité brute de la batterie : 780 kWh, répartis en huit packs en forme de L. Renault Trucks indique qu’environ 95 % de cette énergie est exploitable. Les cellules NCA, fournies par Samsung SDI, sont assemblées en Suède par le groupe Volvo. Le moteur délivre jusqu’à 460 kW (625 ch), légèrement supérieur à la version diesel, et bénéficie d’un couple disponible dès 0 tr/min, compensant un couple nominal deux fois inférieur à celui d’un moteur diesel.",
+        "url": "",
+        "caption": ""
+      },
+      {
+        "type": "heading",
+        "value": "Autonomie, consommation et recharge ultra‑rapide",
+        "url": "",
+        "caption": ""
+      },
+      {
+        "type": "text",
+        "value": "Selon le constructeur, le T 780 peut parcourir 660 km avec une charge complète, soit une consommation de 1,05 kWh/km pour un ensemble de 32 tonnes. La recharge s’appuie sur le standard MCS (Megawatt Charging System), capable de délivrer jusqu’à 720 kW pour ce modèle. En 45 minutes, la batterie regagne 350 km d’autonomie, soit l’équivalent d’une pause obligatoire de 4 h30 de conduite. Un port CCS secondaire, limité à 350 kW, permet d’ajouter 250 km en même temps.",
+        "url": "",
+        "caption": ""
+      },
+      {
+        "type": "heading",
+        "value": "Cabine connectée et confort premium",
+        "url": "",
+        "caption": ""
+      },
+      {
+        "type": "text",
+        "value": "L’habitacle du T 780 mise sur la modularité : le volant pivote pour faciliter l’accès, quatre écrans affichent les données de conduite, l’infodivertissement (Android Auto, Apple CarPlay) et les caméras de surveillance. Les rétroviseurs sont remplacés par des caméras projetées sur des écrans latéraux, améliorant l’aérodynamisme. Le chargeur à induction pour smartphone, les sièges chauffants/ventilés, une couchette et de nombreux rangements offrent un niveau de confort comparable à une berline de luxe.",
+        "url": "",
+        "caption": ""
+      },
+      {
+        "type": "heading",
+        "value": "Maniabilité et assistance à la conduite",
+        "url": "",
+        "caption": ""
+      },
+      {
+        "type": "text",
+        "value": "Grâce à un eAxle intégré à l’essieu arrière et à un troisième essieu directionnel à l’arrière, le camion garde une bonne répartition du poids et reste agile. La boîte à six rapports, inhabituelle sur un véhicule électrique, optimise le rendement sur de longues distances. Le freinage régénératif, réglable sur trois niveaux, permet de récupérer de l’énergie et de profiter d’un effet « one‑pedal » partiel, tandis que la pédale de frein reste disponible pour les décélérations plus fortes.",
+        "url": "",
+        "caption": ""
+      },
+      {
+        "type": "heading",
+        "value": "Conclusion",
+        "url": "",
+        "caption": ""
+      },
+      {
+        "type": "text",
+        "value": "Le Renault Trucks T 780 montre que les poids lourds électriques peuvent conjuguer performances, autonomie et confort. Une batterie massive, une recharge MCS ultra‑rapide et une cabine richement équipée placent ce modèle parmi les pionniers du segment. Si l’infrastructure de recharge MCS se développe, le T 780 pourrait devenir une alternative crédible aux camions diesel traditionnels, tout en offrant une expérience de conduite proche du luxe automobile.",
+        "url": "",
+        "caption": ""
+      },
+      {
+        "type": "text",
+        "url": "",
+        "caption": "",
+        "value": "Sources : Frandroid"
+      }
+    ],
+    "archiveAfterMonths": 6,
+    "archivedManually": false,
+    "keepActive": false,
+    "pinned": false
   }
 ]
