@@ -10794,5 +10794,85 @@
     "archivedManually": false,
     "keepActive": false,
     "pinned": false
+  },
+  {
+    "id": "europe-57-nouvelles-licornes-en-2026-dont-seulement-quatre-francaises",
+    "title": "Europe : 57 nouvelles licornes en 2026, dont seulement quatre françaises",
+    "date": "2026-12-27",
+    "excerpt": "En 2026, le continent a vu émerger 57 licornes, une hausse spectaculaire par rapport à 2025, mais la part française reste marginale et l’Europe perd du terrain face au capital‑risque mondial.",
+    "category": "Informatique",
+    "cover": "https://pic.clubic.com/v1/images/2489599/raw",
+    "blocks": [
+      {
+        "type": "heading",
+        "value": "Une année record pour les licornes européennes",
+        "url": "",
+        "caption": ""
+      },
+      {
+        "type": "text",
+        "value": "Le terme « licorne » désigne une société non cotée dont la valorisation dépasse le milliard de dollars. En 2026, l’Europe a accueilli 57 nouvelles licornes, soit plus d’une par semaine, contre 27 l’an précédent. Cette progression reflète un dynamisme croissant de l’écosystème tech du continent.",
+        "url": "",
+        "caption": ""
+      },
+      {
+        "type": "heading",
+        "value": "Répartition géographique et nationalités",
+        "url": "",
+        "caption": ""
+      },
+      {
+        "type": "text",
+        "value": "Les nouvelles licornes sont réparties dans 15 pays. Le Royaume‑Uni domine avec 22 entreprises, suivi de l’Allemagne (11). La France ne compte que quatre licornes, légèrement au‑dessus des Pays‑Bas. Onze autres pays partagent les 17 licences restantes. Certaines d’entre elles, comme Dash0 (fondée en Allemagne) ou Preply (liée à l’Ukraine), possèdent un siège aux États-Unis, ce qui nuance le label « européen ».",
+        "url": "",
+        "caption": ""
+      },
+      {
+        "type": "heading",
+        "value": "Secteurs porteurs et valorisations en forte hausse",
+        "url": "",
+        "caption": ""
+      },
+      {
+        "type": "text",
+        "value": "Parmi les activités représentées, la défense regroupe au moins six licornes, dont le britannique Kraken Technology Group, spécialisé dans les drones navals. La robotique compte cinq entreprises. Certaines sociétés ont vu leur valorisation exploser : Aikido Security, basée en Belgique, est passée de 1 milliard en janvier à 4 milliards en décembre, tandis que Fractile, concepteur britannique de puces, aurait atteint 7 milliards en novembre sans produit commercial disponible.",
+        "url": "",
+        "caption": ""
+      },
+      {
+        "type": "heading",
+        "value": "Financements et part du marché mondial",
+        "url": "",
+        "caption": ""
+      },
+      {
+        "type": "text",
+        "value": "Le capital‑risque européen devrait atteindre 81 milliards de dollars en 2026, selon la société londonienne Atomico, soit une hausse de 62 % par rapport à 2025. Invest Europe signale également un record de 11,5 milliards d’euros investis au premier semestre. Malgré ces chiffres, l’Europe ne représente plus que 9,4 % du capital‑risque mondial, contre 20 % au pic de 2022. Atomico attribue ce recul à l’engouement pour l’intelligence artificielle et à une moindre mobilisation des fonds de pension européens, qui n’investissent que 780 millions de dollars annuellement dans le secteur.",
+        "url": "",
+        "caption": ""
+      },
+      {
+        "type": "heading",
+        "value": "Conclusion",
+        "url": "",
+        "caption": ""
+      },
+      {
+        "type": "text",
+        "value": "2026 marque une étape importante pour l’écosystème tech européen avec un nombre record de licornes et des valorisations en forte progression. Toutefois, la faible représentation française et la perte de part de marché dans le capital‑risque mondial soulignent la nécessité d’un soutien public et privé plus coordonné. Sans une plus grande implication des investisseurs locaux, la dynamique actuelle risque de ralentir face à la concurrence internationale, notamment dans les domaines de l’IA et de la défense.",
+        "url": "",
+        "caption": ""
+      },
+      {
+        "type": "text",
+        "url": "",
+        "caption": "",
+        "value": "Sources : Clubic"
+      }
+    ],
+    "archiveAfterMonths": 6,
+    "archivedManually": false,
+    "keepActive": false,
+    "pinned": false
   }
 ]
