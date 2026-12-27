@@ -10966,5 +10966,85 @@
     "archivedManually": false,
     "keepActive": false,
     "pinned": false
+  },
+  {
+    "id": "sennheiser-momentum-5-wireless-un-casque-premium-a-prix-reduit",
+    "title": "Sennheiser Momentum 5 Wireless : un casque premium à prix réduit",
+    "date": "2026-12-27",
+    "excerpt": "Le Momentum 5 Wireless de Sennheiser propose un son équilibré, une autonomie impressionnante et un design soigné, le tout à 20 € de remise chez Boulanger, le plaçant parmi les meilleures offres du moment.",
+    "category": "Ordinateurs",
+    "cover": "https://img.frandroid.com/images.frandroid.com/wp-content/uploads/2026/05/sennheiser-momentum-5-wireless-4.jpeg?resize=1600,900&key=bf0449d3",
+    "blocks": [
+      {
+        "type": "heading",
+        "value": "Un prix attractif pour un casque haut de gamme",
+        "url": "",
+        "caption": ""
+      },
+      {
+        "type": "text",
+        "value": "Le Momentum 5 Wireless était initialement vendu à 399,99 €, mais Boulanger le propose actuellement à 379,99 € pour le coloris noir. Cette réduction de 20 € le rend compétitif face aux modèles phares de Sony ou d’Apple, tout en conservant les performances attendues d’un casque premium.",
+        "url": "",
+        "caption": ""
+      },
+      {
+        "type": "heading",
+        "value": "Design élégant et ergonomie étudiée",
+        "url": "",
+        "caption": ""
+      },
+      {
+        "type": "text",
+        "value": "La cinquième génération conserve l’esthétique caractéristique de la gamme : arceau textile, coques en aluminium brossé et articulations métalliques. Le casque reste silencieux lors de la manipulation et les oreillettes, dotées de coussinets à mémoire de forme, offrent un confort prolongé. Un étui de rangement compact, plus petit que celui du Momentum 4, complète le tout.",
+        "url": "",
+        "caption": ""
+      },
+      {
+        "type": "heading",
+        "value": "Commandes simples et connectivité multiple",
+        "url": "",
+        "caption": ""
+      },
+      {
+        "type": "text",
+        "value": "Une seule touche physique sur l’oreillette droite gère l’allumage et l’appairage. Le contrôle de la lecture s’effectue via une surface tactile capacitive. Le casque se connecte en Bluetooth, mais propose aussi une connexion USB‑C et une entrée analogique grâce aux câbles fournis, offrant ainsi une grande flexibilité d’utilisation.",
+        "url": "",
+        "caption": ""
+      },
+      {
+        "type": "heading",
+        "value": "Qualité sonore et autonomie impressionnantes",
+        "url": "",
+        "caption": ""
+      },
+      {
+        "type": "text",
+        "value": "Le Momentum 5 Wireless délivre une scène sonore large où chaque instrument trouve sa place, tandis que la voix reste claire. L’audio spatial et la réduction active du bruit rivalisent avec les AirPods Max 2. L’application Smart Control Plus permet d’ajuster l’égaliseur selon les préférences. Côté autonomie, le fabricant indique 57 heures avec la réduction de bruit activée, et plus de 60 heures en mode passif. La batterie est remplaçable, un atout rare dans cette catégorie.",
+        "url": "",
+        "caption": ""
+      },
+      {
+        "type": "heading",
+        "value": "Conclusion",
+        "url": "",
+        "caption": ""
+      },
+      {
+        "type": "text",
+        "value": "Avec une note de 9 / 10 attribuée par la rédaction, le Sennheiser Momentum 5 Wireless combine un son de qualité, une ergonomie aboutie et une autonomie exceptionnelle, le tout à un prix légèrement revu à la baisse. Cette offre chez Boulanger en fait l’un des meilleurs rapports qualité‑prix du marché actuel, idéal pour les audiophiles cherchant un casque sans compromis.",
+        "url": "",
+        "caption": ""
+      },
+      {
+        "type": "text",
+        "url": "",
+        "caption": "",
+        "value": "Sources : Frandroid"
+      }
+    ],
+    "archiveAfterMonths": 6,
+    "archivedManually": false,
+    "keepActive": false,
+    "pinned": false
   }
 ]
