@@ -11046,5 +11046,97 @@
     "archivedManually": false,
     "keepActive": false,
     "pinned": false
+  },
+  {
+    "id": "applications-de-suivi-du-cycle-menstruel-pour-sportives-promesses-et-limites",
+    "title": "Applications de suivi du cycle menstruel pour sportives : promesses et limites",
+    "date": "2026-12-28",
+    "excerpt": "Les apps comme FitrWoman prétendent optimiser l’entraînement selon le cycle, mais les preuves scientifiques manquent et les risques pour la santé et la vie privée restent réels.",
+    "category": "Logiciels",
+    "cover": "https://pic.clubic.com/v1/images/2489728/raw",
+    "blocks": [
+      {
+        "type": "heading",
+        "value": "Introduction",
+        "url": "",
+        "caption": ""
+      },
+      {
+        "type": "text",
+        "value": "De nombreuses sportives utilisent des applications qui adaptent les séances d’entraînement aux différentes phases du cycle menstruel. Si l’idée paraît séduisante, des chercheurs de Harvard soulèvent des doutes quant à son efficacité réelle et mettent en garde contre les enjeux de confidentialité.",
+        "url": "",
+        "caption": ""
+      },
+      {
+        "type": "heading",
+        "value": "Fiabilité du calcul des phases hormonales",
+        "url": "",
+        "caption": ""
+      },
+      {
+        "type": "text",
+        "value": "Les outils comme FitrWoman estiment les phases uniquement à partir de la date des règles, sans analyse hormonale. Une étude américaine de 2013 montre que seulement 35 à 42 % des femmes avaient un test d’ovulation positif entre le jour 10 et le jour 14 du cycle. Ainsi, sans mesures biologiques (salive, sang ou urine), les prédictions restent approximatives, surtout pour les cycles irréguliers ou très courts/longs (hors 21‑35 jours).",
+        "url": "",
+        "caption": ""
+      },
+      {
+        "type": "heading",
+        "value": "Absence de preuves d’impact sur la performance",
+        "url": "",
+        "caption": ""
+      },
+      {
+        "type": "text",
+        "value": "Les chercheurs cités dans la revue Social Science & Medicine indiquent qu’aucune donnée solide ne prouve que l’ajustement de l’entraînement selon le cycle améliore les performances ou réduit les blessures. Les études existantes se contredisent même sur la période la plus risquée pour les ligaments du genou, rendant les recommandations d’entraînement fragiles.",
+        "url": "",
+        "caption": ""
+      },
+      {
+        "type": "heading",
+        "value": "Enjeux de la protection des données personnelles",
+        "url": "",
+        "caption": ""
+      },
+      {
+        "type": "text",
+        "value": "Les applications collectent des informations sensibles (règles, symptômes, éventuelle grossesse). En France, la CNIL considère le partage de données de santé avec des tiers comme illégal sans consentement explicite. Orreco, éditeur de FitrWoman, assure ne jamais vendre les données, mais conserve les informations pendant cinq ans et la suppression nécessite une demande directe. De plus, la version coach (FitrCoach) permet à l’entraîneur d’accéder aux données si l’utilisatrice accepte, ce qui peut créer une pression au sein de l’équipe.",
+        "url": "",
+        "caption": ""
+      },
+      {
+        "type": "heading",
+        "value": "Recommandations pratiques pour les sportives",
+        "url": "",
+        "caption": ""
+      },
+      {
+        "type": "text",
+        "value": "• Noter les symptômes et l’état de forme dans un carnet personnel reste une option fiable.\n• En cas de doute ou de symptôme inquiétant, consulter un professionnel de santé.\n• Vérifier qui pourra accéder aux données avant d’accepter le partage avec un entraîneur.\n• Privilégier les applications qui offrent une suppression complète des données sur demande.",
+        "url": "",
+        "caption": ""
+      },
+      {
+        "type": "heading",
+        "value": "Conclusion",
+        "url": "",
+        "caption": ""
+      },
+      {
+        "type": "text",
+        "value": "Si les applications de suivi du cycle menstruel offrent une approche innovante, les preuves scientifiques de leurs bénéfices restent limitées et les risques liés à la précision des phases et à la confidentialité des données sont réels. Les sportives doivent donc rester critiques, privilégier les conseils médicaux et protéger leurs informations personnelles.",
+        "url": "",
+        "caption": ""
+      },
+      {
+        "type": "text",
+        "url": "",
+        "caption": "",
+        "value": "Sources : Clubic"
+      }
+    ],
+    "archiveAfterMonths": 6,
+    "archivedManually": false,
+    "keepActive": false,
+    "pinned": false
   }
 ]
