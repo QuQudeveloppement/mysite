@@ -11206,5 +11206,97 @@
     "archivedManually": false,
     "keepActive": false,
     "pinned": false
+  },
+  {
+    "id": "haier-h65s90gux-un-ecran-qled-aux-couleurs-justes-mais-un-hdr-limite",
+    "title": "Haier H65S90GUX : un écran QLED aux couleurs justes mais un HDR limité",
+    "date": "2026-12-29",
+    "excerpt": "Le téléviseur Haier H65S90GUX séduit par son rendu colorimétrique précis et son design sobre, mais son manque de zones de rétroéclairage réduit la profondeur des noirs et plafonne le pic de luminosité HDR à moins de 300 cd/m².",
+    "category": "Informatique",
+    "cover": "https://img.frandroid.com/images.frandroid.com/wp-content/uploads/2026/12/haier-h65s90gux-test-intro.jpg?resize=1600,900&key=feb7a06f",
+    "blocks": [
+      {
+        "type": "heading",
+        "value": "Introduction",
+        "url": "",
+        "caption": ""
+      },
+      {
+        "type": "text",
+        "value": "Haier poursuit son implantation en France avec le modèle H65S90GUX, un téléviseur QLED de 65 pouces. Testé en conditions réelles, il se distingue par une reproduction des couleurs très fidèle, tandis que son système de rétroéclairage Direct LED montre ses limites, notamment en HDR.",
+        "url": "",
+        "caption": ""
+      },
+      {
+        "type": "heading",
+        "value": "Design, construction et ergonomie",
+        "url": "",
+        "caption": ""
+      },
+      {
+        "type": "text",
+        "value": "Le H65S90GUX arbore des bordures fines et un habillage neutre qui s’intègrent facilement à la plupart des salons. Le socle métallique gris foncé apporte solidité et une esthétique plus haut de gamme que le pied en plastique du modèle d’entrée de gamme. Le montage est simple, mais le poids de plus de 16 kg nécessite deux personnes. Le pied n’est pas réglable en hauteur, ce qui peut compliquer l’ajout d’une barre de son. Le téléviseur accepte les supports VESA 600 × 400 mm, mais la dalle reflète assez nettement la lumière ambiante, ce qui peut gêner près d’une grande baie vitrée.",
+        "url": "",
+        "caption": ""
+      },
+      {
+        "type": "heading",
+        "value": "Connectique et fonctionnalités intelligentes",
+        "url": "",
+        "caption": ""
+      },
+      {
+        "type": "text",
+        "value": "Le H65S90GUX propose quatre entrées HDMI 2.1, dont deux supportent le plein débit 4K @ 144 Hz. Les deux premières entrées sont limitées à 60 Hz, ce qui contraint le branchement simultané de plusieurs consoles de nouvelle génération. L’eARC se trouve sur l’une des entrées 144 Hz, laissant une seule prise disponible pour une console ou un PC en haute fréquence. Le téléviseur intègre deux tuners TNT, satellite et câble, deux ports USB (3.0 et 2.0), Ethernet, sortie optique, prise casque et une entrée composite. Le Wi‑Fi 6 assure un streaming 4K fluide, tandis que le Bluetooth 5.2 facilite la connexion d’un casque ou d’une enceinte. Le système d’exploitation Google TV, la télécommande ergonomique et le micro intégré pour l’Assistant Google offrent une navigation fluide et un contrôle vocal pratique.",
+        "url": "",
+        "caption": ""
+      },
+      {
+        "type": "heading",
+        "value": "Qualité d’image et performances HDR",
+        "url": "",
+        "caption": ""
+      },
+      {
+        "type": "text",
+        "value": "La dalle LCD 4K à points quantiques (QLED) délivre des couleurs très précises, avec un Delta E moyen de 1,83 en SDR et de 1,25 en HDR, bien en dessous du seuil de 3 ΔE perceptible. La température de couleur en SDR est proche de la cible 6 500 K, garantissant des blancs neutres. Le contraste, cependant, est limité par l’absence de gestion locale du rétroéclairage : les noirs tirent vers le gris et le HDR manque de relief. Le pic de luminosité en HDR plafonne à 294‑298 cd/m², bien en dessous des valeurs attendues sur des modèles Mini‑LED. Le rendu est naturel et doux, avec des dégradés de ciel réussis, mais les scènes très contrastées apparaissent plates, surtout sur les contenus à fort éclat.",
+        "url": "",
+        "caption": ""
+      },
+      {
+        "type": "heading",
+        "value": "Modes d’image et usage recommandé",
+        "url": "",
+        "caption": ""
+      },
+      {
+        "type": "text",
+        "value": "Cinq modes d’image sont disponibles : Standard, Film, Utilisateur, Sport et Jeu. Le mode Film offre la balance couleur la plus neutre, idéal pour le cinéma maison. Le mode Jeu privilégie la réactivité tout en conservant une qualité d’image correcte. Les modes Standard et Sport tendent à bleuir l’image, affectant les teints de peau. En Dolby Vision et HDR10+, l’image reste stable et naturelle, mais les halos autour des objets clairs sur fond noir sont perceptibles.",
+        "url": "",
+        "caption": ""
+      },
+      {
+        "type": "heading",
+        "value": "Conclusion",
+        "url": "",
+        "caption": ""
+      },
+      {
+        "type": "text",
+        "value": "Le Haier H65S90GUX séduit par son rendu colorimétrique précis, son design soigné et une connectique complète adaptée aux joueurs et aux amateurs de home‑cinéma. Néanmoins, l’absence de zones de rétroéclairage locales limite la profondeur des noirs et plafonne la luminosité HDR, ce qui peut décevoir les passionnés de contenus très contrastés. Il constitue une option intéressante pour ceux qui privilégient la fidélité des couleurs et un prix raisonnable, à condition d’accepter ses performances HDR modestes.",
+        "url": "",
+        "caption": ""
+      },
+      {
+        "type": "text",
+        "url": "",
+        "caption": "",
+        "value": "Sources : Frandroid"
+      }
+    ],
+    "archiveAfterMonths": 6,
+    "archivedManually": false,
+    "keepActive": false,
+    "pinned": false
   }
 ]
