@@ -11378,5 +11378,85 @@
     "archivedManually": false,
     "keepActive": false,
     "pinned": false
+  },
+  {
+    "id": "plus-de-2-000-sites-diffusent-des-kits-de-piratage-ciblant-les-iphone-non-mis-a-jour",
+    "title": "Plus de 2 000 sites diffusent des kits de piratage ciblant les iPhone non mis à jour",
+    "date": "2026-12-30",
+    "excerpt": "Des chercheurs de ReconX ont identifié plus de 2 000 sites, dont des institutions publiques, qui hébergent les kits DarkSword et Coruna. Ces scripts exploitent des failles d’iOS anciennes et peuvent voler messages, mots de passe ou cryptomonnaies dès l’ouverture d’une page.",
+    "category": "Smartphones",
+    "cover": "https://pic.clubic.com/v1/images/2490265/raw",
+    "blocks": [
+      {
+        "type": "heading",
+        "value": "Une campagne mondiale contre les iPhone obsolètes",
+        "url": "",
+        "caption": ""
+      },
+      {
+        "type": "text",
+        "value": "La société de cybersécurité ReconX a comptabilisé plus de 2 000 sites web, répartis sur plusieurs continents, qui diffusent les kits de piratage DarkSword et Coruna. Ces outils ciblent les iPhone qui n’ont pas installé les dernières mises à jour d’iOS, rendant les appareils vulnérables dès le simple chargement d’une page web.",
+        "url": "",
+        "caption": ""
+      },
+      {
+        "type": "heading",
+        "value": "Comment les kits s’introduisent et quelles versions sont visées",
+        "url": "",
+        "caption": ""
+      },
+      {
+        "type": "text",
+        "value": "Les scripts malveillants sont injectés dans des publicités ou des balises invisibles. Lorsqu’un iPhone charge la page, le code vérifie la version du système d’exploitation. Coruna attaque les versions iOS 13 à 17.2.1, tandis que DarkSword se concentre sur iOS 18.4 à 18.7.2. Les versions intermédiaires (17.3‑18.3) sont moins souvent ciblées. Si la version correspond, le code peut accéder aux messages, mots de passe, historiques de localisation et portefeuilles de cryptomonnaies.",
+        "url": "",
+        "caption": ""
+      },
+      {
+        "type": "heading",
+        "value": "Qui héberge ces scripts ?",
+        "url": "",
+        "caption": ""
+      },
+      {
+        "type": "text",
+        "value": "Outre des sites de paris et pour adultes, plus de 500 sites appartiennent à des organisations publiques ou privées : banques, hôpitaux, écoles, archives nationales, bureaux du budget, voire un lycée à Lille. Des médias comme Roll Call ont également été infectés, sans qu’aucun clic ne soit requis pendant plus d’une journée. Les serveurs de commande, comme le panneau de contrôle chinois « BadApple », visent notamment les identifiants de portefeuilles de cryptomonnaies.",
+        "url": "",
+        "caption": ""
+      },
+      {
+        "type": "heading",
+        "value": "Mesures de protection et réponses des acteurs",
+        "url": "",
+        "caption": ""
+      },
+      {
+        "type": "text",
+        "value": "Apple a déjà corrigé les failles exploitées, mais les appareils non mis à jour restent exposés. ReconX recommande d’installer iOS 27.3.1, ou à défaut les versions 26.7.3 ou 18.7.13. Kaspersky conseille de redémarrer l’iPhone pour évacuer la mémoire volatile où le code s’installe. En cas d’exposition, il faut changer les mots de passe depuis un autre appareil et éviter les redirections vers Safari. WhatsApp a annoncé qu’il désactivera les comptes sur iPhone vulnérables dès janvier, incitant les utilisateurs à mettre à jour leur système.",
+        "url": "",
+        "caption": ""
+      },
+      {
+        "type": "heading",
+        "value": "Conclusion",
+        "url": "",
+        "caption": ""
+      },
+      {
+        "type": "text",
+        "value": "Cette vague de kits de piratage montre que le simple fait de naviguer sur un site non sécurisé peut compromettre un iPhone non à jour. La meilleure défense reste la mise à jour régulière du système d’exploitation, complétée par des pratiques d’hygiène numérique : redémarrage fréquent, changement de mots de passe et méfiance envers les redirections inhabituelles. Tant que les appareils resteront en version ancienne, ils continueront d’alimenter le marché noir des données personnelles.",
+        "url": "",
+        "caption": ""
+      },
+      {
+        "type": "text",
+        "url": "",
+        "caption": "",
+        "value": "Sources : Clubic"
+      }
+    ],
+    "archiveAfterMonths": 6,
+    "archivedManually": false,
+    "keepActive": false,
+    "pinned": false
   }
 ]
