@@ -11298,5 +11298,85 @@
     "archivedManually": false,
     "keepActive": false,
     "pinned": false
+  },
+  {
+    "id": "ultrahuman-abandonne-la-mesure-spo2-sur-ses-bagues-connectees",
+    "title": "Ultrahuman abandonne la mesure SpO2 sur ses bagues connectées",
+    "date": "2026-12-30",
+    "excerpt": "Face à des résultats jugés insuffisamment précis, Ultrahuman a désactivé la fonction SpO2 de ses bagues. La décision, annoncée via Reddit, reflète les difficultés techniques rencontrées par les wearables pour fournir des données fiables.",
+    "category": "Logiciels",
+    "cover": "https://img.frandroid.com/images.frandroid.com/wp-content/uploads/2023/12/ultrahuman-ring-air-8.jpg?resize=1600,900&key=eeba1bef",
+    "blocks": [
+      {
+        "type": "heading",
+        "value": "Contexte de la fonction SpO2 dans les bagues connectées",
+        "url": "",
+        "caption": ""
+      },
+      {
+        "type": "text",
+        "value": "La saturation en oxygène (SpO2) est l’un des critères de suivi les plus mis en avant par les fabricants de bagues connectées, aux côtés du sommeil et de la fréquence cardiaque. Ultrahuman, marque indienne spécialisée dans les wearables, proposait cette mesure depuis le lancement de ses modèles Ring Air et Ring Pro.",
+        "url": "",
+        "caption": ""
+      },
+      {
+        "type": "heading",
+        "value": "Raisons du retrait de la fonctionnalité",
+        "url": "",
+        "caption": ""
+      },
+      {
+        "type": "text",
+        "value": "Selon le support d’Ultrahuman, la précision actuelle de la mesure SpO2 n’atteint pas les standards internes de l’entreprise. Cette insuffisance avait déjà été soulignée lors des premiers tests de la bague, où la fiabilité des données était jugée médiocre. Face à ces constats, la société a choisi de désactiver la carte SpO2 dans le firmware et de la retirer de l’application, en attendant une version améliorée non datée.",
+        "url": "",
+        "caption": ""
+      },
+      {
+        "type": "heading",
+        "value": "Impacts sur les fonctionnalités liées à la santé",
+        "url": "",
+        "caption": ""
+      },
+      {
+        "type": "text",
+        "value": "La suppression du capteur SpO2 a des répercussions sur plusieurs modules de l’écosystème Ultrahuman. Le score de sommeil et de récupération, qui combinait fréquence cardiaque, variabilité, température cutanée, mouvements et oxygène sanguin, ne bénéficie plus de cette donnée. De même, le module « Respiratory Health », l’un des PowerPlugs optionnels, ne peut plus suivre la respiration nocturne. La fonction « Brain Waste Clearance » a également perdu sa carte dédiée, les informations devant désormais être obtenues via l’assistant IA Jade.",
+        "url": "",
+        "caption": ""
+      },
+      {
+        "type": "heading",
+        "value": "Perspectives et recommandations pour les utilisateurs",
+        "url": "",
+        "caption": ""
+      },
+      {
+        "type": "text",
+        "value": "Ultrahuman indique travailler sur une version firmware plus précise, mais aucune date de sortie n’a été communiquée. En attendant, les utilisateurs soucieux d’un suivi SpO2 doivent vérifier la présence de cette fonction sur d’autres modèles de bagues avant tout achat. La page officielle de la marque mentionne encore la mesure d’oxygène sanguin, alors que les FAQ précisent qu’elle reste « en développement ». Cette incohérence souligne l’importance de se référer aux informations les plus récentes fournies par le support.",
+        "url": "",
+        "caption": ""
+      },
+      {
+        "type": "heading",
+        "value": "Conclusion",
+        "url": "",
+        "caption": ""
+      },
+      {
+        "type": "text",
+        "value": "Le retrait de la mesure SpO2 par Ultrahuman illustre les défis techniques que rencontrent les wearables lorsqu’ils tentent d’offrir des métriques de santé précises. Bien que la décision puisse décevoir certains utilisateurs, elle reflète une volonté de ne pas diffuser de données potentiellement erronées. Les prochains développements du firmware détermineront si la marque pourra réintégrer cette fonction avec la fiabilité attendue.",
+        "url": "",
+        "caption": ""
+      },
+      {
+        "type": "text",
+        "url": "",
+        "caption": "",
+        "value": "Sources : Frandroid"
+      }
+    ],
+    "archiveAfterMonths": 6,
+    "archivedManually": false,
+    "keepActive": false,
+    "pinned": false
   }
 ]
