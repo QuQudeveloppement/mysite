@@ -11538,5 +11538,85 @@
     "archivedManually": false,
     "keepActive": false,
     "pinned": false
+  },
+  {
+    "id": "liberer-quelques-megaoctets-sur-iphone-avec-le-mode-prores-comment-ca-marche-et-ses-limite",
+    "title": "Libérer quelques mégaoctets sur iPhone avec le mode ProRes : comment ça marche et ses limites",
+    "date": "2026-12-31",
+    "excerpt": "Un utilisateur a montré que sélectionner le format ProRes Log dans l’app Caméra déclenche un nettoyage automatique du cache, libérant environ 110 Mo. L’astuce fonctionne sur les modèles Pro, mais le gain reste marginal comparé aux méthodes classiques.",
+    "category": "Smartphones",
+    "cover": "https://img.frandroid.com/images.frandroid.com/wp-content/uploads/2026/09/18092026-dsc00540-1.jpg?resize=1600,900&key=689589ab",
+    "blocks": [
+      {
+        "type": "heading",
+        "value": "Une petite libération d’espace inattendue",
+        "url": "",
+        "caption": ""
+      },
+      {
+        "type": "text",
+        "value": "Le 30 décembre 2026, un internaute a publié une vidéo montrant comment son iPhone 15 Pro Max libère du stockage en « menaçant » l’appareil de filmer en ProRes Log. En moins de 30 secondes, le téléphone indique « Freeing Resources » et libère environ 110 Mo, soit 0,04 % de la capacité totale.",
+        "url": "",
+        "caption": ""
+      },
+      {
+        "type": "heading",
+        "value": "Le mécanisme derrière le nettoyage",
+        "url": "",
+        "caption": ""
+      },
+      {
+        "type": "text",
+        "value": "Lorsque l’on active le format ProRes Log dans l’application Caméra, iOS déclenche un processus interne qui supprime des fichiers temporaires stockés dans la catégorie « Données système ». Apple précise que ce nettoyage s’opère automatiquement dès que l’espace disponible pour le ProRes tombe en dessous de cinq minutes d’enregistrement. Le gain observé provient donc d’un cache système, non accessible directement depuis les réglages.",
+        "url": "",
+        "caption": ""
+      },
+      {
+        "type": "heading",
+        "value": "Ce que l’on peut réellement récupérer",
+        "url": "",
+        "caption": ""
+      },
+      {
+        "type": "text",
+        "value": "Sur le modèle testé, le stockage est passé de 194,36 Go à 194,25 Go, soit un gain de 110 Mo. Cette quantité permet de sauvegarder quelques dizaines de photos, mais reste négligeable face aux vidéos ProRes, qui sont jusqu’à trente fois plus lourdes que les fichiers HEVC. L’astuce ne remplace pas les méthodes classiques comme la suppression de vidéos lourdes ou d’applications inutilisées, qui offrent des récupérations bien plus importantes.",
+        "url": "",
+        "caption": ""
+      },
+      {
+        "type": "heading",
+        "value": "Compatibilité et limites selon les modèles",
+        "url": "",
+        "caption": ""
+      },
+      {
+        "type": "text",
+        "value": "L’opération a fonctionné sur les iPhone Pro (13 Pro à 17 Pro). Sur un iPhone 18 Pro, le système bloque l’accès tant qu’une réserve d’espace vidéo Pro n’est pas configurée, et un message d’insuffisance d’espace apparaît immédiatement. De plus, Apple exige au moins 10 % de stockage libre pour activer le ProRes, ce qui peut empêcher le nettoyage si le téléphone est déjà plein. Sur les modèles de 128 Go, le ProRes n’est disponible qu’en 1080p 30 fps, la 4K étant réservée aux capacités supérieures.",
+        "url": "",
+        "caption": ""
+      },
+      {
+        "type": "heading",
+        "value": "Conclusion",
+        "url": "",
+        "caption": ""
+      },
+      {
+        "type": "text",
+        "value": "L’astuce ProRes Log offre un gain de stockage très limité, utile surtout pour libérer quelques mégaoctets rapidement. Elle repose sur un nettoyage automatique du cache système, fonctionnant uniquement sur les modèles Pro et sous certaines conditions d’espace libre. Pour récupérer réellement de la place, il reste préférable de supprimer les contenus lourds et d’utiliser le menu Réglages > Général > Stockage iPhone, qui classe les applications et fichiers par taille. Ainsi, le « menace » du ProRes reste plus une curiosité qu’une solution de nettoyage sérieuse.",
+        "url": "",
+        "caption": ""
+      },
+      {
+        "type": "text",
+        "url": "",
+        "caption": "",
+        "value": "Sources : Frandroid"
+      }
+    ],
+    "archiveAfterMonths": 6,
+    "archivedManually": false,
+    "keepActive": false,
+    "pinned": false
   }
 ]
