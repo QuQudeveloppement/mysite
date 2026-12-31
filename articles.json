@@ -11458,5 +11458,85 @@
     "archivedManually": false,
     "keepActive": false,
     "pinned": false
+  },
+  {
+    "id": "snapchat-accepte-de-payer-350-millions-de-dollars-et-dimposer-une-limite-de-90-minutes-aux",
+    "title": "Snapchat accepte de payer 350 millions de dollars et d’imposer une limite de 90 minutes aux adolescents dans 34 États américains",
+    "date": "2026-12-31",
+    "excerpt": "Snapchat a conclu un accord avec 38 procureurs généraux américains, prévoyant le versement de 350 M$ et la mise en place d’une restriction de 90 minutes quotidiennes sur les vidéos pour les moins de 18 ans. Les mesures entreront en vigueur progressivement dès l’été 2027.",
+    "category": "Internet & réseaux",
+    "cover": "https://pic.clubic.com/v1/images/2490397/raw",
+    "blocks": [
+      {
+        "type": "heading",
+        "value": "Contexte juridique et accord financier",
+        "url": "",
+        "caption": ""
+      },
+      {
+        "type": "text",
+        "value": "Face à des enquêtes menées par 38 procureurs généraux, dont celui de l’État du Nevada, Snap Inc. a accepté de régler le litige en versant 350 millions de dollars. L’entreprise ne reconnaît aucune faute, mais l’accord, qui reste soumis à validation judiciaire, impose de nouvelles obligations de protection des mineurs sur la plateforme.",
+        "url": "",
+        "caption": ""
+      },
+      {
+        "type": "heading",
+        "value": "Limitation du temps d’écran pour les mineurs",
+        "url": "",
+        "caption": ""
+      },
+      {
+        "type": "text",
+        "value": "Le dispositif prévoit que les utilisateurs de moins de 18 ans ne puissent plus accéder aux vidéos du service Spotlight plus de 90 minutes par jour. Le compteur se réinitialise chaque nuit à minuit et les minutes consommées sont uniquement celles dédiées aux vidéos ; les messages, appels et partages de position restent illimités. Après une heure d’utilisation, une pause obligatoire est imposée, et entre minuit et 6 h du matin, l’accès aux vidéos est bloqué, même si la messagerie reste disponible.",
+        "url": "",
+        "caption": ""
+      },
+      {
+        "type": "heading",
+        "value": "Mécanismes de contrôle parental et évolutions futures",
+        "url": "",
+        "caption": ""
+      },
+      {
+        "type": "text",
+        "value": "Les réglages peuvent être durcis par l’adolescent, mais toute modification à la baisse nécessite l’accord d’un parent. Snap promet de renforcer les protections, notamment en floutant par défaut les contenus à caractère sexuel d’ici février 2027. Les restrictions initiales seront effectives six mois après l’entrée en vigueur de l’accord, soit début août, avec la possibilité d’une réduction à une heure quotidienne et d’un blocage à partir de 22 h si d’autres plateformes adoptent des mesures similaires.",
+        "url": "",
+        "caption": ""
+      },
+      {
+        "type": "heading",
+        "value": "Impact au-delà des États signataires",
+        "url": "",
+        "caption": ""
+      },
+      {
+        "type": "text",
+        "value": "L’accord ne s’applique qu’aux 34 États qui l’ont signé, mais il influence les pratiques de contrôle parental à l’international. En France, les parents peuvent déjà restreindre l’accès à Snapchat via Family Link ou les réglages de temps d’écran d’iOS, bien que ces solutions bloquent l’ensemble de l’application, y compris la messagerie. Par ailleurs, le gouvernement français prévoit d’interdire certains réseaux sociaux aux moins de 13 ans et d’exiger le consentement parental avant 15 ans dès avril 2027, ce qui pourrait pousser Snap à étendre ses mesures de protection.",
+        "url": "",
+        "caption": ""
+      },
+      {
+        "type": "heading",
+        "value": "Conclusion",
+        "url": "",
+        "caption": ""
+      },
+      {
+        "type": "text",
+        "value": "L’accord conclu entre Snap et les procureurs généraux représente une étape majeure dans la régulation des réseaux sociaux aux États‑Unis. En combinant une amende substantielle et des restrictions de temps d’écran, la société montre une volonté d’ajuster son modèle face aux préoccupations liées à l’addiction et à la sécurité des jeunes. Le suivi de ces mesures, ainsi que les éventuelles extensions à d’autres juridictions, sera déterminant pour l’avenir de la protection des mineurs sur les plateformes numériques.",
+        "url": "",
+        "caption": ""
+      },
+      {
+        "type": "text",
+        "url": "",
+        "caption": "",
+        "value": "Sources : Clubic"
+      }
+    ],
+    "archiveAfterMonths": 6,
+    "archivedManually": false,
+    "keepActive": false,
+    "pinned": false
   }
 ]
