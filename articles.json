@@ -11710,5 +11710,97 @@
     "archivedManually": false,
     "keepActive": false,
     "pinned": false
+  },
+  {
+    "id": "apex-neural-rendering-une-alternative-gratuite-au-dlss-compatible-avec-nvidia-amd-et-intel",
+    "title": "Apex Neural Rendering : une alternative gratuite au DLSS compatible avec Nvidia, AMD et Intel",
+    "date": "2027-01-01",
+    "excerpt": "Apex Compute propose ANR, une suite d'outils d'upscaling et de ray reconstruction fonctionnant sur de nombreuses cartes graphiques, dont les GTX, Radeon RX et Intel Arc, avec des performances annoncées jusqu'à 30 % supérieures au DLSS de Nvidia.",
+    "category": "Intelligence artificielle",
+    "cover": "https://img.frandroid.com/images.frandroid.com/wp-content/uploads/2027/01/image-16.png?resize=1600,900&key=44f77f64",
+    "blocks": [
+      {
+        "type": "heading",
+        "value": "Contexte : le DLSS domine le marché du upscaling IA",
+        "url": "",
+        "caption": ""
+      },
+      {
+        "type": "text",
+        "value": "Depuis quelques années, Nvidia mise sur le DLSS, une technologie d'intelligence artificielle qui reconstruit les images à partir d'une résolution inférieure. Cette approche a largement influencé les décisions d'achat, même lorsque les cartes AMD ou Intel offrent des performances brutes similaires. Face à cette situation, les utilisateurs recherchent des solutions indépendantes de la marque du GPU.",
+        "url": "",
+        "caption": ""
+      },
+      {
+        "type": "heading",
+        "value": "Apex Neural Rendering : les trois nouvelles fonctions",
+        "url": "",
+        "caption": ""
+      },
+      {
+        "type": "text",
+        "value": "Apex Compute, jeune société américaine, a élargi son offre initiale d'images intermédiaires en lançant trois modules :\n• **Super Resolution** – similaire au DLSS, il calcule le rendu à une résolution moindre puis utilise une IA pour reconstituer les détails manquants, permettant par exemple de jouer en 4 K à partir d’une image 1080p.\n• **Ray Reconstruction** – cible le ray tracing en nettoyant les images granuleuses générées par un nombre limité de rayons lumineux.\n• **ANR SDK** – un kit de développement pour intégrer ces algorithmes dans les jeux.\nCes fonctions sont disponibles dès le 30 décembre et ne requièrent pas de carte RTX.",
+        "url": "",
+        "caption": ""
+      },
+      {
+        "type": "heading",
+        "value": "Compatibilité étendue aux GPU de toutes marques",
+        "url": "",
+        "caption": ""
+      },
+      {
+        "type": "text",
+        "value": "Le catalogue matériel supporté remonte aux GeForce GTX 16 et aux Radeon RX 5000 (lancées en 2019), incluant les séries RTX 2000‑5000, les Radeon RX 6000‑9000, les cartes Intel Arc, les processeurs Core Ultra et même le Steam Deck. Bien sûr, les cartes plus anciennes ne possèdent pas de cœurs dédiés à l'IA ou au ray tracing, mais l'outil reste utilisable, avec des gains de performances à évaluer.",
+        "url": "",
+        "caption": ""
+      },
+      {
+        "type": "heading",
+        "value": "Performances annoncées et limites observées",
+        "url": "",
+        "caption": ""
+      },
+      {
+        "type": "text",
+        "value": "Apex affirme que son Super Resolution offre jusqu’à 30 % de gain de vitesse et une meilleure qualité d’image que le DLSS Super Resolution de Nvidia, tandis que le Ray Reconstruction serait jusqu’à 10 % plus rapide que son équivalent Nvidia. Ces chiffres proviennent de mesures internes où le temps de traitement de l’IA a été isolé. En pratique, l’économie de quelques fractions de milliseconde se traduit parfois par une hausse marginale du nombre d’images par seconde (par exemple, passer de 100 à 100,2 fps en mode Qualité). Des tests indépendants montrent des résultats plus modestes, notamment sur une Radeon RX 6700 XT où les performances sont passées de 13‑15 fps avec FSR 4.1.2 à 25 fps avec la version 0.2.1 d’ANR, restant toutefois en dessous des attentes.",
+        "url": "",
+        "caption": ""
+      },
+      {
+        "type": "heading",
+        "value": "Défis d’adoption pour une petite entreprise",
+        "url": "",
+        "caption": ""
+      },
+      {
+        "type": "text",
+        "value": "Convaincre les studios d’intégrer ANR représente un obstacle majeur. La plupart des jeux déjà compatibles DLSS exposent déjà les données nécessaires (image basse résolution, profondeur de champ, vecteurs de mouvement). Apex mise sur cette compatibilité pour faciliter l’adoption, mais la notoriété limitée de la technologie et le manque de tests exhaustifs sur plusieurs générations de GPU freinent encore son déploiement à grande échelle.",
+        "url": "",
+        "caption": ""
+      },
+      {
+        "type": "heading",
+        "value": "Conclusion",
+        "url": "",
+        "caption": ""
+      },
+      {
+        "type": "text",
+        "value": "Apex Neural Rendering propose une alternative intéressante au DLSS, surtout pour les utilisateurs de cartes non‑RTX. Ses fonctions d’upscaling et de reconstruction de rayons offrent des gains théoriques prometteurs, mais les premiers retours soulignent que les bénéfices réels restent modestes et très dépendants du matériel. La compatibilité large constitue un atout majeur, mais la technologie devra encore prouver sa stabilité et son efficacité sur un plus grand nombre de configurations avant de pouvoir prétendre concurrencer sérieusement le DLSS de Nvidia.",
+        "url": "",
+        "caption": ""
+      },
+      {
+        "type": "text",
+        "url": "",
+        "caption": "",
+        "value": "Sources : Frandroid"
+      }
+    ],
+    "archiveAfterMonths": 6,
+    "archivedManually": false,
+    "keepActive": false,
+    "pinned": false
   }
 ]
