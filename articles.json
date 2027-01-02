@@ -11802,5 +11802,85 @@
     "archivedManually": false,
     "keepActive": false,
     "pinned": false
+  },
+  {
+    "id": "chauffage-d-appoint-mural-dreo-517s-performance-connectivite-et-economies",
+    "title": "Chauffage d'appoint mural Dreo 517S : performance, connectivité et économies",
+    "date": "2027-01-02",
+    "excerpt": "Le Dreo 517S, chauffage mural disponible sur Amazon à 104,99 €, propose un contrôle précis via télécommande et application, un mode éco promettant jusqu’à 40 % d’économie, et une consommation de 2 kW en pleine puissance.",
+    "category": "Domotique",
+    "cover": "https://img.frandroid.com/images.frandroid.com/wp-content/uploads/2026/12/sans-titre-37-1.png?resize=1600,900&key=30681314",
+    "blocks": [
+      {
+        "type": "heading",
+        "value": "Un chauffage mural à prix réduit",
+        "url": "",
+        "caption": ""
+      },
+      {
+        "type": "text",
+        "value": "Disponible sur la plateforme de vente en ligne à 104,99 €, le Dreo 517S bénéficie d’une remise de 15 € par rapport à son tarif habituel. Ce modèle se fixe au mur, ce qui évite l’encombrement au sol et s’intègre discrètement grâce à son revêtement noir mat.",
+        "url": "",
+        "caption": ""
+      },
+      {
+        "type": "heading",
+        "value": "Contrôle de la température et fonctions connectées",
+        "url": "",
+        "caption": ""
+      },
+      {
+        "type": "text",
+        "value": "Le dispositif est fourni avec une télécommande permettant de régler la température souhaitée avec une précision d’un degré, entre 5 °C et 35 °C. Une application dédiée offre la même maîtrise, ainsi que la possibilité de suivre en temps réel la consommation électrique. L’outil permet également de programmer des cycles ou d’activer le chauffage à distance, pratique pour préparer le logement avant votre retour.",
+        "url": "",
+        "caption": ""
+      },
+      {
+        "type": "heading",
+        "value": "Mode éco et consommation énergétique",
+        "url": "",
+        "caption": ""
+      },
+      {
+        "type": "text",
+        "value": "En mode économique, le fabricant indique une réduction de consommation pouvant atteindre 40 % par rapport à un concurrent non précisé. À pleine puissance, le chauffage délivre 2 000 W, soit 2 kWh consommés chaque heure. Selon le tarif Bleu d’EDF, cela représente environ 0,40 € en option Base et 0,43 € en heures pleines. Le mode éco coupe automatiquement le chauffage dès que la température cible est atteinte, limitant ainsi les dépenses inutiles.",
+        "url": "",
+        "caption": ""
+      },
+      {
+        "type": "heading",
+        "value": "Installation et niveau sonore",
+        "url": "",
+        "caption": ""
+      },
+      {
+        "type": "text",
+        "value": "Le Dreo 517S se fixe solidement au mur, il faut donc choisir un emplacement qui assure une diffusion optimale de l’air. La sortie d’air est orientable manuellement sur 30 °, ce qui facilite l’ajustement de la direction du flux chaud. Le fabricant indique un niveau sonore de 28 dB, bien que le niveau exact selon les réglages ne soit pas précisé. Le modèle est moins silencieux que son prédécesseur, le 711S, qui ne comporte pas de ventilateur.",
+        "url": "",
+        "caption": ""
+      },
+      {
+        "type": "heading",
+        "value": "Conclusion",
+        "url": "",
+        "caption": ""
+      },
+      {
+        "type": "text",
+        "value": "Le Dreo 517S combine un design mural discret, un contrôle précis via télécommande et application, ainsi qu’un mode éco visant à réduire la facture énergétique. Sa consommation de 2 kW en pleine puissance reste comparable aux autres radiateurs d’appoint, mais le mode intelligent permet de limiter les coûts en ne chauffant que lorsque nécessaire. Pour les foyers cherchant à allier confort thermique et maîtrise de la dépense, ce chauffage représente une option intéressante, surtout à son prix promotionnel.",
+        "url": "",
+        "caption": ""
+      },
+      {
+        "type": "text",
+        "url": "",
+        "caption": "",
+        "value": "Sources : Frandroid"
+      }
+    ],
+    "archiveAfterMonths": 6,
+    "archivedManually": false,
+    "keepActive": false,
+    "pinned": false
   }
 ]
